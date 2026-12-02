@@ -27,7 +27,7 @@ periods and compare individual states.
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # Locate the CSV file
-DATA_PATH = PROJECT_ROOT / "data" / "raw" / "unemployment_clean_long.csv"
+DATA_PATH = PROJECT_ROOT / "data" / "processed" / "unemployment_clean_long.csv"
 
 # Load data
 if not DATA_PATH.exists():
