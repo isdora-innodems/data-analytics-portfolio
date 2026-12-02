@@ -27,15 +27,15 @@ periods and compare individual states.
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # Locate the CSV file
-DATA_PATH = PROJECT_ROOT / "data" / "raw" / "unemployment_clean_long.csv"
+DATA_PATH = PROJECT_ROOT / "data" / "processed" / "unemployment_clean_long.csv"
 
 # Load data
 if not DATA_PATH.exists():
     st.error(f"Dataset not found: {DATA_PATH}")
     st.stop()
 
-# Load original dataset
-df = pd.read_csv(DATA_PATH, parse_dates=["date"])
+# Load processed dataset and normalize the date column for the dashboard
+df = pd.read_csv(DATA_PATH, parse_dates=["Date"]).rename(columns={"Date": "date"})
 
 # Exclude non-state geographical entries
 excluded_areas = ["District of Columbia", "Puerto Rico"]
