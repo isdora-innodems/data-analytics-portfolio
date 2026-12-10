@@ -116,7 +116,7 @@ These findings describe request submission times, not necessarily when the repor
 
 ### Geographical Distribution
 
-[Open the Interactive NYC 311 Point Map](images/nyc_311_point_map_2025.html)
+[Open the Interactive NYC 311 Point Map](https://isdora-innodems.github.io/data-analytics-portfolio/data-analytics-portfolio/NYC_311_Complaint_Analysis/images/nyc_311_point_map_2025.html)
 
 ### Weekday and Hourly Patterns
 
