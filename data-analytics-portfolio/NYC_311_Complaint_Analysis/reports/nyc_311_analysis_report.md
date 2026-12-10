@@ -157,7 +157,7 @@ The map displays requests across all five boroughs. The visual distribution show
 
 The map is intended to illustrate the geographical distribution of sampled requests. It does not represent population-adjusted complaint rates or a formal measure of incident density. In addition, the map displays a sample rather than all 3.6 million geographically identifiable records.
 
-[View the interactive NYC 311 geographical point map](../images/nyc_311_point_map_2025.html)
+[View the Interactive NYC 311 Point Map](https://isdora-innodems.github.io/data-analytics-portfolio/data-analytics-portfolio/NYC_311_Complaint_Analysis/images/nyc_311_point_map_2025.html)
 
 ## 5. Findings: Temporal Distribution
 
