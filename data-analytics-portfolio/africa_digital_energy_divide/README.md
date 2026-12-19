@@ -2,6 +2,14 @@
 
 ## Zarnite Data Analyst Internship — Level 2–3 Project
 
+## Live Dashboard
+
+Explore the interactive dashboard here:
+
+**[Launch Africa's Digital and Energy Divide Dashboard](https://africa-digital-energy-divide.streamlit.app/)**
+
+The dashboard allows users to explore electricity access, mobile connectivity, internet usage, country-level trends, and the relationship between internet usage and GDP per capita across Africa.
+
 ### Project Overview
 
 This project investigates how access to electricity, mobile connectivity, and the internet has changed across Africa's 54 countries since 2000. It examines differences between countries and regions, identifies leading and lagging countries, and explores the relationship between internet usage and economic development.
