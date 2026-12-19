@@ -1,0 +1,3533 @@
+Country,ISO3,Region,Year,Electricity_Access
+Algeria,DZA,North,2025,
+Algeria,DZA,North,2024,100.0
+Algeria,DZA,North,2023,100.0
+Algeria,DZA,North,2022,100.0
+Algeria,DZA,North,2021,99.8
+Algeria,DZA,North,2020,99.7
+Algeria,DZA,North,2019,99.5
+Algeria,DZA,North,2018,99.6
+Algeria,DZA,North,2017,99.5
+Algeria,DZA,North,2016,99.4
+Algeria,DZA,North,2015,99.4
+Algeria,DZA,North,2014,99.3
+Algeria,DZA,North,2013,99.2
+Algeria,DZA,North,2012,98.8
+Algeria,DZA,North,2011,99.0
+Algeria,DZA,North,2010,98.9
+Algeria,DZA,North,2009,98.8
+Algeria,DZA,North,2008,99.3
+Algeria,DZA,North,2007,98.7
+Algeria,DZA,North,2006,98.7
+Algeria,DZA,North,2005,98.6
+Algeria,DZA,North,2004,98.6
+Algeria,DZA,North,2003,98.6
+Algeria,DZA,North,2002,98.6
+Algeria,DZA,North,2001,98.6
+Algeria,DZA,North,2000,98.6
+Algeria,DZA,North,1999,
+Algeria,DZA,North,1998,
+Algeria,DZA,North,1997,
+Algeria,DZA,North,1996,
+Algeria,DZA,North,1995,
+Algeria,DZA,North,1994,
+Algeria,DZA,North,1993,
+Algeria,DZA,North,1992,
+Algeria,DZA,North,1991,
+Algeria,DZA,North,1990,
+Algeria,DZA,North,1989,
+Algeria,DZA,North,1988,
+Algeria,DZA,North,1987,
+Algeria,DZA,North,1986,
+Algeria,DZA,North,1985,
+Algeria,DZA,North,1984,
+Algeria,DZA,North,1983,
+Algeria,DZA,North,1982,
+Algeria,DZA,North,1981,
+Algeria,DZA,North,1980,
+Algeria,DZA,North,1979,
+Algeria,DZA,North,1978,
+Algeria,DZA,North,1977,
+Algeria,DZA,North,1976,
+Algeria,DZA,North,1975,
+Algeria,DZA,North,1974,
+Algeria,DZA,North,1973,
+Algeria,DZA,North,1972,
+Algeria,DZA,North,1971,
+Algeria,DZA,North,1970,
+Algeria,DZA,North,1969,
+Algeria,DZA,North,1968,
+Algeria,DZA,North,1967,
+Algeria,DZA,North,1966,
+Algeria,DZA,North,1965,
+Algeria,DZA,North,1964,
+Algeria,DZA,North,1963,
+Algeria,DZA,North,1962,
+Algeria,DZA,North,1961,
+Algeria,DZA,North,1960,
+Angola,AGO,Central,2025,
+Angola,AGO,Central,2024,55.5
+Angola,AGO,Central,2023,51.1
+Angola,AGO,Central,2022,48.5
+Angola,AGO,Central,2021,48.2
+Angola,AGO,Central,2020,47.0
+Angola,AGO,Central,2019,45.6
+Angola,AGO,Central,2018,45.3
+Angola,AGO,Central,2017,42.9
+Angola,AGO,Central,2016,41.8
+Angola,AGO,Central,2015,42.0
+Angola,AGO,Central,2014,32.0
+Angola,AGO,Central,2013,38.4
+Angola,AGO,Central,2012,37.3
+Angola,AGO,Central,2011,34.6
+Angola,AGO,Central,2010,35.0
+Angola,AGO,Central,2009,33.8
+Angola,AGO,Central,2008,38.5
+Angola,AGO,Central,2007,37.5
+Angola,AGO,Central,2006,30.5
+Angola,AGO,Central,2005,29.4
+Angola,AGO,Central,2004,28.4
+Angola,AGO,Central,2003,27.4
+Angola,AGO,Central,2002,26.3
+Angola,AGO,Central,2001,20.0
+Angola,AGO,Central,2000,24.2
+Angola,AGO,Central,1999,
+Angola,AGO,Central,1998,
+Angola,AGO,Central,1997,
+Angola,AGO,Central,1996,
+Angola,AGO,Central,1995,
+Angola,AGO,Central,1994,
+Angola,AGO,Central,1993,
+Angola,AGO,Central,1992,
+Angola,AGO,Central,1991,
+Angola,AGO,Central,1990,
+Angola,AGO,Central,1989,
+Angola,AGO,Central,1988,
+Angola,AGO,Central,1987,
+Angola,AGO,Central,1986,
+Angola,AGO,Central,1985,
+Angola,AGO,Central,1984,
+Angola,AGO,Central,1983,
+Angola,AGO,Central,1982,
+Angola,AGO,Central,1981,
+Angola,AGO,Central,1980,
+Angola,AGO,Central,1979,
+Angola,AGO,Central,1978,
+Angola,AGO,Central,1977,
+Angola,AGO,Central,1976,
+Angola,AGO,Central,1975,
+Angola,AGO,Central,1974,
+Angola,AGO,Central,1973,
+Angola,AGO,Central,1972,
+Angola,AGO,Central,1971,
+Angola,AGO,Central,1970,
+Angola,AGO,Central,1969,
+Angola,AGO,Central,1968,
+Angola,AGO,Central,1967,
+Angola,AGO,Central,1966,
+Angola,AGO,Central,1965,
+Angola,AGO,Central,1964,
+Angola,AGO,Central,1963,
+Angola,AGO,Central,1962,
+Angola,AGO,Central,1961,
+Angola,AGO,Central,1960,
+Benin,BEN,West,2025,
+Benin,BEN,West,2024,59.0
+Benin,BEN,West,2023,57.0
+Benin,BEN,West,2022,56.5
+Benin,BEN,West,2021,42.0
+Benin,BEN,West,2020,41.0
+Benin,BEN,West,2019,40.0
+Benin,BEN,West,2018,39.0
+Benin,BEN,West,2017,34.5
+Benin,BEN,West,2016,37.0
+Benin,BEN,West,2015,29.6
+Benin,BEN,West,2014,34.1
+Benin,BEN,West,2013,34.7
+Benin,BEN,West,2012,38.4
+Benin,BEN,West,2011,36.9
+Benin,BEN,West,2010,34.2
+Benin,BEN,West,2009,30.0
+Benin,BEN,West,2008,29.0
+Benin,BEN,West,2007,28.0
+Benin,BEN,West,2006,27.9
+Benin,BEN,West,2005,26.1
+Benin,BEN,West,2004,25.2
+Benin,BEN,West,2003,24.3
+Benin,BEN,West,2002,23.4
+Benin,BEN,West,2001,21.9
+Benin,BEN,West,2000,21.5
+Benin,BEN,West,1999,20.5620422363281
+Benin,BEN,West,1998,19.578254699707
+Benin,BEN,West,1997,18.5896263122559
+Benin,BEN,West,1996,14.5
+Benin,BEN,West,1995,
+Benin,BEN,West,1994,
+Benin,BEN,West,1993,
+Benin,BEN,West,1992,
+Benin,BEN,West,1991,
+Benin,BEN,West,1990,
+Benin,BEN,West,1989,
+Benin,BEN,West,1988,
+Benin,BEN,West,1987,
+Benin,BEN,West,1986,
+Benin,BEN,West,1985,
+Benin,BEN,West,1984,
+Benin,BEN,West,1983,
+Benin,BEN,West,1982,
+Benin,BEN,West,1981,
+Benin,BEN,West,1980,
+Benin,BEN,West,1979,
+Benin,BEN,West,1978,
+Benin,BEN,West,1977,
+Benin,BEN,West,1976,
+Benin,BEN,West,1975,
+Benin,BEN,West,1974,
+Benin,BEN,West,1973,
+Benin,BEN,West,1972,
+Benin,BEN,West,1971,
+Benin,BEN,West,1970,
+Benin,BEN,West,1969,
+Benin,BEN,West,1968,
+Benin,BEN,West,1967,
+Benin,BEN,West,1966,
+Benin,BEN,West,1965,
+Benin,BEN,West,1964,
+Benin,BEN,West,1963,
+Benin,BEN,West,1962,
+Benin,BEN,West,1961,
+Benin,BEN,West,1960,
+Botswana,BWA,Southern,2025,
+Botswana,BWA,Southern,2024,80.2
+Botswana,BWA,Southern,2023,76.0
+Botswana,BWA,Southern,2022,75.9
+Botswana,BWA,Southern,2021,73.7
+Botswana,BWA,Southern,2020,71.8
+Botswana,BWA,Southern,2019,70.1
+Botswana,BWA,Southern,2018,68.3
+Botswana,BWA,Southern,2017,67.4
+Botswana,BWA,Southern,2016,64.2
+Botswana,BWA,Southern,2015,62.1
+Botswana,BWA,Southern,2014,60.0
+Botswana,BWA,Southern,2013,58.0
+Botswana,BWA,Southern,2012,56.0
+Botswana,BWA,Southern,2011,53.2
+Botswana,BWA,Southern,2010,52.0
+Botswana,BWA,Southern,2009,43.4
+Botswana,BWA,Southern,2008,44.5
+Botswana,BWA,Southern,2007,41.9
+Botswana,BWA,Southern,2006,39.7
+Botswana,BWA,Southern,2005,37.5
+Botswana,BWA,Southern,2004,35.3
+Botswana,BWA,Southern,2003,33.1
+Botswana,BWA,Southern,2002,27.0
+Botswana,BWA,Southern,2001,24.8
+Botswana,BWA,Southern,2000,26.5
+Botswana,BWA,Southern,1999,25.0527400970459
+Botswana,BWA,Southern,1998,22.8273296356201
+Botswana,BWA,Southern,1997,20.5970783233643
+Botswana,BWA,Southern,1996,18.3627471923828
+Botswana,BWA,Southern,1995,16.1250171661377
+Botswana,BWA,Southern,1994,13.8845663070679
+Botswana,BWA,Southern,1993,11.6420764923096
+Botswana,BWA,Southern,1992,9.39822673797607
+Botswana,BWA,Southern,1991,10.1
+Botswana,BWA,Southern,1990,
+Botswana,BWA,Southern,1989,
+Botswana,BWA,Southern,1988,
+Botswana,BWA,Southern,1987,
+Botswana,BWA,Southern,1986,
+Botswana,BWA,Southern,1985,
+Botswana,BWA,Southern,1984,
+Botswana,BWA,Southern,1983,
+Botswana,BWA,Southern,1982,
+Botswana,BWA,Southern,1981,
+Botswana,BWA,Southern,1980,
+Botswana,BWA,Southern,1979,
+Botswana,BWA,Southern,1978,
+Botswana,BWA,Southern,1977,
+Botswana,BWA,Southern,1976,
+Botswana,BWA,Southern,1975,
+Botswana,BWA,Southern,1974,
+Botswana,BWA,Southern,1973,
+Botswana,BWA,Southern,1972,
+Botswana,BWA,Southern,1971,
+Botswana,BWA,Southern,1970,
+Botswana,BWA,Southern,1969,
+Botswana,BWA,Southern,1968,
+Botswana,BWA,Southern,1967,
+Botswana,BWA,Southern,1966,
+Botswana,BWA,Southern,1965,
+Botswana,BWA,Southern,1964,
+Botswana,BWA,Southern,1963,
+Botswana,BWA,Southern,1962,
+Botswana,BWA,Southern,1961,
+Botswana,BWA,Southern,1960,
+Burkina Faso,BFA,West,2025,
+Burkina Faso,BFA,West,2024,34.0
+Burkina Faso,BFA,West,2023,21.7
+Burkina Faso,BFA,West,2022,19.5
+Burkina Faso,BFA,West,2021,19.0
+Burkina Faso,BFA,West,2020,18.5
+Burkina Faso,BFA,West,2019,17.6
+Burkina Faso,BFA,West,2018,14.4
+Burkina Faso,BFA,West,2017,17.0
+Burkina Faso,BFA,West,2016,16.6
+Burkina Faso,BFA,West,2015,16.2
+Burkina Faso,BFA,West,2014,19.2
+Burkina Faso,BFA,West,2013,15.4
+Burkina Faso,BFA,West,2012,15.1
+Burkina Faso,BFA,West,2011,14.8
+Burkina Faso,BFA,West,2010,13.1
+Burkina Faso,BFA,West,2009,12.6
+Burkina Faso,BFA,West,2008,12.5
+Burkina Faso,BFA,West,2007,12.0
+Burkina Faso,BFA,West,2006,11.6
+Burkina Faso,BFA,West,2005,11.1
+Burkina Faso,BFA,West,2004,10.7
+Burkina Faso,BFA,West,2003,11.4
+Burkina Faso,BFA,West,2002,9.9
+Burkina Faso,BFA,West,2001,9.5
+Burkina Faso,BFA,West,2000,9.1
+Burkina Faso,BFA,West,1999,6.9
+Burkina Faso,BFA,West,1998,8.10726451873779
+Burkina Faso,BFA,West,1997,7.61713981628418
+Burkina Faso,BFA,West,1996,7.1229362487793
+Burkina Faso,BFA,West,1995,6.62533283233643
+Burkina Faso,BFA,West,1994,6.12501001358032
+Burkina Faso,BFA,West,1993,6.1
+Burkina Faso,BFA,West,1992,
+Burkina Faso,BFA,West,1991,
+Burkina Faso,BFA,West,1990,
+Burkina Faso,BFA,West,1989,
+Burkina Faso,BFA,West,1988,
+Burkina Faso,BFA,West,1987,
+Burkina Faso,BFA,West,1986,
+Burkina Faso,BFA,West,1985,
+Burkina Faso,BFA,West,1984,
+Burkina Faso,BFA,West,1983,
+Burkina Faso,BFA,West,1982,
+Burkina Faso,BFA,West,1981,
+Burkina Faso,BFA,West,1980,
+Burkina Faso,BFA,West,1979,
+Burkina Faso,BFA,West,1978,
+Burkina Faso,BFA,West,1977,
+Burkina Faso,BFA,West,1976,
+Burkina Faso,BFA,West,1975,
+Burkina Faso,BFA,West,1974,
+Burkina Faso,BFA,West,1973,
+Burkina Faso,BFA,West,1972,
+Burkina Faso,BFA,West,1971,
+Burkina Faso,BFA,West,1970,
+Burkina Faso,BFA,West,1969,
+Burkina Faso,BFA,West,1968,
+Burkina Faso,BFA,West,1967,
+Burkina Faso,BFA,West,1966,
+Burkina Faso,BFA,West,1965,
+Burkina Faso,BFA,West,1964,
+Burkina Faso,BFA,West,1963,
+Burkina Faso,BFA,West,1962,
+Burkina Faso,BFA,West,1961,
+Burkina Faso,BFA,West,1960,
+Burundi,BDI,East,2025,
+Burundi,BDI,East,2024,20.1
+Burundi,BDI,East,2023,11.6
+Burundi,BDI,East,2022,10.3
+Burundi,BDI,East,2021,10.2
+Burundi,BDI,East,2020,9.1
+Burundi,BDI,East,2019,9.8
+Burundi,BDI,East,2018,9.5
+Burundi,BDI,East,2017,9.3
+Burundi,BDI,East,2016,8.5
+Burundi,BDI,East,2015,7.9
+Burundi,BDI,East,2014,7.0
+Burundi,BDI,East,2013,6.9
+Burundi,BDI,East,2012,6.5
+Burundi,BDI,East,2011,6.2
+Burundi,BDI,East,2010,5.3
+Burundi,BDI,East,2009,5.4
+Burundi,BDI,East,2008,4.8
+Burundi,BDI,East,2007,4.7
+Burundi,BDI,East,2006,2.7
+Burundi,BDI,East,2005,3.2
+Burundi,BDI,East,2004,3.7
+Burundi,BDI,East,2003,3.4
+Burundi,BDI,East,2002,3.1
+Burundi,BDI,East,2001,2.8
+Burundi,BDI,East,2000,2.5
+Burundi,BDI,East,1999,2.07094931602478
+Burundi,BDI,East,1998,3.9
+Burundi,BDI,East,1997,
+Burundi,BDI,East,1996,
+Burundi,BDI,East,1995,
+Burundi,BDI,East,1994,
+Burundi,BDI,East,1993,
+Burundi,BDI,East,1992,
+Burundi,BDI,East,1991,
+Burundi,BDI,East,1990,
+Burundi,BDI,East,1989,
+Burundi,BDI,East,1988,
+Burundi,BDI,East,1987,
+Burundi,BDI,East,1986,
+Burundi,BDI,East,1985,
+Burundi,BDI,East,1984,
+Burundi,BDI,East,1983,
+Burundi,BDI,East,1982,
+Burundi,BDI,East,1981,
+Burundi,BDI,East,1980,
+Burundi,BDI,East,1979,
+Burundi,BDI,East,1978,
+Burundi,BDI,East,1977,
+Burundi,BDI,East,1976,
+Burundi,BDI,East,1975,
+Burundi,BDI,East,1974,
+Burundi,BDI,East,1973,
+Burundi,BDI,East,1972,
+Burundi,BDI,East,1971,
+Burundi,BDI,East,1970,
+Burundi,BDI,East,1969,
+Burundi,BDI,East,1968,
+Burundi,BDI,East,1967,
+Burundi,BDI,East,1966,
+Burundi,BDI,East,1965,
+Burundi,BDI,East,1964,
+Burundi,BDI,East,1963,
+Burundi,BDI,East,1962,
+Burundi,BDI,East,1961,
+Burundi,BDI,East,1960,
+Cabo Verde,CPV,West,2025,
+Cabo Verde,CPV,West,2024,98.4
+Cabo Verde,CPV,West,2023,98.6
+Cabo Verde,CPV,West,2022,97.1
+Cabo Verde,CPV,West,2021,95.5
+Cabo Verde,CPV,West,2020,93.7
+Cabo Verde,CPV,West,2019,91.4
+Cabo Verde,CPV,West,2018,90.2
+Cabo Verde,CPV,West,2017,88.6
+Cabo Verde,CPV,West,2016,87.5
+Cabo Verde,CPV,West,2015,86.4
+Cabo Verde,CPV,West,2014,85.3
+Cabo Verde,CPV,West,2013,84.3
+Cabo Verde,CPV,West,2012,83.2
+Cabo Verde,CPV,West,2011,82.3
+Cabo Verde,CPV,West,2010,81.1
+Cabo Verde,CPV,West,2009,74.1
+Cabo Verde,CPV,West,2008,72.3
+Cabo Verde,CPV,West,2007,70.5
+Cabo Verde,CPV,West,2006,68.8
+Cabo Verde,CPV,West,2005,67.0
+Cabo Verde,CPV,West,2004,65.4
+Cabo Verde,CPV,West,2003,63.7
+Cabo Verde,CPV,West,2002,58.6
+Cabo Verde,CPV,West,2001,60.3
+Cabo Verde,CPV,West,2000,58.6
+Cabo Verde,CPV,West,1999,
+Cabo Verde,CPV,West,1998,
+Cabo Verde,CPV,West,1997,
+Cabo Verde,CPV,West,1996,
+Cabo Verde,CPV,West,1995,
+Cabo Verde,CPV,West,1994,
+Cabo Verde,CPV,West,1993,
+Cabo Verde,CPV,West,1992,
+Cabo Verde,CPV,West,1991,
+Cabo Verde,CPV,West,1990,
+Cabo Verde,CPV,West,1989,
+Cabo Verde,CPV,West,1988,
+Cabo Verde,CPV,West,1987,
+Cabo Verde,CPV,West,1986,
+Cabo Verde,CPV,West,1985,
+Cabo Verde,CPV,West,1984,
+Cabo Verde,CPV,West,1983,
+Cabo Verde,CPV,West,1982,
+Cabo Verde,CPV,West,1981,
+Cabo Verde,CPV,West,1980,
+Cabo Verde,CPV,West,1979,
+Cabo Verde,CPV,West,1978,
+Cabo Verde,CPV,West,1977,
+Cabo Verde,CPV,West,1976,
+Cabo Verde,CPV,West,1975,
+Cabo Verde,CPV,West,1974,
+Cabo Verde,CPV,West,1973,
+Cabo Verde,CPV,West,1972,
+Cabo Verde,CPV,West,1971,
+Cabo Verde,CPV,West,1970,
+Cabo Verde,CPV,West,1969,
+Cabo Verde,CPV,West,1968,
+Cabo Verde,CPV,West,1967,
+Cabo Verde,CPV,West,1966,
+Cabo Verde,CPV,West,1965,
+Cabo Verde,CPV,West,1964,
+Cabo Verde,CPV,West,1963,
+Cabo Verde,CPV,West,1962,
+Cabo Verde,CPV,West,1961,
+Cabo Verde,CPV,West,1960,
+Cameroon,CMR,Central,2025,
+Cameroon,CMR,Central,2024,72.0
+Cameroon,CMR,Central,2023,72.0
+Cameroon,CMR,Central,2022,71.0
+Cameroon,CMR,Central,2021,65.4
+Cameroon,CMR,Central,2020,64.3
+Cameroon,CMR,Central,2019,63.2
+Cameroon,CMR,Central,2018,62.2
+Cameroon,CMR,Central,2017,60.9
+Cameroon,CMR,Central,2016,59.8
+Cameroon,CMR,Central,2015,58.6
+Cameroon,CMR,Central,2014,56.8
+Cameroon,CMR,Central,2013,56.3
+Cameroon,CMR,Central,2012,55.2
+Cameroon,CMR,Central,2011,53.7
+Cameroon,CMR,Central,2010,52.8
+Cameroon,CMR,Central,2009,51.7
+Cameroon,CMR,Central,2008,50.6
+Cameroon,CMR,Central,2007,48.2
+Cameroon,CMR,Central,2006,49.0
+Cameroon,CMR,Central,2005,47.2
+Cameroon,CMR,Central,2004,47.1
+Cameroon,CMR,Central,2003,45.1
+Cameroon,CMR,Central,2002,44.0
+Cameroon,CMR,Central,2001,46.2
+Cameroon,CMR,Central,2000,41.0
+Cameroon,CMR,Central,1999,40.7067756652832
+Cameroon,CMR,Central,1998,40.7
+Cameroon,CMR,Central,1997,38.435474395752
+Cameroon,CMR,Central,1996,37.2933235168457
+Cameroon,CMR,Central,1995,36.1477737426758
+Cameroon,CMR,Central,1994,34.9995040893555
+Cameroon,CMR,Central,1993,33.849193572998
+Cameroon,CMR,Central,1992,32.6975250244141
+Cameroon,CMR,Central,1991,29.0
+Cameroon,CMR,Central,1990,
+Cameroon,CMR,Central,1989,
+Cameroon,CMR,Central,1988,
+Cameroon,CMR,Central,1987,
+Cameroon,CMR,Central,1986,
+Cameroon,CMR,Central,1985,
+Cameroon,CMR,Central,1984,
+Cameroon,CMR,Central,1983,
+Cameroon,CMR,Central,1982,
+Cameroon,CMR,Central,1981,
+Cameroon,CMR,Central,1980,
+Cameroon,CMR,Central,1979,
+Cameroon,CMR,Central,1978,
+Cameroon,CMR,Central,1977,
+Cameroon,CMR,Central,1976,
+Cameroon,CMR,Central,1975,
+Cameroon,CMR,Central,1974,
+Cameroon,CMR,Central,1973,
+Cameroon,CMR,Central,1972,
+Cameroon,CMR,Central,1971,
+Cameroon,CMR,Central,1970,
+Cameroon,CMR,Central,1969,
+Cameroon,CMR,Central,1968,
+Cameroon,CMR,Central,1967,
+Cameroon,CMR,Central,1966,
+Cameroon,CMR,Central,1965,
+Cameroon,CMR,Central,1964,
+Cameroon,CMR,Central,1963,
+Cameroon,CMR,Central,1962,
+Cameroon,CMR,Central,1961,
+Cameroon,CMR,Central,1960,
+Central African Republic,CAF,Central,2025,
+Central African Republic,CAF,Central,2024,18.2
+Central African Republic,CAF,Central,2023,17.6
+Central African Republic,CAF,Central,2022,15.7
+Central African Republic,CAF,Central,2021,15.7
+Central African Republic,CAF,Central,2020,15.4
+Central African Republic,CAF,Central,2019,14.3
+Central African Republic,CAF,Central,2018,14.6
+Central African Republic,CAF,Central,2017,14.1
+Central African Republic,CAF,Central,2016,13.4
+Central African Republic,CAF,Central,2015,12.7
+Central African Republic,CAF,Central,2014,12.0
+Central African Republic,CAF,Central,2013,11.5
+Central African Republic,CAF,Central,2012,11.0
+Central African Republic,CAF,Central,2011,10.4
+Central African Republic,CAF,Central,2010,9.8
+Central African Republic,CAF,Central,2009,9.4
+Central African Republic,CAF,Central,2008,7.5
+Central African Republic,CAF,Central,2007,8.4
+Central African Republic,CAF,Central,2006,7.8
+Central African Republic,CAF,Central,2005,7.4
+Central African Republic,CAF,Central,2004,7.0
+Central African Republic,CAF,Central,2003,6.6
+Central African Republic,CAF,Central,2002,6.1
+Central African Republic,CAF,Central,2001,5.7
+Central African Republic,CAF,Central,2000,6.0
+Central African Republic,CAF,Central,1999,4.80779838562012
+Central African Republic,CAF,Central,1998,4.32142543792725
+Central African Republic,CAF,Central,1997,3.83021020889282
+Central African Republic,CAF,Central,1996,3.33491563796997
+Central African Republic,CAF,Central,1995,3.0
+Central African Republic,CAF,Central,1994,
+Central African Republic,CAF,Central,1993,
+Central African Republic,CAF,Central,1992,
+Central African Republic,CAF,Central,1991,
+Central African Republic,CAF,Central,1990,
+Central African Republic,CAF,Central,1989,
+Central African Republic,CAF,Central,1988,
+Central African Republic,CAF,Central,1987,
+Central African Republic,CAF,Central,1986,
+Central African Republic,CAF,Central,1985,
+Central African Republic,CAF,Central,1984,
+Central African Republic,CAF,Central,1983,
+Central African Republic,CAF,Central,1982,
+Central African Republic,CAF,Central,1981,
+Central African Republic,CAF,Central,1980,
+Central African Republic,CAF,Central,1979,
+Central African Republic,CAF,Central,1978,
+Central African Republic,CAF,Central,1977,
+Central African Republic,CAF,Central,1976,
+Central African Republic,CAF,Central,1975,
+Central African Republic,CAF,Central,1974,
+Central African Republic,CAF,Central,1973,
+Central African Republic,CAF,Central,1972,
+Central African Republic,CAF,Central,1971,
+Central African Republic,CAF,Central,1970,
+Central African Republic,CAF,Central,1969,
+Central African Republic,CAF,Central,1968,
+Central African Republic,CAF,Central,1967,
+Central African Republic,CAF,Central,1966,
+Central African Republic,CAF,Central,1965,
+Central African Republic,CAF,Central,1964,
+Central African Republic,CAF,Central,1963,
+Central African Republic,CAF,Central,1962,
+Central African Republic,CAF,Central,1961,
+Central African Republic,CAF,Central,1960,
+Chad,TCD,Central,2025,
+Chad,TCD,Central,2024,13.4
+Chad,TCD,Central,2023,12.0
+Chad,TCD,Central,2022,11.7
+Chad,TCD,Central,2021,11.3
+Chad,TCD,Central,2020,10.9
+Chad,TCD,Central,2019,8.4
+Chad,TCD,Central,2018,10.1
+Chad,TCD,Central,2017,10.9
+Chad,TCD,Central,2016,9.2
+Chad,TCD,Central,2015,7.7
+Chad,TCD,Central,2014,8.4
+Chad,TCD,Central,2013,8.1
+Chad,TCD,Central,2012,7.8
+Chad,TCD,Central,2011,9.0
+Chad,TCD,Central,2010,6.4
+Chad,TCD,Central,2009,6.3
+Chad,TCD,Central,2008,5.9
+Chad,TCD,Central,2007,5.5
+Chad,TCD,Central,2006,5.1
+Chad,TCD,Central,2005,4.8
+Chad,TCD,Central,2004,3.5
+Chad,TCD,Central,2003,4.1
+Chad,TCD,Central,2002,3.8
+Chad,TCD,Central,2001,3.4
+Chad,TCD,Central,2000,3.1
+Chad,TCD,Central,1999,2.80621337890625
+Chad,TCD,Central,1998,2.42038726806641
+Chad,TCD,Central,1997,2.3
+Chad,TCD,Central,1996,
+Chad,TCD,Central,1995,
+Chad,TCD,Central,1994,
+Chad,TCD,Central,1993,
+Chad,TCD,Central,1992,
+Chad,TCD,Central,1991,
+Chad,TCD,Central,1990,
+Chad,TCD,Central,1989,
+Chad,TCD,Central,1988,
+Chad,TCD,Central,1987,
+Chad,TCD,Central,1986,
+Chad,TCD,Central,1985,
+Chad,TCD,Central,1984,
+Chad,TCD,Central,1983,
+Chad,TCD,Central,1982,
+Chad,TCD,Central,1981,
+Chad,TCD,Central,1980,
+Chad,TCD,Central,1979,
+Chad,TCD,Central,1978,
+Chad,TCD,Central,1977,
+Chad,TCD,Central,1976,
+Chad,TCD,Central,1975,
+Chad,TCD,Central,1974,
+Chad,TCD,Central,1973,
+Chad,TCD,Central,1972,
+Chad,TCD,Central,1971,
+Chad,TCD,Central,1970,
+Chad,TCD,Central,1969,
+Chad,TCD,Central,1968,
+Chad,TCD,Central,1967,
+Chad,TCD,Central,1966,
+Chad,TCD,Central,1965,
+Chad,TCD,Central,1964,
+Chad,TCD,Central,1963,
+Chad,TCD,Central,1962,
+Chad,TCD,Central,1961,
+Chad,TCD,Central,1960,
+Comoros,COM,East,2025,
+Comoros,COM,East,2024,91.7
+Comoros,COM,East,2023,89.8
+Comoros,COM,East,2022,89.9
+Comoros,COM,East,2021,87.9
+Comoros,COM,East,2020,85.6
+Comoros,COM,East,2019,83.3
+Comoros,COM,East,2018,81.0
+Comoros,COM,East,2017,78.7
+Comoros,COM,East,2016,76.4
+Comoros,COM,East,2015,74.1
+Comoros,COM,East,2014,71.8
+Comoros,COM,East,2013,69.4
+Comoros,COM,East,2012,69.3
+Comoros,COM,East,2011,69.3
+Comoros,COM,East,2010,69.7
+Comoros,COM,East,2009,60.1
+Comoros,COM,East,2008,57.8
+Comoros,COM,East,2007,55.5
+Comoros,COM,East,2006,53.2
+Comoros,COM,East,2005,51.0
+Comoros,COM,East,2004,48.7
+Comoros,COM,East,2003,46.5
+Comoros,COM,East,2002,44.8
+Comoros,COM,East,2001,42.0
+Comoros,COM,East,2000,39.8
+Comoros,COM,East,1999,37.421802520752
+Comoros,COM,East,1998,35.0945281982422
+Comoros,COM,East,1997,32.7624130249023
+Comoros,COM,East,1996,28.9
+Comoros,COM,East,1995,
+Comoros,COM,East,1994,
+Comoros,COM,East,1993,
+Comoros,COM,East,1992,
+Comoros,COM,East,1991,
+Comoros,COM,East,1990,
+Comoros,COM,East,1989,
+Comoros,COM,East,1988,
+Comoros,COM,East,1987,
+Comoros,COM,East,1986,
+Comoros,COM,East,1985,
+Comoros,COM,East,1984,
+Comoros,COM,East,1983,
+Comoros,COM,East,1982,
+Comoros,COM,East,1981,
+Comoros,COM,East,1980,
+Comoros,COM,East,1979,
+Comoros,COM,East,1978,
+Comoros,COM,East,1977,
+Comoros,COM,East,1976,
+Comoros,COM,East,1975,
+Comoros,COM,East,1974,
+Comoros,COM,East,1973,
+Comoros,COM,East,1972,
+Comoros,COM,East,1971,
+Comoros,COM,East,1970,
+Comoros,COM,East,1969,
+Comoros,COM,East,1968,
+Comoros,COM,East,1967,
+Comoros,COM,East,1966,
+Comoros,COM,East,1965,
+Comoros,COM,East,1964,
+Comoros,COM,East,1963,
+Comoros,COM,East,1962,
+Comoros,COM,East,1961,
+Comoros,COM,East,1960,
+Republic of the Congo,COG,Central,2025,
+Republic of the Congo,COG,Central,2024,53.0
+Republic of the Congo,COG,Central,2023,51.3
+Republic of the Congo,COG,Central,2022,50.6
+Republic of the Congo,COG,Central,2021,49.7
+Republic of the Congo,COG,Central,2020,48.7
+Republic of the Congo,COG,Central,2019,47.7
+Republic of the Congo,COG,Central,2018,47.0
+Republic of the Congo,COG,Central,2017,46.2
+Republic of the Congo,COG,Central,2016,45.3
+Republic of the Congo,COG,Central,2015,44.3
+Republic of the Congo,COG,Central,2014,43.4
+Republic of the Congo,COG,Central,2013,42.5
+Republic of the Congo,COG,Central,2012,41.6
+Republic of the Congo,COG,Central,2011,40.8
+Republic of the Congo,COG,Central,2010,40.0
+Republic of the Congo,COG,Central,2009,37.1
+Republic of the Congo,COG,Central,2008,36.8
+Republic of the Congo,COG,Central,2007,35.8
+Republic of the Congo,COG,Central,2006,34.9
+Republic of the Congo,COG,Central,2005,33.8
+Republic of the Congo,COG,Central,2004,33.0
+Republic of the Congo,COG,Central,2003,32.1
+Republic of the Congo,COG,Central,2002,31.2
+Republic of the Congo,COG,Central,2001,30.3
+Republic of the Congo,COG,Central,2000,29.4
+Republic of the Congo,COG,Central,1999,
+Republic of the Congo,COG,Central,1998,
+Republic of the Congo,COG,Central,1997,
+Republic of the Congo,COG,Central,1996,
+Republic of the Congo,COG,Central,1995,
+Republic of the Congo,COG,Central,1994,
+Republic of the Congo,COG,Central,1993,
+Republic of the Congo,COG,Central,1992,
+Republic of the Congo,COG,Central,1991,
+Republic of the Congo,COG,Central,1990,
+Republic of the Congo,COG,Central,1989,
+Republic of the Congo,COG,Central,1988,
+Republic of the Congo,COG,Central,1987,
+Republic of the Congo,COG,Central,1986,
+Republic of the Congo,COG,Central,1985,
+Republic of the Congo,COG,Central,1984,
+Republic of the Congo,COG,Central,1983,
+Republic of the Congo,COG,Central,1982,
+Republic of the Congo,COG,Central,1981,
+Republic of the Congo,COG,Central,1980,
+Republic of the Congo,COG,Central,1979,
+Republic of the Congo,COG,Central,1978,
+Republic of the Congo,COG,Central,1977,
+Republic of the Congo,COG,Central,1976,
+Republic of the Congo,COG,Central,1975,
+Republic of the Congo,COG,Central,1974,
+Republic of the Congo,COG,Central,1973,
+Republic of the Congo,COG,Central,1972,
+Republic of the Congo,COG,Central,1971,
+Republic of the Congo,COG,Central,1970,
+Republic of the Congo,COG,Central,1969,
+Republic of the Congo,COG,Central,1968,
+Republic of the Congo,COG,Central,1967,
+Republic of the Congo,COG,Central,1966,
+Republic of the Congo,COG,Central,1965,
+Republic of the Congo,COG,Central,1964,
+Republic of the Congo,COG,Central,1963,
+Republic of the Congo,COG,Central,1962,
+Republic of the Congo,COG,Central,1961,
+Republic of the Congo,COG,Central,1960,
+Côte d'Ivoire,CIV,West,2025,
+Côte d'Ivoire,CIV,West,2024,72.9
+Côte d'Ivoire,CIV,West,2023,72.4
+Côte d'Ivoire,CIV,West,2022,70.4
+Côte d'Ivoire,CIV,West,2021,71.1
+Côte d'Ivoire,CIV,West,2020,69.9
+Côte d'Ivoire,CIV,West,2019,68.6
+Côte d'Ivoire,CIV,West,2018,67.1
+Côte d'Ivoire,CIV,West,2017,65.6
+Côte d'Ivoire,CIV,West,2016,64.3
+Côte d'Ivoire,CIV,West,2015,62.6
+Côte d'Ivoire,CIV,West,2014,61.9
+Côte d'Ivoire,CIV,West,2013,61.5
+Côte d'Ivoire,CIV,West,2012,55.8
+Côte d'Ivoire,CIV,West,2011,55.8
+Côte d'Ivoire,CIV,West,2010,58.4
+Côte d'Ivoire,CIV,West,2009,57.3
+Côte d'Ivoire,CIV,West,2008,60.3
+Côte d'Ivoire,CIV,West,2007,55.3
+Côte d'Ivoire,CIV,West,2006,60.2
+Côte d'Ivoire,CIV,West,2005,58.9
+Côte d'Ivoire,CIV,West,2004,52.4
+Côte d'Ivoire,CIV,West,2003,51.5
+Côte d'Ivoire,CIV,West,2002,51.4
+Côte d'Ivoire,CIV,West,2001,49.7
+Côte d'Ivoire,CIV,West,2000,48.7
+Côte d'Ivoire,CIV,West,1999,48.2
+Côte d'Ivoire,CIV,West,1998,46.6712455749512
+Côte d'Ivoire,CIV,West,1997,45.6617698669434
+Côte d'Ivoire,CIV,West,1996,44.6482124328613
+Côte d'Ivoire,CIV,West,1995,43.6312522888184
+Côte d'Ivoire,CIV,West,1994,36.5
+Côte d'Ivoire,CIV,West,1993,
+Côte d'Ivoire,CIV,West,1992,
+Côte d'Ivoire,CIV,West,1991,
+Côte d'Ivoire,CIV,West,1990,
+Côte d'Ivoire,CIV,West,1989,
+Côte d'Ivoire,CIV,West,1988,
+Côte d'Ivoire,CIV,West,1987,
+Côte d'Ivoire,CIV,West,1986,
+Côte d'Ivoire,CIV,West,1985,
+Côte d'Ivoire,CIV,West,1984,
+Côte d'Ivoire,CIV,West,1983,
+Côte d'Ivoire,CIV,West,1982,
+Côte d'Ivoire,CIV,West,1981,
+Côte d'Ivoire,CIV,West,1980,
+Côte d'Ivoire,CIV,West,1979,
+Côte d'Ivoire,CIV,West,1978,
+Côte d'Ivoire,CIV,West,1977,
+Côte d'Ivoire,CIV,West,1976,
+Côte d'Ivoire,CIV,West,1975,
+Côte d'Ivoire,CIV,West,1974,
+Côte d'Ivoire,CIV,West,1973,
+Côte d'Ivoire,CIV,West,1972,
+Côte d'Ivoire,CIV,West,1971,
+Côte d'Ivoire,CIV,West,1970,
+Côte d'Ivoire,CIV,West,1969,
+Côte d'Ivoire,CIV,West,1968,
+Côte d'Ivoire,CIV,West,1967,
+Côte d'Ivoire,CIV,West,1966,
+Côte d'Ivoire,CIV,West,1965,
+Côte d'Ivoire,CIV,West,1964,
+Côte d'Ivoire,CIV,West,1963,
+Côte d'Ivoire,CIV,West,1962,
+Côte d'Ivoire,CIV,West,1961,
+Côte d'Ivoire,CIV,West,1960,
+Democratic Republic of the Congo,COD,Central,2025,
+Democratic Republic of the Congo,COD,Central,2024,22.5
+Democratic Republic of the Congo,COD,Central,2023,22.1
+Democratic Republic of the Congo,COD,Central,2022,21.5
+Democratic Republic of the Congo,COD,Central,2021,20.8
+Democratic Republic of the Congo,COD,Central,2020,20.1
+Democratic Republic of the Congo,COD,Central,2019,19.1
+Democratic Republic of the Congo,COD,Central,2018,18.7
+Democratic Republic of the Congo,COD,Central,2017,18.0
+Democratic Republic of the Congo,COD,Central,2016,17.3
+Democratic Republic of the Congo,COD,Central,2015,16.6
+Democratic Republic of the Congo,COD,Central,2014,13.5
+Democratic Republic of the Congo,COD,Central,2013,15.2
+Democratic Republic of the Congo,COD,Central,2012,15.4
+Democratic Republic of the Congo,COD,Central,2011,13.7
+Democratic Republic of the Congo,COD,Central,2010,13.0
+Democratic Republic of the Congo,COD,Central,2009,12.3
+Democratic Republic of the Congo,COD,Central,2008,11.6
+Democratic Republic of the Congo,COD,Central,2007,15.2
+Democratic Republic of the Congo,COD,Central,2006,10.2
+Democratic Republic of the Congo,COD,Central,2005,6.0
+Democratic Republic of the Congo,COD,Central,2004,9.0
+Democratic Republic of the Congo,COD,Central,2003,8.3
+Democratic Republic of the Congo,COD,Central,2002,7.7
+Democratic Republic of the Congo,COD,Central,2001,7.1
+Democratic Republic of the Congo,COD,Central,2000,6.7
+Democratic Republic of the Congo,COD,Central,1999,
+Democratic Republic of the Congo,COD,Central,1998,
+Democratic Republic of the Congo,COD,Central,1997,
+Democratic Republic of the Congo,COD,Central,1996,
+Democratic Republic of the Congo,COD,Central,1995,
+Democratic Republic of the Congo,COD,Central,1994,
+Democratic Republic of the Congo,COD,Central,1993,
+Democratic Republic of the Congo,COD,Central,1992,
+Democratic Republic of the Congo,COD,Central,1991,
+Democratic Republic of the Congo,COD,Central,1990,
+Democratic Republic of the Congo,COD,Central,1989,
+Democratic Republic of the Congo,COD,Central,1988,
+Democratic Republic of the Congo,COD,Central,1987,
+Democratic Republic of the Congo,COD,Central,1986,
+Democratic Republic of the Congo,COD,Central,1985,
+Democratic Republic of the Congo,COD,Central,1984,
+Democratic Republic of the Congo,COD,Central,1983,
+Democratic Republic of the Congo,COD,Central,1982,
+Democratic Republic of the Congo,COD,Central,1981,
+Democratic Republic of the Congo,COD,Central,1980,
+Democratic Republic of the Congo,COD,Central,1979,
+Democratic Republic of the Congo,COD,Central,1978,
+Democratic Republic of the Congo,COD,Central,1977,
+Democratic Republic of the Congo,COD,Central,1976,
+Democratic Republic of the Congo,COD,Central,1975,
+Democratic Republic of the Congo,COD,Central,1974,
+Democratic Republic of the Congo,COD,Central,1973,
+Democratic Republic of the Congo,COD,Central,1972,
+Democratic Republic of the Congo,COD,Central,1971,
+Democratic Republic of the Congo,COD,Central,1970,
+Democratic Republic of the Congo,COD,Central,1969,
+Democratic Republic of the Congo,COD,Central,1968,
+Democratic Republic of the Congo,COD,Central,1967,
+Democratic Republic of the Congo,COD,Central,1966,
+Democratic Republic of the Congo,COD,Central,1965,
+Democratic Republic of the Congo,COD,Central,1964,
+Democratic Republic of the Congo,COD,Central,1963,
+Democratic Republic of the Congo,COD,Central,1962,
+Democratic Republic of the Congo,COD,Central,1961,
+Democratic Republic of the Congo,COD,Central,1960,
+Djibouti,DJI,East,2025,
+Djibouti,DJI,East,2024,69.2
+Djibouti,DJI,East,2023,65.2
+Djibouti,DJI,East,2022,65.0
+Djibouti,DJI,East,2021,65.4
+Djibouti,DJI,East,2020,64.5
+Djibouti,DJI,East,2019,64.7
+Djibouti,DJI,East,2018,62.4
+Djibouti,DJI,East,2017,60.2
+Djibouti,DJI,East,2016,59.8
+Djibouti,DJI,East,2015,59.1
+Djibouti,DJI,East,2014,58.9
+Djibouti,DJI,East,2013,58.6
+Djibouti,DJI,East,2012,54.6
+Djibouti,DJI,East,2011,58.1
+Djibouti,DJI,East,2010,57.9
+Djibouti,DJI,East,2009,57.6
+Djibouti,DJI,East,2008,57.4
+Djibouti,DJI,East,2007,57.2
+Djibouti,DJI,East,2006,55.5
+Djibouti,DJI,East,2005,56.8
+Djibouti,DJI,East,2004,56.6
+Djibouti,DJI,East,2003,56.4
+Djibouti,DJI,East,2002,49.7
+Djibouti,DJI,East,2001,56.1
+Djibouti,DJI,East,2000,56.0
+Djibouti,DJI,East,1999,56.3451690673828
+Djibouti,DJI,East,1998,56.3222541809082
+Djibouti,DJI,East,1997,56.2944946289063
+Djibouti,DJI,East,1996,62.0
+Djibouti,DJI,East,1995,
+Djibouti,DJI,East,1994,
+Djibouti,DJI,East,1993,
+Djibouti,DJI,East,1992,
+Djibouti,DJI,East,1991,
+Djibouti,DJI,East,1990,
+Djibouti,DJI,East,1989,
+Djibouti,DJI,East,1988,
+Djibouti,DJI,East,1987,
+Djibouti,DJI,East,1986,
+Djibouti,DJI,East,1985,
+Djibouti,DJI,East,1984,
+Djibouti,DJI,East,1983,
+Djibouti,DJI,East,1982,
+Djibouti,DJI,East,1981,
+Djibouti,DJI,East,1980,
+Djibouti,DJI,East,1979,
+Djibouti,DJI,East,1978,
+Djibouti,DJI,East,1977,
+Djibouti,DJI,East,1976,
+Djibouti,DJI,East,1975,
+Djibouti,DJI,East,1974,
+Djibouti,DJI,East,1973,
+Djibouti,DJI,East,1972,
+Djibouti,DJI,East,1971,
+Djibouti,DJI,East,1970,
+Djibouti,DJI,East,1969,
+Djibouti,DJI,East,1968,
+Djibouti,DJI,East,1967,
+Djibouti,DJI,East,1966,
+Djibouti,DJI,East,1965,
+Djibouti,DJI,East,1964,
+Djibouti,DJI,East,1963,
+Djibouti,DJI,East,1962,
+Djibouti,DJI,East,1961,
+Djibouti,DJI,East,1960,
+Egypt,EGY,North,2025,
+Egypt,EGY,North,2024,100.0
+Egypt,EGY,North,2023,100.0
+Egypt,EGY,North,2022,100.0
+Egypt,EGY,North,2021,100.0
+Egypt,EGY,North,2020,100.0
+Egypt,EGY,North,2019,100.0
+Egypt,EGY,North,2018,100.0
+Egypt,EGY,North,2017,100.0
+Egypt,EGY,North,2016,100.0
+Egypt,EGY,North,2015,99.3
+Egypt,EGY,North,2014,99.8
+Egypt,EGY,North,2013,99.9
+Egypt,EGY,North,2012,99.7
+Egypt,EGY,North,2011,99.4
+Egypt,EGY,North,2010,99.4
+Egypt,EGY,North,2009,98.9
+Egypt,EGY,North,2008,99.8
+Egypt,EGY,North,2007,98.4
+Egypt,EGY,North,2006,99.0
+Egypt,EGY,North,2005,99.4
+Egypt,EGY,North,2004,97.8
+Egypt,EGY,North,2003,98.8
+Egypt,EGY,North,2002,97.5
+Egypt,EGY,North,2001,97.4
+Egypt,EGY,North,2000,97.7
+Egypt,EGY,North,1999,96.8857345581055
+Egypt,EGY,North,1998,96.6465225219727
+Egypt,EGY,North,1997,96.4024658203125
+Egypt,EGY,North,1996,96.1543273925781
+Egypt,EGY,North,1995,95.5
+Egypt,EGY,North,1994,95.6485366821289
+Egypt,EGY,North,1993,95.3922424316406
+Egypt,EGY,North,1992,93.4
+Egypt,EGY,North,1991,
+Egypt,EGY,North,1990,
+Egypt,EGY,North,1989,
+Egypt,EGY,North,1988,
+Egypt,EGY,North,1987,
+Egypt,EGY,North,1986,
+Egypt,EGY,North,1985,
+Egypt,EGY,North,1984,
+Egypt,EGY,North,1983,
+Egypt,EGY,North,1982,
+Egypt,EGY,North,1981,
+Egypt,EGY,North,1980,
+Egypt,EGY,North,1979,
+Egypt,EGY,North,1978,
+Egypt,EGY,North,1977,
+Egypt,EGY,North,1976,
+Egypt,EGY,North,1975,
+Egypt,EGY,North,1974,
+Egypt,EGY,North,1973,
+Egypt,EGY,North,1972,
+Egypt,EGY,North,1971,
+Egypt,EGY,North,1970,
+Egypt,EGY,North,1969,
+Egypt,EGY,North,1968,
+Egypt,EGY,North,1967,
+Egypt,EGY,North,1966,
+Egypt,EGY,North,1965,
+Egypt,EGY,North,1964,
+Egypt,EGY,North,1963,
+Egypt,EGY,North,1962,
+Egypt,EGY,North,1961,
+Egypt,EGY,North,1960,
+Equatorial Guinea,GNQ,Central,2025,
+Equatorial Guinea,GNQ,Central,2024,65.1
+Equatorial Guinea,GNQ,Central,2023,66.9
+Equatorial Guinea,GNQ,Central,2022,67.0
+Equatorial Guinea,GNQ,Central,2021,66.8
+Equatorial Guinea,GNQ,Central,2020,66.7
+Equatorial Guinea,GNQ,Central,2019,66.6
+Equatorial Guinea,GNQ,Central,2018,66.5
+Equatorial Guinea,GNQ,Central,2017,66.4
+Equatorial Guinea,GNQ,Central,2016,66.2
+Equatorial Guinea,GNQ,Central,2015,66.1
+Equatorial Guinea,GNQ,Central,2014,66.0
+Equatorial Guinea,GNQ,Central,2013,65.9
+Equatorial Guinea,GNQ,Central,2012,65.7
+Equatorial Guinea,GNQ,Central,2011,66.1
+Equatorial Guinea,GNQ,Central,2010,66.1
+Equatorial Guinea,GNQ,Central,2009,65.4
+Equatorial Guinea,GNQ,Central,2008,65.2
+Equatorial Guinea,GNQ,Central,2007,65.1
+Equatorial Guinea,GNQ,Central,2006,65.1
+Equatorial Guinea,GNQ,Central,2005,65.0
+Equatorial Guinea,GNQ,Central,2004,64.9
+Equatorial Guinea,GNQ,Central,2003,64.9
+Equatorial Guinea,GNQ,Central,2002,64.9
+Equatorial Guinea,GNQ,Central,2001,64.9
+Equatorial Guinea,GNQ,Central,2000,64.8
+Equatorial Guinea,GNQ,Central,1999,
+Equatorial Guinea,GNQ,Central,1998,
+Equatorial Guinea,GNQ,Central,1997,
+Equatorial Guinea,GNQ,Central,1996,
+Equatorial Guinea,GNQ,Central,1995,
+Equatorial Guinea,GNQ,Central,1994,
+Equatorial Guinea,GNQ,Central,1993,
+Equatorial Guinea,GNQ,Central,1992,
+Equatorial Guinea,GNQ,Central,1991,
+Equatorial Guinea,GNQ,Central,1990,
+Equatorial Guinea,GNQ,Central,1989,
+Equatorial Guinea,GNQ,Central,1988,
+Equatorial Guinea,GNQ,Central,1987,
+Equatorial Guinea,GNQ,Central,1986,
+Equatorial Guinea,GNQ,Central,1985,
+Equatorial Guinea,GNQ,Central,1984,
+Equatorial Guinea,GNQ,Central,1983,
+Equatorial Guinea,GNQ,Central,1982,
+Equatorial Guinea,GNQ,Central,1981,
+Equatorial Guinea,GNQ,Central,1980,
+Equatorial Guinea,GNQ,Central,1979,
+Equatorial Guinea,GNQ,Central,1978,
+Equatorial Guinea,GNQ,Central,1977,
+Equatorial Guinea,GNQ,Central,1976,
+Equatorial Guinea,GNQ,Central,1975,
+Equatorial Guinea,GNQ,Central,1974,
+Equatorial Guinea,GNQ,Central,1973,
+Equatorial Guinea,GNQ,Central,1972,
+Equatorial Guinea,GNQ,Central,1971,
+Equatorial Guinea,GNQ,Central,1970,
+Equatorial Guinea,GNQ,Central,1969,
+Equatorial Guinea,GNQ,Central,1968,
+Equatorial Guinea,GNQ,Central,1967,
+Equatorial Guinea,GNQ,Central,1966,
+Equatorial Guinea,GNQ,Central,1965,
+Equatorial Guinea,GNQ,Central,1964,
+Equatorial Guinea,GNQ,Central,1963,
+Equatorial Guinea,GNQ,Central,1962,
+Equatorial Guinea,GNQ,Central,1961,
+Equatorial Guinea,GNQ,Central,1960,
+Eritrea,ERI,East,2025,
+Eritrea,ERI,East,2024,55.3
+Eritrea,ERI,East,2023,54.4
+Eritrea,ERI,East,2022,55.4
+Eritrea,ERI,East,2021,52.5
+Eritrea,ERI,East,2020,51.4
+Eritrea,ERI,East,2019,50.3
+Eritrea,ERI,East,2018,49.1
+Eritrea,ERI,East,2017,48.0
+Eritrea,ERI,East,2016,46.9
+Eritrea,ERI,East,2015,45.8
+Eritrea,ERI,East,2014,44.6
+Eritrea,ERI,East,2013,43.5
+Eritrea,ERI,East,2012,42.3
+Eritrea,ERI,East,2011,41.2
+Eritrea,ERI,East,2010,40.1
+Eritrea,ERI,East,2009,38.9
+Eritrea,ERI,East,2008,37.8
+Eritrea,ERI,East,2007,36.7
+Eritrea,ERI,East,2006,35.6
+Eritrea,ERI,East,2005,34.5
+Eritrea,ERI,East,2004,33.4
+Eritrea,ERI,East,2003,32.4
+Eritrea,ERI,East,2002,32.2
+Eritrea,ERI,East,2001,30.3
+Eritrea,ERI,East,2000,29.3
+Eritrea,ERI,East,1999,28.0999355316162
+Eritrea,ERI,East,1998,26.9896945953369
+Eritrea,ERI,East,1997,25.8746109008789
+Eritrea,ERI,East,1996,24.7554473876953
+Eritrea,ERI,East,1995,22.9
+Eritrea,ERI,East,1994,
+Eritrea,ERI,East,1993,
+Eritrea,ERI,East,1992,
+Eritrea,ERI,East,1991,
+Eritrea,ERI,East,1990,
+Eritrea,ERI,East,1989,
+Eritrea,ERI,East,1988,
+Eritrea,ERI,East,1987,
+Eritrea,ERI,East,1986,
+Eritrea,ERI,East,1985,
+Eritrea,ERI,East,1984,
+Eritrea,ERI,East,1983,
+Eritrea,ERI,East,1982,
+Eritrea,ERI,East,1981,
+Eritrea,ERI,East,1980,
+Eritrea,ERI,East,1979,
+Eritrea,ERI,East,1978,
+Eritrea,ERI,East,1977,
+Eritrea,ERI,East,1976,
+Eritrea,ERI,East,1975,
+Eritrea,ERI,East,1974,
+Eritrea,ERI,East,1973,
+Eritrea,ERI,East,1972,
+Eritrea,ERI,East,1971,
+Eritrea,ERI,East,1970,
+Eritrea,ERI,East,1969,
+Eritrea,ERI,East,1968,
+Eritrea,ERI,East,1967,
+Eritrea,ERI,East,1966,
+Eritrea,ERI,East,1965,
+Eritrea,ERI,East,1964,
+Eritrea,ERI,East,1963,
+Eritrea,ERI,East,1962,
+Eritrea,ERI,East,1961,
+Eritrea,ERI,East,1960,
+Eswatini,SWZ,Southern,2025,
+Eswatini,SWZ,Southern,2024,89.3
+Eswatini,SWZ,Southern,2023,86.4
+Eswatini,SWZ,Southern,2022,82.3
+Eswatini,SWZ,Southern,2021,82.9
+Eswatini,SWZ,Southern,2020,80.0
+Eswatini,SWZ,Southern,2019,77.0
+Eswatini,SWZ,Southern,2018,74.0
+Eswatini,SWZ,Southern,2017,73.5
+Eswatini,SWZ,Southern,2016,63.4
+Eswatini,SWZ,Southern,2015,64.1
+Eswatini,SWZ,Southern,2014,65.0
+Eswatini,SWZ,Southern,2013,57.5
+Eswatini,SWZ,Southern,2012,54.3
+Eswatini,SWZ,Southern,2011,51.2
+Eswatini,SWZ,Southern,2010,45.6
+Eswatini,SWZ,Southern,2009,38.6
+Eswatini,SWZ,Southern,2008,42.6
+Eswatini,SWZ,Southern,2007,39.8
+Eswatini,SWZ,Southern,2006,35.2
+Eswatini,SWZ,Southern,2005,34.2
+Eswatini,SWZ,Southern,2004,31.4
+Eswatini,SWZ,Southern,2003,28.7
+Eswatini,SWZ,Southern,2002,25.9
+Eswatini,SWZ,Southern,2001,26.9
+Eswatini,SWZ,Southern,2000,20.4
+Eswatini,SWZ,Southern,1999,
+Eswatini,SWZ,Southern,1998,
+Eswatini,SWZ,Southern,1997,
+Eswatini,SWZ,Southern,1996,
+Eswatini,SWZ,Southern,1995,
+Eswatini,SWZ,Southern,1994,
+Eswatini,SWZ,Southern,1993,
+Eswatini,SWZ,Southern,1992,
+Eswatini,SWZ,Southern,1991,
+Eswatini,SWZ,Southern,1990,
+Eswatini,SWZ,Southern,1989,
+Eswatini,SWZ,Southern,1988,
+Eswatini,SWZ,Southern,1987,
+Eswatini,SWZ,Southern,1986,
+Eswatini,SWZ,Southern,1985,
+Eswatini,SWZ,Southern,1984,
+Eswatini,SWZ,Southern,1983,
+Eswatini,SWZ,Southern,1982,
+Eswatini,SWZ,Southern,1981,
+Eswatini,SWZ,Southern,1980,
+Eswatini,SWZ,Southern,1979,
+Eswatini,SWZ,Southern,1978,
+Eswatini,SWZ,Southern,1977,
+Eswatini,SWZ,Southern,1976,
+Eswatini,SWZ,Southern,1975,
+Eswatini,SWZ,Southern,1974,
+Eswatini,SWZ,Southern,1973,
+Eswatini,SWZ,Southern,1972,
+Eswatini,SWZ,Southern,1971,
+Eswatini,SWZ,Southern,1970,
+Eswatini,SWZ,Southern,1969,
+Eswatini,SWZ,Southern,1968,
+Eswatini,SWZ,Southern,1967,
+Eswatini,SWZ,Southern,1966,
+Eswatini,SWZ,Southern,1965,
+Eswatini,SWZ,Southern,1964,
+Eswatini,SWZ,Southern,1963,
+Eswatini,SWZ,Southern,1962,
+Eswatini,SWZ,Southern,1961,
+Eswatini,SWZ,Southern,1960,
+Ethiopia,ETH,East,2025,
+Ethiopia,ETH,East,2024,56.6
+Ethiopia,ETH,East,2023,55.4
+Ethiopia,ETH,East,2022,55.0
+Ethiopia,ETH,East,2021,54.2
+Ethiopia,ETH,East,2020,51.1
+Ethiopia,ETH,East,2019,48.0
+Ethiopia,ETH,East,2018,44.8
+Ethiopia,ETH,East,2017,44.3
+Ethiopia,ETH,East,2016,42.9
+Ethiopia,ETH,East,2015,29.0
+Ethiopia,ETH,East,2014,27.2
+Ethiopia,ETH,East,2013,30.8
+Ethiopia,ETH,East,2012,29.0
+Ethiopia,ETH,East,2011,23.0
+Ethiopia,ETH,East,2010,25.5
+Ethiopia,ETH,East,2009,23.7
+Ethiopia,ETH,East,2008,22.0
+Ethiopia,ETH,East,2007,20.3
+Ethiopia,ETH,East,2006,18.6
+Ethiopia,ETH,East,2005,14.0
+Ethiopia,ETH,East,2004,15.2
+Ethiopia,ETH,East,2003,13.5
+Ethiopia,ETH,East,2002,11.9
+Ethiopia,ETH,East,2001,10.2
+Ethiopia,ETH,East,2000,12.7
+Ethiopia,ETH,East,1999,
+Ethiopia,ETH,East,1998,
+Ethiopia,ETH,East,1997,
+Ethiopia,ETH,East,1996,
+Ethiopia,ETH,East,1995,
+Ethiopia,ETH,East,1994,
+Ethiopia,ETH,East,1993,
+Ethiopia,ETH,East,1992,
+Ethiopia,ETH,East,1991,
+Ethiopia,ETH,East,1990,
+Ethiopia,ETH,East,1989,
+Ethiopia,ETH,East,1988,
+Ethiopia,ETH,East,1987,
+Ethiopia,ETH,East,1986,
+Ethiopia,ETH,East,1985,
+Ethiopia,ETH,East,1984,
+Ethiopia,ETH,East,1983,
+Ethiopia,ETH,East,1982,
+Ethiopia,ETH,East,1981,
+Ethiopia,ETH,East,1980,
+Ethiopia,ETH,East,1979,
+Ethiopia,ETH,East,1978,
+Ethiopia,ETH,East,1977,
+Ethiopia,ETH,East,1976,
+Ethiopia,ETH,East,1975,
+Ethiopia,ETH,East,1974,
+Ethiopia,ETH,East,1973,
+Ethiopia,ETH,East,1972,
+Ethiopia,ETH,East,1971,
+Ethiopia,ETH,East,1970,
+Ethiopia,ETH,East,1969,
+Ethiopia,ETH,East,1968,
+Ethiopia,ETH,East,1967,
+Ethiopia,ETH,East,1966,
+Ethiopia,ETH,East,1965,
+Ethiopia,ETH,East,1964,
+Ethiopia,ETH,East,1963,
+Ethiopia,ETH,East,1962,
+Ethiopia,ETH,East,1961,
+Ethiopia,ETH,East,1960,
+Gabon,GAB,Central,2025,
+Gabon,GAB,Central,2024,95.1
+Gabon,GAB,Central,2023,94.1
+Gabon,GAB,Central,2022,93.5
+Gabon,GAB,Central,2021,91.8
+Gabon,GAB,Central,2020,91.1
+Gabon,GAB,Central,2019,90.3
+Gabon,GAB,Central,2018,89.6
+Gabon,GAB,Central,2017,86.3
+Gabon,GAB,Central,2016,88.1
+Gabon,GAB,Central,2015,87.3
+Gabon,GAB,Central,2014,87.1
+Gabon,GAB,Central,2013,86.4
+Gabon,GAB,Central,2012,89.3
+Gabon,GAB,Central,2011,88.7
+Gabon,GAB,Central,2010,89.3
+Gabon,GAB,Central,2009,82.7
+Gabon,GAB,Central,2008,82.0
+Gabon,GAB,Central,2007,81.3
+Gabon,GAB,Central,2006,80.5
+Gabon,GAB,Central,2005,81.6
+Gabon,GAB,Central,2004,79.2
+Gabon,GAB,Central,2003,78.5
+Gabon,GAB,Central,2002,77.8
+Gabon,GAB,Central,2001,77.2
+Gabon,GAB,Central,2000,73.6
+Gabon,GAB,Central,1999,
+Gabon,GAB,Central,1998,
+Gabon,GAB,Central,1997,
+Gabon,GAB,Central,1996,
+Gabon,GAB,Central,1995,
+Gabon,GAB,Central,1994,
+Gabon,GAB,Central,1993,
+Gabon,GAB,Central,1992,
+Gabon,GAB,Central,1991,
+Gabon,GAB,Central,1990,
+Gabon,GAB,Central,1989,
+Gabon,GAB,Central,1988,
+Gabon,GAB,Central,1987,
+Gabon,GAB,Central,1986,
+Gabon,GAB,Central,1985,
+Gabon,GAB,Central,1984,
+Gabon,GAB,Central,1983,
+Gabon,GAB,Central,1982,
+Gabon,GAB,Central,1981,
+Gabon,GAB,Central,1980,
+Gabon,GAB,Central,1979,
+Gabon,GAB,Central,1978,
+Gabon,GAB,Central,1977,
+Gabon,GAB,Central,1976,
+Gambia,GMB,West,2025,
+Gambia,GMB,West,2024,69.0
+Gambia,GMB,West,2023,66.9
+Gambia,GMB,West,2022,65.4
+Gambia,GMB,West,2021,63.7
+Gambia,GMB,West,2020,62.2
+Gambia,GMB,West,2019,62.1
+Gambia,GMB,West,2018,60.3
+Gambia,GMB,West,2017,56.2
+Gambia,GMB,West,2016,56.4
+Gambia,GMB,West,2015,54.7
+Gambia,GMB,West,2014,53.0
+Gambia,GMB,West,2013,51.5
+Gambia,GMB,West,2012,49.9
+Gambia,GMB,West,2011,48.3
+Gambia,GMB,West,2010,46.8
+Gambia,GMB,West,2009,43.2
+Gambia,GMB,West,2008,41.5
+Gambia,GMB,West,2007,39.8
+Gambia,GMB,West,2006,38.1
+Gambia,GMB,West,2005,30.5
+Gambia,GMB,West,2004,34.8
+Gambia,GMB,West,2003,27.8
+Gambia,GMB,West,2002,31.5
+Gambia,GMB,West,2001,29.9
+Gambia,GMB,West,2000,34.3
+Gambia,GMB,West,1999,26.572940826416
+Gambia,GMB,West,1998,24.9165878295898
+Gambia,GMB,West,1997,23.255392074585
+Gambia,GMB,West,1996,21.5901184082031
+Gambia,GMB,West,1995,19.921443939209
+Gambia,GMB,West,1994,18.2500495910645
+Gambia,GMB,West,1993,17.7
+Gambia,GMB,West,1992,
+Gambia,GMB,West,1991,
+Gambia,GMB,West,1990,
+Gambia,GMB,West,1989,
+Gambia,GMB,West,1988,
+Gambia,GMB,West,1987,
+Gambia,GMB,West,1986,
+Gambia,GMB,West,1985,
+Gambia,GMB,West,1984,
+Gambia,GMB,West,1983,
+Gambia,GMB,West,1982,
+Gambia,GMB,West,1981,
+Gambia,GMB,West,1980,
+Gambia,GMB,West,1979,
+Gambia,GMB,West,1978,
+Gambia,GMB,West,1977,
+Gambia,GMB,West,1976,
+Gambia,GMB,West,1975,
+Gambia,GMB,West,1974,
+Gambia,GMB,West,1973,
+Gambia,GMB,West,1972,
+Gambia,GMB,West,1971,
+Gambia,GMB,West,1970,
+Gambia,GMB,West,1969,
+Gambia,GMB,West,1968,
+Gambia,GMB,West,1967,
+Gambia,GMB,West,1966,
+Gambia,GMB,West,1965,
+Gambia,GMB,West,1964,
+Gambia,GMB,West,1963,
+Gambia,GMB,West,1962,
+Gambia,GMB,West,1961,
+Gambia,GMB,West,1960,
+Ghana,GHA,West,2025,
+Ghana,GHA,West,2024,91.9
+Ghana,GHA,West,2023,89.5
+Ghana,GHA,West,2022,85.1
+Ghana,GHA,West,2021,86.3
+Ghana,GHA,West,2020,85.4
+Ghana,GHA,West,2019,83.5
+Ghana,GHA,West,2018,80.4
+Ghana,GHA,West,2017,79.0
+Ghana,GHA,West,2016,79.3
+Ghana,GHA,West,2015,74.0
+Ghana,GHA,West,2014,78.3
+Ghana,GHA,West,2013,70.7
+Ghana,GHA,West,2012,56.5
+Ghana,GHA,West,2011,64.1
+Ghana,GHA,West,2010,64.2
+Ghana,GHA,West,2009,61.1
+Ghana,GHA,West,2008,60.5
+Ghana,GHA,West,2007,56.9
+Ghana,GHA,West,2006,55.1
+Ghana,GHA,West,2005,41.2
+Ghana,GHA,West,2004,50.8
+Ghana,GHA,West,2003,48.3
+Ghana,GHA,West,2002,46.8
+Ghana,GHA,West,2001,44.8
+Ghana,GHA,West,2000,43.7
+Ghana,GHA,West,1999,40.7405395507813
+Ghana,GHA,West,1998,42.6
+Ghana,GHA,West,1997,36.6036949157715
+Ghana,GHA,West,1996,34.5287704467773
+Ghana,GHA,West,1995,32.4504508972168
+Ghana,GHA,West,1994,30.36940574646
+Ghana,GHA,West,1993,30.6
+Ghana,GHA,West,1992,
+Ghana,GHA,West,1991,
+Ghana,GHA,West,1990,
+Ghana,GHA,West,1989,
+Ghana,GHA,West,1988,
+Ghana,GHA,West,1987,
+Ghana,GHA,West,1986,
+Ghana,GHA,West,1985,
+Ghana,GHA,West,1984,
+Ghana,GHA,West,1983,
+Ghana,GHA,West,1982,
+Ghana,GHA,West,1981,
+Ghana,GHA,West,1980,
+Ghana,GHA,West,1979,
+Ghana,GHA,West,1978,
+Ghana,GHA,West,1977,
+Ghana,GHA,West,1976,
+Ghana,GHA,West,1975,
+Ghana,GHA,West,1974,
+Ghana,GHA,West,1973,
+Ghana,GHA,West,1972,
+Ghana,GHA,West,1971,
+Ghana,GHA,West,1970,
+Ghana,GHA,West,1969,
+Ghana,GHA,West,1968,
+Ghana,GHA,West,1967,
+Ghana,GHA,West,1966,
+Ghana,GHA,West,1965,
+Ghana,GHA,West,1964,
+Ghana,GHA,West,1963,
+Ghana,GHA,West,1962,
+Ghana,GHA,West,1961,
+Ghana,GHA,West,1960,
+Guinea,GIN,West,2025,
+Guinea,GIN,West,2024,53.8
+Guinea,GIN,West,2023,51.1
+Guinea,GIN,West,2022,47.7
+Guinea,GIN,West,2021,46.8
+Guinea,GIN,West,2020,44.7
+Guinea,GIN,West,2019,42.2
+Guinea,GIN,West,2018,45.0
+Guinea,GIN,West,2017,35.4
+Guinea,GIN,West,2016,33.5
+Guinea,GIN,West,2015,34.9
+Guinea,GIN,West,2014,33.5
+Guinea,GIN,West,2013,32.2
+Guinea,GIN,West,2012,26.2
+Guinea,GIN,West,2011,29.5
+Guinea,GIN,West,2010,28.1
+Guinea,GIN,West,2009,26.7
+Guinea,GIN,West,2008,25.4
+Guinea,GIN,West,2007,24.1
+Guinea,GIN,West,2006,22.8
+Guinea,GIN,West,2005,20.2
+Guinea,GIN,West,2004,20.2
+Guinea,GIN,West,2003,18.9
+Guinea,GIN,West,2002,17.7
+Guinea,GIN,West,2001,16.4
+Guinea,GIN,West,2000,15.2
+Guinea,GIN,West,1999,16.4
+Guinea,GIN,West,1998,
+Guinea,GIN,West,1997,
+Guinea,GIN,West,1996,
+Guinea,GIN,West,1995,
+Guinea,GIN,West,1994,
+Guinea,GIN,West,1993,
+Guinea,GIN,West,1992,
+Guinea,GIN,West,1991,
+Guinea,GIN,West,1990,
+Guinea,GIN,West,1989,
+Guinea,GIN,West,1988,
+Guinea,GIN,West,1987,
+Guinea,GIN,West,1986,
+Guinea,GIN,West,1985,
+Guinea,GIN,West,1984,
+Guinea,GIN,West,1983,
+Guinea,GIN,West,1982,
+Guinea,GIN,West,1981,
+Guinea,GIN,West,1980,
+Guinea,GIN,West,1979,
+Guinea,GIN,West,1978,
+Guinea,GIN,West,1977,
+Guinea,GIN,West,1976,
+Guinea,GIN,West,1975,
+Guinea,GIN,West,1974,
+Guinea,GIN,West,1973,
+Guinea,GIN,West,1972,
+Guinea,GIN,West,1971,
+Guinea,GIN,West,1970,
+Guinea,GIN,West,1969,
+Guinea,GIN,West,1968,
+Guinea,GIN,West,1967,
+Guinea,GIN,West,1966,
+Guinea,GIN,West,1965,
+Guinea,GIN,West,1964,
+Guinea,GIN,West,1963,
+Guinea,GIN,West,1962,
+Guinea,GIN,West,1961,
+Guinea,GIN,West,1960,
+Guinea-Bissau,GNB,West,2025,
+Guinea-Bissau,GNB,West,2024,43.7
+Guinea-Bissau,GNB,West,2023,40.5
+Guinea-Bissau,GNB,West,2022,37.4
+Guinea-Bissau,GNB,West,2021,35.8
+Guinea-Bissau,GNB,West,2020,33.4
+Guinea-Bissau,GNB,West,2019,30.9
+Guinea-Bissau,GNB,West,2018,28.4
+Guinea-Bissau,GNB,West,2017,26.0
+Guinea-Bissau,GNB,West,2016,22.9
+Guinea-Bissau,GNB,West,2015,20.1
+Guinea-Bissau,GNB,West,2014,17.2
+Guinea-Bissau,GNB,West,2013,16.3
+Guinea-Bissau,GNB,West,2012,14.9
+Guinea-Bissau,GNB,West,2011,13.5
+Guinea-Bissau,GNB,West,2010,6.0
+Guinea-Bissau,GNB,West,2009,4.7
+Guinea-Bissau,GNB,West,2008,9.3
+Guinea-Bissau,GNB,West,2007,7.9
+Guinea-Bissau,GNB,West,2006,14.5
+Guinea-Bissau,GNB,West,2005,5.2
+Guinea-Bissau,GNB,West,2004,3.9
+Guinea-Bissau,GNB,West,2003,2.6
+Guinea-Bissau,GNB,West,2002,1.3
+Guinea-Bissau,GNB,West,2001,
+Guinea-Bissau,GNB,West,2000,
+Guinea-Bissau,GNB,West,1999,
+Guinea-Bissau,GNB,West,1998,
+Guinea-Bissau,GNB,West,1997,
+Guinea-Bissau,GNB,West,1996,
+Guinea-Bissau,GNB,West,1995,
+Guinea-Bissau,GNB,West,1994,
+Guinea-Bissau,GNB,West,1993,
+Guinea-Bissau,GNB,West,1992,
+Guinea-Bissau,GNB,West,1991,
+Guinea-Bissau,GNB,West,1990,
+Guinea-Bissau,GNB,West,1989,
+Guinea-Bissau,GNB,West,1988,
+Guinea-Bissau,GNB,West,1987,
+Guinea-Bissau,GNB,West,1986,
+Guinea-Bissau,GNB,West,1985,
+Guinea-Bissau,GNB,West,1984,
+Guinea-Bissau,GNB,West,1983,
+Guinea-Bissau,GNB,West,1982,
+Guinea-Bissau,GNB,West,1981,
+Guinea-Bissau,GNB,West,1980,
+Guinea-Bissau,GNB,West,1979,
+Guinea-Bissau,GNB,West,1978,
+Guinea-Bissau,GNB,West,1977,
+Guinea-Bissau,GNB,West,1976,
+Guinea-Bissau,GNB,West,1975,
+Guinea-Bissau,GNB,West,1974,
+Guinea-Bissau,GNB,West,1973,
+Guinea-Bissau,GNB,West,1972,
+Guinea-Bissau,GNB,West,1971,
+Guinea-Bissau,GNB,West,1970,
+Guinea-Bissau,GNB,West,1969,
+Guinea-Bissau,GNB,West,1968,
+Guinea-Bissau,GNB,West,1967,
+Guinea-Bissau,GNB,West,1966,
+Guinea-Bissau,GNB,West,1965,
+Guinea-Bissau,GNB,West,1964,
+Guinea-Bissau,GNB,West,1963,
+Guinea-Bissau,GNB,West,1962,
+Guinea-Bissau,GNB,West,1961,
+Guinea-Bissau,GNB,West,1960,
+Kenya,KEN,East,2025,
+Kenya,KEN,East,2024,77.0
+Kenya,KEN,East,2023,76.2
+Kenya,KEN,East,2022,76.0
+Kenya,KEN,East,2021,76.5
+Kenya,KEN,East,2020,71.5
+Kenya,KEN,East,2019,69.7
+Kenya,KEN,East,2018,61.2
+Kenya,KEN,East,2017,55.8
+Kenya,KEN,East,2016,53.1
+Kenya,KEN,East,2015,41.6
+Kenya,KEN,East,2014,36.0
+Kenya,KEN,East,2013,40.1
+Kenya,KEN,East,2012,38.1
+Kenya,KEN,East,2011,36.2
+Kenya,KEN,East,2010,19.2
+Kenya,KEN,East,2009,23.0
+Kenya,KEN,East,2008,30.3
+Kenya,KEN,East,2007,28.3
+Kenya,KEN,East,2006,26.4
+Kenya,KEN,East,2005,24.5
+Kenya,KEN,East,2004,22.6
+Kenya,KEN,East,2003,16.0
+Kenya,KEN,East,2002,18.9
+Kenya,KEN,East,2001,17.0
+Kenya,KEN,East,2000,15.2
+Kenya,KEN,East,1999,13.2088918685913
+Kenya,KEN,East,1998,14.5
+Kenya,KEN,East,1997,9.32631778717041
+Kenya,KEN,East,1996,7.37853050231934
+Kenya,KEN,East,1995,5.42734336853027
+Kenya,KEN,East,1994,3.47343683242798
+Kenya,KEN,East,1993,10.9
+Kenya,KEN,East,1992,
+Kenya,KEN,East,1991,
+Kenya,KEN,East,1990,
+Kenya,KEN,East,1989,
+Kenya,KEN,East,1988,
+Kenya,KEN,East,1987,
+Kenya,KEN,East,1986,
+Kenya,KEN,East,1985,
+Kenya,KEN,East,1984,
+Kenya,KEN,East,1983,
+Kenya,KEN,East,1982,
+Kenya,KEN,East,1981,
+Kenya,KEN,East,1980,
+Kenya,KEN,East,1979,
+Kenya,KEN,East,1978,
+Kenya,KEN,East,1977,
+Kenya,KEN,East,1976,
+Kenya,KEN,East,1975,
+Kenya,KEN,East,1974,
+Kenya,KEN,East,1973,
+Kenya,KEN,East,1972,
+Kenya,KEN,East,1971,
+Kenya,KEN,East,1970,
+Kenya,KEN,East,1969,
+Kenya,KEN,East,1968,
+Kenya,KEN,East,1967,
+Kenya,KEN,East,1966,
+Kenya,KEN,East,1965,
+Kenya,KEN,East,1964,
+Kenya,KEN,East,1963,
+Kenya,KEN,East,1962,
+Kenya,KEN,East,1961,
+Kenya,KEN,East,1960,
+Lesotho,LSO,Southern,2025,
+Lesotho,LSO,Southern,2024,60.6
+Lesotho,LSO,Southern,2023,57.3
+Lesotho,LSO,Southern,2022,50.0
+Lesotho,LSO,Southern,2021,50.4
+Lesotho,LSO,Southern,2020,47.5
+Lesotho,LSO,Southern,2019,44.6
+Lesotho,LSO,Southern,2018,47.0
+Lesotho,LSO,Southern,2017,33.7
+Lesotho,LSO,Southern,2016,35.1
+Lesotho,LSO,Southern,2015,31.8
+Lesotho,LSO,Southern,2014,27.8
+Lesotho,LSO,Southern,2013,26.9
+Lesotho,LSO,Southern,2012,20.6
+Lesotho,LSO,Southern,2011,22.5
+Lesotho,LSO,Southern,2010,17.0
+Lesotho,LSO,Southern,2009,17.0
+Lesotho,LSO,Southern,2008,16.0
+Lesotho,LSO,Southern,2007,13.9
+Lesotho,LSO,Southern,2006,9.7
+Lesotho,LSO,Southern,2005,9.6
+Lesotho,LSO,Southern,2004,6.8
+Lesotho,LSO,Southern,2003,5.4
+Lesotho,LSO,Southern,2002,3.4
+Lesotho,LSO,Southern,2001,1.3
+Lesotho,LSO,Southern,2000,4.3
+Lesotho,LSO,Southern,1999,
+Lesotho,LSO,Southern,1998,
+Lesotho,LSO,Southern,1997,
+Lesotho,LSO,Southern,1996,
+Lesotho,LSO,Southern,1995,
+Lesotho,LSO,Southern,1994,
+Lesotho,LSO,Southern,1993,
+Lesotho,LSO,Southern,1992,
+Lesotho,LSO,Southern,1991,
+Lesotho,LSO,Southern,1990,
+Lesotho,LSO,Southern,1989,
+Lesotho,LSO,Southern,1988,
+Lesotho,LSO,Southern,1987,
+Lesotho,LSO,Southern,1986,
+Lesotho,LSO,Southern,1985,
+Lesotho,LSO,Southern,1984,
+Lesotho,LSO,Southern,1983,
+Lesotho,LSO,Southern,1982,
+Lesotho,LSO,Southern,1981,
+Lesotho,LSO,Southern,1980,
+Lesotho,LSO,Southern,1979,
+Lesotho,LSO,Southern,1978,
+Lesotho,LSO,Southern,1977,
+Lesotho,LSO,Southern,1976,
+Lesotho,LSO,Southern,1975,
+Lesotho,LSO,Southern,1974,
+Lesotho,LSO,Southern,1973,
+Lesotho,LSO,Southern,1972,
+Lesotho,LSO,Southern,1971,
+Lesotho,LSO,Southern,1970,
+Lesotho,LSO,Southern,1969,
+Lesotho,LSO,Southern,1968,
+Lesotho,LSO,Southern,1967,
+Lesotho,LSO,Southern,1966,
+Lesotho,LSO,Southern,1965,
+Lesotho,LSO,Southern,1964,
+Lesotho,LSO,Southern,1963,
+Lesotho,LSO,Southern,1962,
+Lesotho,LSO,Southern,1961,
+Lesotho,LSO,Southern,1960,
+Liberia,LBR,West,2025,
+Liberia,LBR,West,2024,34.9
+Liberia,LBR,West,2023,32.5
+Liberia,LBR,West,2022,31.8
+Liberia,LBR,West,2021,29.8
+Liberia,LBR,West,2020,27.6
+Liberia,LBR,West,2019,23.1
+Liberia,LBR,West,2018,22.8
+Liberia,LBR,West,2017,24.2
+Liberia,LBR,West,2016,17.7
+Liberia,LBR,West,2015,15.2
+Liberia,LBR,West,2014,9.4
+Liberia,LBR,West,2013,9.8
+Liberia,LBR,West,2012,9.3
+Liberia,LBR,West,2011,4.1
+Liberia,LBR,West,2010,5.3
+Liberia,LBR,West,2009,1.9
+Liberia,LBR,West,2008,1.3
+Liberia,LBR,West,2007,3.0
+Liberia,LBR,West,2006,
+Liberia,LBR,West,2005,
+Liberia,LBR,West,2004,
+Liberia,LBR,West,2003,
+Liberia,LBR,West,2002,
+Liberia,LBR,West,2001,
+Liberia,LBR,West,2000,
+Liberia,LBR,West,1999,
+Liberia,LBR,West,1998,
+Liberia,LBR,West,1997,
+Liberia,LBR,West,1996,
+Liberia,LBR,West,1995,
+Liberia,LBR,West,1994,
+Liberia,LBR,West,1993,
+Liberia,LBR,West,1992,
+Liberia,LBR,West,1991,
+Liberia,LBR,West,1990,
+Liberia,LBR,West,1989,
+Liberia,LBR,West,1988,
+Liberia,LBR,West,1987,
+Liberia,LBR,West,1986,
+Liberia,LBR,West,1985,
+Liberia,LBR,West,1984,
+Liberia,LBR,West,1983,
+Liberia,LBR,West,1982,
+Liberia,LBR,West,1981,
+Liberia,LBR,West,1980,
+Liberia,LBR,West,1979,
+Liberia,LBR,West,1978,
+Liberia,LBR,West,1977,
+Liberia,LBR,West,1976,
+Liberia,LBR,West,1975,
+Liberia,LBR,West,1974,
+Liberia,LBR,West,1973,
+Liberia,LBR,West,1972,
+Liberia,LBR,West,1971,
+Liberia,LBR,West,1970,
+Liberia,LBR,West,1969,
+Liberia,LBR,West,1968,
+Liberia,LBR,West,1967,
+Liberia,LBR,West,1966,
+Liberia,LBR,West,1965,
+Liberia,LBR,West,1964,
+Liberia,LBR,West,1963,
+Liberia,LBR,West,1962,
+Liberia,LBR,West,1961,
+Liberia,LBR,West,1960,
+Libya,LBY,North,2025,
+Libya,LBY,North,2024,77.4
+Libya,LBY,North,2023,73.2
+Libya,LBY,North,2022,70.0
+Libya,LBY,North,2021,70.2
+Libya,LBY,North,2020,69.4
+Libya,LBY,North,2019,68.5
+Libya,LBY,North,2018,67.0
+Libya,LBY,North,2017,70.6
+Libya,LBY,North,2016,72.2
+Libya,LBY,North,2015,73.8
+Libya,LBY,North,2014,75.5
+Libya,LBY,North,2013,77.1
+Libya,LBY,North,2012,78.7
+Libya,LBY,North,2011,80.3
+Libya,LBY,North,2010,81.9
+Libya,LBY,North,2009,83.5
+Libya,LBY,North,2008,85.1
+Libya,LBY,North,2007,86.8
+Libya,LBY,North,2006,88.4
+Libya,LBY,North,2005,90.1
+Libya,LBY,North,2004,91.8
+Libya,LBY,North,2003,93.5
+Libya,LBY,North,2002,95.2
+Libya,LBY,North,2001,96.9
+Libya,LBY,North,2000,99.8
+Libya,LBY,North,1999,
+Libya,LBY,North,1998,
+Libya,LBY,North,1997,
+Libya,LBY,North,1996,
+Libya,LBY,North,1995,
+Libya,LBY,North,1994,
+Libya,LBY,North,1993,
+Libya,LBY,North,1992,
+Libya,LBY,North,1991,
+Libya,LBY,North,1990,
+Libya,LBY,North,1989,
+Libya,LBY,North,1988,
+Libya,LBY,North,1987,
+Libya,LBY,North,1986,
+Libya,LBY,North,1985,
+Libya,LBY,North,1984,
+Libya,LBY,North,1983,
+Libya,LBY,North,1982,
+Libya,LBY,North,1981,
+Libya,LBY,North,1980,
+Libya,LBY,North,1979,
+Libya,LBY,North,1978,
+Libya,LBY,North,1977,
+Libya,LBY,North,1976,
+Libya,LBY,North,1975,
+Libya,LBY,North,1974,
+Libya,LBY,North,1973,
+Libya,LBY,North,1972,
+Libya,LBY,North,1971,
+Libya,LBY,North,1970,
+Libya,LBY,North,1969,
+Libya,LBY,North,1968,
+Libya,LBY,North,1967,
+Libya,LBY,North,1966,
+Libya,LBY,North,1965,
+Libya,LBY,North,1964,
+Libya,LBY,North,1963,
+Libya,LBY,North,1962,
+Libya,LBY,North,1961,
+Libya,LBY,North,1960,
+Madagascar,MDG,East,2025,
+Madagascar,MDG,East,2024,42.5
+Madagascar,MDG,East,2023,39.4
+Madagascar,MDG,East,2022,36.1
+Madagascar,MDG,East,2021,35.1
+Madagascar,MDG,East,2020,32.0
+Madagascar,MDG,East,2019,31.0
+Madagascar,MDG,East,2018,36.5
+Madagascar,MDG,East,2017,24.1
+Madagascar,MDG,East,2016,22.9
+Madagascar,MDG,East,2015,23.8
+Madagascar,MDG,East,2014,23.0
+Madagascar,MDG,East,2013,12.9
+Madagascar,MDG,East,2012,18.7
+Madagascar,MDG,East,2011,14.3
+Madagascar,MDG,East,2010,12.3
+Madagascar,MDG,East,2009,17.4
+Madagascar,MDG,East,2008,18.3
+Madagascar,MDG,East,2007,17.5
+Madagascar,MDG,East,2006,16.8
+Madagascar,MDG,East,2005,16.0
+Madagascar,MDG,East,2004,15.3
+Madagascar,MDG,East,2003,20.3
+Madagascar,MDG,East,2002,14.0
+Madagascar,MDG,East,2001,14.8
+Madagascar,MDG,East,2000,12.6
+Madagascar,MDG,East,1999,12.7975006103516
+Madagascar,MDG,East,1998,12.3585548400879
+Madagascar,MDG,East,1997,10.9
+Madagascar,MDG,East,1996,11.4669008255005
+Madagascar,MDG,East,1995,11.0156345367432
+Madagascar,MDG,East,1994,10.5616483688354
+Madagascar,MDG,East,1993,10.1056232452393
+Madagascar,MDG,East,1992,9.2
+Madagascar,MDG,East,1991,
+Madagascar,MDG,East,1990,
+Madagascar,MDG,East,1989,
+Madagascar,MDG,East,1988,
+Madagascar,MDG,East,1987,
+Madagascar,MDG,East,1986,
+Madagascar,MDG,East,1985,
+Madagascar,MDG,East,1984,
+Madagascar,MDG,East,1983,
+Madagascar,MDG,East,1982,
+Madagascar,MDG,East,1981,
+Madagascar,MDG,East,1980,
+Madagascar,MDG,East,1979,
+Madagascar,MDG,East,1978,
+Madagascar,MDG,East,1977,
+Madagascar,MDG,East,1976,
+Madagascar,MDG,East,1975,
+Madagascar,MDG,East,1974,
+Madagascar,MDG,East,1973,
+Madagascar,MDG,East,1972,
+Madagascar,MDG,East,1971,
+Madagascar,MDG,East,1970,
+Madagascar,MDG,East,1969,
+Madagascar,MDG,East,1968,
+Madagascar,MDG,East,1967,
+Madagascar,MDG,East,1966,
+Madagascar,MDG,East,1965,
+Madagascar,MDG,East,1964,
+Madagascar,MDG,East,1963,
+Madagascar,MDG,East,1962,
+Madagascar,MDG,East,1961,
+Madagascar,MDG,East,1960,
+Malawi,MWI,East,2025,
+Malawi,MWI,East,2024,15.6
+Malawi,MWI,East,2023,15.6
+Malawi,MWI,East,2022,14.0
+Malawi,MWI,East,2021,14.2
+Malawi,MWI,East,2020,11.5
+Malawi,MWI,East,2019,11.2
+Malawi,MWI,East,2018,18.0
+Malawi,MWI,East,2017,12.7
+Malawi,MWI,East,2016,11.0
+Malawi,MWI,East,2015,10.8
+Malawi,MWI,East,2014,11.9
+Malawi,MWI,East,2013,9.0
+Malawi,MWI,East,2012,7.4
+Malawi,MWI,East,2011,7.6
+Malawi,MWI,East,2010,8.7
+Malawi,MWI,East,2009,8.3
+Malawi,MWI,East,2008,7.8
+Malawi,MWI,East,2007,7.4
+Malawi,MWI,East,2006,3.7
+Malawi,MWI,East,2005,6.6
+Malawi,MWI,East,2004,6.9
+Malawi,MWI,East,2003,6.2
+Malawi,MWI,East,2002,5.6
+Malawi,MWI,East,2001,5.2
+Malawi,MWI,East,2000,4.8
+Malawi,MWI,East,1999,4.26991271972656
+Malawi,MWI,East,1998,3.82688760757446
+Malawi,MWI,East,1997,3.37902021408081
+Malawi,MWI,East,1996,2.92707347869873
+Malawi,MWI,East,1995,2.47172713279724
+Malawi,MWI,East,1994,2.01366138458252
+Malawi,MWI,East,1993,1.55355584621429
+Malawi,MWI,East,1992,3.2
+Malawi,MWI,East,1991,
+Malawi,MWI,East,1990,
+Malawi,MWI,East,1989,
+Malawi,MWI,East,1988,
+Malawi,MWI,East,1987,
+Malawi,MWI,East,1986,
+Malawi,MWI,East,1985,
+Malawi,MWI,East,1984,
+Malawi,MWI,East,1983,
+Malawi,MWI,East,1982,
+Malawi,MWI,East,1981,
+Malawi,MWI,East,1980,
+Malawi,MWI,East,1979,
+Malawi,MWI,East,1978,
+Malawi,MWI,East,1977,
+Malawi,MWI,East,1976,
+Malawi,MWI,East,1975,
+Malawi,MWI,East,1974,
+Malawi,MWI,East,1973,
+Malawi,MWI,East,1972,
+Malawi,MWI,East,1971,
+Malawi,MWI,East,1970,
+Malawi,MWI,East,1969,
+Malawi,MWI,East,1968,
+Malawi,MWI,East,1967,
+Malawi,MWI,East,1966,
+Malawi,MWI,East,1965,
+Malawi,MWI,East,1964,
+Malawi,MWI,East,1963,
+Malawi,MWI,East,1962,
+Malawi,MWI,East,1961,
+Malawi,MWI,East,1960,
+Mali,MLI,West,2025,
+Mali,MLI,West,2024,49.5
+Mali,MLI,West,2023,54.5
+Mali,MLI,West,2022,53.0
+Mali,MLI,West,2021,53.4
+Mali,MLI,West,2020,50.6
+Mali,MLI,West,2019,47.9
+Mali,MLI,West,2018,50.9
+Mali,MLI,West,2017,34.8
+Mali,MLI,West,2016,38.8
+Mali,MLI,West,2015,37.6
+Mali,MLI,West,2014,34.2
+Mali,MLI,West,2013,32.4
+Mali,MLI,West,2012,25.6
+Mali,MLI,West,2011,28.8
+Mali,MLI,West,2010,27.0
+Mali,MLI,West,2009,24.0
+Mali,MLI,West,2008,23.4
+Mali,MLI,West,2007,21.7
+Mali,MLI,West,2006,16.6
+Mali,MLI,West,2005,18.2
+Mali,MLI,West,2004,16.4
+Mali,MLI,West,2003,14.7
+Mali,MLI,West,2002,13.0
+Mali,MLI,West,2001,10.8
+Mali,MLI,West,2000,9.6
+Mali,MLI,West,1999,7.84034395217896
+Mali,MLI,West,1998,6.06686353683472
+Mali,MLI,West,1997,4.28854084014893
+Mali,MLI,West,1996,6.2
+Mali,MLI,West,1995,
+Mali,MLI,West,1994,
+Mali,MLI,West,1993,
+Mali,MLI,West,1992,
+Mali,MLI,West,1991,
+Mali,MLI,West,1990,
+Mali,MLI,West,1989,
+Mali,MLI,West,1988,
+Mali,MLI,West,1987,
+Mali,MLI,West,1986,
+Mali,MLI,West,1985,
+Mali,MLI,West,1984,
+Mali,MLI,West,1983,
+Mali,MLI,West,1982,
+Mali,MLI,West,1981,
+Mali,MLI,West,1980,
+Mali,MLI,West,1979,
+Mali,MLI,West,1978,
+Mali,MLI,West,1977,
+Mali,MLI,West,1976,
+Mali,MLI,West,1975,
+Mali,MLI,West,1974,
+Mali,MLI,West,1973,
+Mali,MLI,West,1972,
+Mali,MLI,West,1971,
+Mali,MLI,West,1970,
+Mali,MLI,West,1969,
+Mali,MLI,West,1968,
+Mali,MLI,West,1967,
+Mali,MLI,West,1966,
+Mali,MLI,West,1965,
+Mali,MLI,West,1964,
+Mali,MLI,West,1963,
+Mali,MLI,West,1962,
+Mali,MLI,West,1961,
+Mali,MLI,West,1960,
+Mauritania,MRT,West,2025,
+Mauritania,MRT,West,2024,52.2
+Mauritania,MRT,West,2023,50.3
+Mauritania,MRT,West,2022,49.0
+Mauritania,MRT,West,2021,47.7
+Mauritania,MRT,West,2020,45.4
+Mauritania,MRT,West,2019,44.9
+Mauritania,MRT,West,2018,43.6
+Mauritania,MRT,West,2017,42.9
+Mauritania,MRT,West,2016,41.2
+Mauritania,MRT,West,2015,39.5
+Mauritania,MRT,West,2014,38.8
+Mauritania,MRT,West,2013,37.6
+Mauritania,MRT,West,2012,36.4
+Mauritania,MRT,West,2011,35.3
+Mauritania,MRT,West,2010,34.2
+Mauritania,MRT,West,2009,31.1
+Mauritania,MRT,West,2008,30.0
+Mauritania,MRT,West,2007,33.0
+Mauritania,MRT,West,2006,27.0
+Mauritania,MRT,West,2005,18.2
+Mauritania,MRT,West,2004,24.3
+Mauritania,MRT,West,2003,23.0
+Mauritania,MRT,West,2002,21.7
+Mauritania,MRT,West,2001,22.2
+Mauritania,MRT,West,2000,19.1
+Mauritania,MRT,West,1999,
+Mauritania,MRT,West,1998,
+Mauritania,MRT,West,1997,
+Mauritania,MRT,West,1996,
+Mauritania,MRT,West,1995,
+Mauritania,MRT,West,1994,
+Mauritania,MRT,West,1993,
+Mauritania,MRT,West,1992,
+Mauritania,MRT,West,1991,
+Mauritania,MRT,West,1990,
+Mauritania,MRT,West,1989,
+Mauritania,MRT,West,1988,
+Mauritania,MRT,West,1987,
+Mauritania,MRT,West,1986,
+Mauritania,MRT,West,1985,
+Mauritania,MRT,West,1984,
+Mauritania,MRT,West,1983,
+Mauritania,MRT,West,1982,
+Mauritania,MRT,West,1981,
+Mauritania,MRT,West,1980,
+Mauritania,MRT,West,1979,
+Mauritania,MRT,West,1978,
+Mauritania,MRT,West,1977,
+Mauritania,MRT,West,1976,
+Mauritania,MRT,West,1975,
+Mauritania,MRT,West,1974,
+Mauritania,MRT,West,1973,
+Mauritania,MRT,West,1972,
+Mauritania,MRT,West,1971,
+Mauritania,MRT,West,1970,
+Mauritania,MRT,West,1969,
+Mauritania,MRT,West,1968,
+Mauritania,MRT,West,1967,
+Mauritania,MRT,West,1966,
+Mauritania,MRT,West,1965,
+Mauritania,MRT,West,1964,
+Mauritania,MRT,West,1963,
+Mauritania,MRT,West,1962,
+Mauritania,MRT,West,1961,
+Mauritania,MRT,West,1960,
+Mauritius,MUS,East,2025,
+Mauritius,MUS,East,2024,100.0
+Mauritius,MUS,East,2023,100.0
+Mauritius,MUS,East,2022,100.0
+Mauritius,MUS,East,2021,99.6
+Mauritius,MUS,East,2020,99.5
+Mauritius,MUS,East,2019,100.0
+Mauritius,MUS,East,2018,99.8
+Mauritius,MUS,East,2017,99.6
+Mauritius,MUS,East,2016,99.7
+Mauritius,MUS,East,2015,99.6
+Mauritius,MUS,East,2014,99.5
+Mauritius,MUS,East,2013,99.4
+Mauritius,MUS,East,2012,99.4
+Mauritius,MUS,East,2011,99.6
+Mauritius,MUS,East,2010,99.4
+Mauritius,MUS,East,2009,99.0
+Mauritius,MUS,East,2008,99.0
+Mauritius,MUS,East,2007,99.0
+Mauritius,MUS,East,2006,99.0
+Mauritius,MUS,East,2005,99.0
+Mauritius,MUS,East,2004,99.0
+Mauritius,MUS,East,2003,99.1
+Mauritius,MUS,East,2002,99.4
+Mauritius,MUS,East,2001,99.2
+Mauritius,MUS,East,2000,99.0
+Mauritius,MUS,East,1999,99.2455062866211
+Mauritius,MUS,East,1998,99.2356185913086
+Mauritius,MUS,East,1997,99.2208938598633
+Mauritius,MUS,East,1996,99.2020950317383
+Mauritius,MUS,East,1995,99.1798858642578
+Mauritius,MUS,East,1994,99.1549682617188
+Mauritius,MUS,East,1993,99.1280059814453
+Mauritius,MUS,East,1992,99.0996780395508
+Mauritius,MUS,East,1991,99.0706787109375
+Mauritius,MUS,East,1990,99.0415649414063
+Mauritius,MUS,East,1989,
+Mauritius,MUS,East,1988,
+Mauritius,MUS,East,1987,
+Mauritius,MUS,East,1986,
+Mauritius,MUS,East,1985,
+Mauritius,MUS,East,1984,
+Mauritius,MUS,East,1983,
+Mauritius,MUS,East,1982,
+Mauritius,MUS,East,1981,
+Mauritius,MUS,East,1980,
+Mauritius,MUS,East,1979,
+Mauritius,MUS,East,1978,
+Mauritius,MUS,East,1977,
+Mauritius,MUS,East,1976,
+Mauritius,MUS,East,1975,
+Mauritius,MUS,East,1974,
+Mauritius,MUS,East,1973,
+Mauritius,MUS,East,1972,
+Mauritius,MUS,East,1971,
+Mauritius,MUS,East,1970,
+Mauritius,MUS,East,1969,
+Mauritius,MUS,East,1968,
+Mauritius,MUS,East,1967,
+Mauritius,MUS,East,1966,
+Mauritius,MUS,East,1965,
+Mauritius,MUS,East,1964,
+Mauritius,MUS,East,1963,
+Mauritius,MUS,East,1962,
+Mauritius,MUS,East,1961,
+Mauritius,MUS,East,1960,
+Morocco,MAR,North,2025,
+Morocco,MAR,North,2024,100.0
+Morocco,MAR,North,2023,100.0
+Morocco,MAR,North,2022,100.0
+Morocco,MAR,North,2021,100.0
+Morocco,MAR,North,2020,100.0
+Morocco,MAR,North,2019,99.6
+Morocco,MAR,North,2018,98.1
+Morocco,MAR,North,2017,100.0
+Morocco,MAR,North,2016,97.8
+Morocco,MAR,North,2015,97.3
+Morocco,MAR,North,2014,97.3
+Morocco,MAR,North,2013,97.2
+Morocco,MAR,North,2012,96.4
+Morocco,MAR,North,2011,96.1
+Morocco,MAR,North,2010,95.7
+Morocco,MAR,North,2009,85.9
+Morocco,MAR,North,2008,84.1
+Morocco,MAR,North,2007,82.2
+Morocco,MAR,North,2006,96.5
+Morocco,MAR,North,2005,78.6
+Morocco,MAR,North,2004,78.2
+Morocco,MAR,North,2003,75.1
+Morocco,MAR,North,2002,73.3
+Morocco,MAR,North,2001,71.6
+Morocco,MAR,North,2000,69.8
+Morocco,MAR,North,1999,67.7458572387695
+Morocco,MAR,North,1998,65.9266891479492
+Morocco,MAR,North,1997,64.1026840209961
+Morocco,MAR,North,1996,62.2745933532715
+Morocco,MAR,North,1995,56.5
+Morocco,MAR,North,1994,58.6088981628418
+Morocco,MAR,North,1993,56.7726516723633
+Morocco,MAR,North,1992,49.2
+Morocco,MAR,North,1991,
+Morocco,MAR,North,1990,
+Morocco,MAR,North,1989,
+Morocco,MAR,North,1988,
+Morocco,MAR,North,1987,
+Morocco,MAR,North,1986,
+Morocco,MAR,North,1985,
+Morocco,MAR,North,1984,
+Morocco,MAR,North,1983,
+Morocco,MAR,North,1982,
+Morocco,MAR,North,1981,
+Morocco,MAR,North,1980,
+Morocco,MAR,North,1979,
+Morocco,MAR,North,1978,
+Morocco,MAR,North,1977,
+Morocco,MAR,North,1976,
+Morocco,MAR,North,1975,
+Morocco,MAR,North,1974,
+Morocco,MAR,North,1973,
+Morocco,MAR,North,1972,
+Morocco,MAR,North,1971,
+Morocco,MAR,North,1970,
+Morocco,MAR,North,1969,
+Morocco,MAR,North,1968,
+Morocco,MAR,North,1967,
+Morocco,MAR,North,1966,
+Morocco,MAR,North,1965,
+Morocco,MAR,North,1964,
+Morocco,MAR,North,1963,
+Morocco,MAR,North,1962,
+Morocco,MAR,North,1961,
+Morocco,MAR,North,1960,
+Mozambique,MOZ,East,2025,
+Mozambique,MOZ,East,2024,36.9
+Mozambique,MOZ,East,2023,36.0
+Mozambique,MOZ,East,2022,33.2
+Mozambique,MOZ,East,2021,31.5
+Mozambique,MOZ,East,2020,30.6
+Mozambique,MOZ,East,2019,29.7
+Mozambique,MOZ,East,2018,31.1
+Mozambique,MOZ,East,2017,24.3
+Mozambique,MOZ,East,2016,26.2
+Mozambique,MOZ,East,2015,24.0
+Mozambique,MOZ,East,2014,24.8
+Mozambique,MOZ,East,2013,22.4
+Mozambique,MOZ,East,2012,21.2
+Mozambique,MOZ,East,2011,20.2
+Mozambique,MOZ,East,2010,18.9
+Mozambique,MOZ,East,2009,15.0
+Mozambique,MOZ,East,2008,13.6
+Mozambique,MOZ,East,2007,12.4
+Mozambique,MOZ,East,2006,13.0
+Mozambique,MOZ,East,2005,11.8
+Mozambique,MOZ,East,2004,10.7
+Mozambique,MOZ,East,2003,8.1
+Mozambique,MOZ,East,2002,8.4
+Mozambique,MOZ,East,2001,5.7
+Mozambique,MOZ,East,2000,6.1
+Mozambique,MOZ,East,1999,4.87912368774414
+Mozambique,MOZ,East,1998,3.66317558288574
+Mozambique,MOZ,East,1997,6.6
+Mozambique,MOZ,East,1996,
+Mozambique,MOZ,East,1995,
+Mozambique,MOZ,East,1994,
+Mozambique,MOZ,East,1993,
+Mozambique,MOZ,East,1992,
+Mozambique,MOZ,East,1991,
+Mozambique,MOZ,East,1990,
+Mozambique,MOZ,East,1989,
+Mozambique,MOZ,East,1988,
+Mozambique,MOZ,East,1987,
+Mozambique,MOZ,East,1986,
+Mozambique,MOZ,East,1985,
+Mozambique,MOZ,East,1984,
+Mozambique,MOZ,East,1983,
+Mozambique,MOZ,East,1982,
+Mozambique,MOZ,East,1981,
+Mozambique,MOZ,East,1980,
+Mozambique,MOZ,East,1979,
+Mozambique,MOZ,East,1978,
+Mozambique,MOZ,East,1977,
+Mozambique,MOZ,East,1976,
+Mozambique,MOZ,East,1975,
+Mozambique,MOZ,East,1974,
+Mozambique,MOZ,East,1973,
+Mozambique,MOZ,East,1972,
+Mozambique,MOZ,East,1971,
+Mozambique,MOZ,East,1970,
+Mozambique,MOZ,East,1969,
+Mozambique,MOZ,East,1968,
+Mozambique,MOZ,East,1967,
+Mozambique,MOZ,East,1966,
+Mozambique,MOZ,East,1965,
+Mozambique,MOZ,East,1964,
+Mozambique,MOZ,East,1963,
+Mozambique,MOZ,East,1962,
+Mozambique,MOZ,East,1961,
+Mozambique,MOZ,East,1960,
+Namibia,NAM,Southern,2025,
+Namibia,NAM,Southern,2024,59.3
+Namibia,NAM,Southern,2023,56.7
+Namibia,NAM,Southern,2022,56.2
+Namibia,NAM,Southern,2021,55.2
+Namibia,NAM,Southern,2020,52.3
+Namibia,NAM,Southern,2019,53.3
+Namibia,NAM,Southern,2018,52.3
+Namibia,NAM,Southern,2017,52.5
+Namibia,NAM,Southern,2016,49.7
+Namibia,NAM,Southern,2015,51.6
+Namibia,NAM,Southern,2014,48.4
+Namibia,NAM,Southern,2013,47.4
+Namibia,NAM,Southern,2012,46.4
+Namibia,NAM,Southern,2011,42.3
+Namibia,NAM,Southern,2010,44.4
+Namibia,NAM,Southern,2009,44.1
+Namibia,NAM,Southern,2008,42.4
+Namibia,NAM,Southern,2007,43.7
+Namibia,NAM,Southern,2006,40.5
+Namibia,NAM,Southern,2005,39.6
+Namibia,NAM,Southern,2004,38.7
+Namibia,NAM,Southern,2003,37.8
+Namibia,NAM,Southern,2002,36.9
+Namibia,NAM,Southern,2001,36.0
+Namibia,NAM,Southern,2000,36.5
+Namibia,NAM,Southern,1999,33.9963111877441
+Namibia,NAM,Southern,1998,32.9917907714844
+Namibia,NAM,Southern,1997,31.9824295043945
+Namibia,NAM,Southern,1996,30.9689884185791
+Namibia,NAM,Southern,1995,29.9521484375
+Namibia,NAM,Southern,1994,28.9325885772705
+Namibia,NAM,Southern,1993,27.0
+Namibia,NAM,Southern,1992,26.4
+Namibia,NAM,Southern,1991,
+Namibia,NAM,Southern,1990,
+Namibia,NAM,Southern,1989,
+Namibia,NAM,Southern,1988,
+Namibia,NAM,Southern,1987,
+Namibia,NAM,Southern,1986,
+Namibia,NAM,Southern,1985,
+Namibia,NAM,Southern,1984,
+Namibia,NAM,Southern,1983,
+Namibia,NAM,Southern,1982,
+Namibia,NAM,Southern,1981,
+Namibia,NAM,Southern,1980,
+Namibia,NAM,Southern,1979,
+Namibia,NAM,Southern,1978,
+Namibia,NAM,Southern,1977,
+Namibia,NAM,Southern,1976,
+Namibia,NAM,Southern,1975,
+Namibia,NAM,Southern,1974,
+Namibia,NAM,Southern,1973,
+Namibia,NAM,Southern,1972,
+Namibia,NAM,Southern,1971,
+Namibia,NAM,Southern,1970,
+Namibia,NAM,Southern,1969,
+Namibia,NAM,Southern,1968,
+Namibia,NAM,Southern,1967,
+Namibia,NAM,Southern,1966,
+Namibia,NAM,Southern,1965,
+Namibia,NAM,Southern,1964,
+Namibia,NAM,Southern,1963,
+Namibia,NAM,Southern,1962,
+Namibia,NAM,Southern,1961,
+Namibia,NAM,Southern,1960,
+Niger,NER,West,2025,
+Niger,NER,West,2024,21.3
+Niger,NER,West,2023,20.1
+Niger,NER,West,2022,19.5
+Niger,NER,West,2021,18.6
+Niger,NER,West,2020,18.7
+Niger,NER,West,2019,18.5
+Niger,NER,West,2018,17.6
+Niger,NER,West,2017,17.6
+Niger,NER,West,2016,17.0
+Niger,NER,West,2015,16.6
+Niger,NER,West,2014,15.7
+Niger,NER,West,2013,15.2
+Niger,NER,West,2012,14.4
+Niger,NER,West,2011,14.3
+Niger,NER,West,2010,13.6
+Niger,NER,West,2009,12.3
+Niger,NER,West,2008,11.8
+Niger,NER,West,2007,11.2
+Niger,NER,West,2006,9.3
+Niger,NER,West,2005,7.1
+Niger,NER,West,2004,9.7
+Niger,NER,West,2003,9.3
+Niger,NER,West,2002,8.8
+Niger,NER,West,2001,8.4
+Niger,NER,West,2000,6.5
+Niger,NER,West,1999,7.32568216323853
+Niger,NER,West,1998,6.7
+Niger,NER,West,1997,6.23572778701782
+Niger,NER,West,1996,7.0
+Niger,NER,West,1995,6.2
+Niger,NER,West,1994,4.57177639007568
+Niger,NER,West,1993,4.01213979721069
+Niger,NER,West,1992,4.4
+Niger,NER,West,1991,
+Niger,NER,West,1990,
+Niger,NER,West,1989,
+Niger,NER,West,1988,
+Niger,NER,West,1987,
+Niger,NER,West,1986,
+Niger,NER,West,1985,
+Niger,NER,West,1984,
+Niger,NER,West,1983,
+Niger,NER,West,1982,
+Niger,NER,West,1981,
+Niger,NER,West,1980,
+Niger,NER,West,1979,
+Niger,NER,West,1978,
+Niger,NER,West,1977,
+Niger,NER,West,1976,
+Niger,NER,West,1975,
+Niger,NER,West,1974,
+Niger,NER,West,1973,
+Niger,NER,West,1972,
+Niger,NER,West,1971,
+Niger,NER,West,1970,
+Niger,NER,West,1969,
+Niger,NER,West,1968,
+Niger,NER,West,1967,
+Niger,NER,West,1966,
+Niger,NER,West,1965,
+Niger,NER,West,1964,
+Niger,NER,West,1963,
+Niger,NER,West,1962,
+Niger,NER,West,1961,
+Niger,NER,West,1960,
+Nigeria,NGA,West,2025,
+Nigeria,NGA,West,2024,62.5
+Nigeria,NGA,West,2023,61.2
+Nigeria,NGA,West,2022,60.5
+Nigeria,NGA,West,2021,59.5
+Nigeria,NGA,West,2020,55.4
+Nigeria,NGA,West,2019,55.4
+Nigeria,NGA,West,2018,56.5
+Nigeria,NGA,West,2017,54.4
+Nigeria,NGA,West,2016,59.3
+Nigeria,NGA,West,2015,52.5
+Nigeria,NGA,West,2014,54.2
+Nigeria,NGA,West,2013,55.6
+Nigeria,NGA,West,2012,53.0
+Nigeria,NGA,West,2011,55.9
+Nigeria,NGA,West,2010,48.0
+Nigeria,NGA,West,2009,50.0
+Nigeria,NGA,West,2008,50.3
+Nigeria,NGA,West,2007,50.1
+Nigeria,NGA,West,2006,47.6
+Nigeria,NGA,West,2005,46.8
+Nigeria,NGA,West,2004,46.1
+Nigeria,NGA,West,2003,52.2
+Nigeria,NGA,West,2002,44.6
+Nigeria,NGA,West,2001,43.9
+Nigeria,NGA,West,2000,43.2
+Nigeria,NGA,West,1999,44.9
+Nigeria,NGA,West,1998,41.2505683898926
+Nigeria,NGA,West,1997,40.3999824523926
+Nigeria,NGA,West,1996,39.5453186035156
+Nigeria,NGA,West,1995,38.6872520446777
+Nigeria,NGA,West,1994,37.8264694213867
+Nigeria,NGA,West,1993,36.9636459350586
+Nigeria,NGA,West,1992,36.0994606018066
+Nigeria,NGA,West,1991,35.2346000671387
+Nigeria,NGA,West,1990,27.3
+Nigeria,NGA,West,1989,
+Nigeria,NGA,West,1988,
+Nigeria,NGA,West,1987,
+Nigeria,NGA,West,1986,
+Nigeria,NGA,West,1985,
+Nigeria,NGA,West,1984,
+Nigeria,NGA,West,1983,
+Nigeria,NGA,West,1982,
+Nigeria,NGA,West,1981,
+Nigeria,NGA,West,1980,
+Nigeria,NGA,West,1979,
+Nigeria,NGA,West,1978,
+Nigeria,NGA,West,1977,
+Nigeria,NGA,West,1976,
+Nigeria,NGA,West,1975,
+Nigeria,NGA,West,1974,
+Nigeria,NGA,West,1973,
+Nigeria,NGA,West,1972,
+Nigeria,NGA,West,1971,
+Nigeria,NGA,West,1970,
+Nigeria,NGA,West,1969,
+Nigeria,NGA,West,1968,
+Nigeria,NGA,West,1967,
+Nigeria,NGA,West,1966,
+Nigeria,NGA,West,1965,
+Nigeria,NGA,West,1964,
+Nigeria,NGA,West,1963,
+Nigeria,NGA,West,1962,
+Nigeria,NGA,West,1961,
+Nigeria,NGA,West,1960,
+Rwanda,RWA,East,2025,
+Rwanda,RWA,East,2024,72.0
+Rwanda,RWA,East,2023,63.9
+Rwanda,RWA,East,2022,50.6
+Rwanda,RWA,East,2021,48.7
+Rwanda,RWA,East,2020,45.2
+Rwanda,RWA,East,2019,46.6
+Rwanda,RWA,East,2018,38.0
+Rwanda,RWA,East,2017,34.1
+Rwanda,RWA,East,2016,29.4
+Rwanda,RWA,East,2015,22.8
+Rwanda,RWA,East,2014,19.8
+Rwanda,RWA,East,2013,15.2
+Rwanda,RWA,East,2012,17.5
+Rwanda,RWA,East,2011,10.8
+Rwanda,RWA,East,2010,9.7
+Rwanda,RWA,East,2009,15.6
+Rwanda,RWA,East,2008,6.0
+Rwanda,RWA,East,2007,12.8
+Rwanda,RWA,East,2006,11.4
+Rwanda,RWA,East,2005,4.8
+Rwanda,RWA,East,2004,8.7
+Rwanda,RWA,East,2003,7.4
+Rwanda,RWA,East,2002,6.0
+Rwanda,RWA,East,2001,4.7
+Rwanda,RWA,East,2000,6.2
+Rwanda,RWA,East,1999,3.31557703018188
+Rwanda,RWA,East,1998,2.17412757873535
+Rwanda,RWA,East,1997,1.02783596515656
+Rwanda,RWA,East,1996,
+Rwanda,RWA,East,1995,
+Rwanda,RWA,East,1994,
+Rwanda,RWA,East,1993,
+Rwanda,RWA,East,1992,2.3
+Rwanda,RWA,East,1991,
+Rwanda,RWA,East,1990,
+Rwanda,RWA,East,1989,
+Rwanda,RWA,East,1988,
+Rwanda,RWA,East,1987,
+Rwanda,RWA,East,1986,
+Rwanda,RWA,East,1985,
+Rwanda,RWA,East,1984,
+Rwanda,RWA,East,1983,
+Rwanda,RWA,East,1982,
+Rwanda,RWA,East,1981,
+Rwanda,RWA,East,1980,
+Rwanda,RWA,East,1979,
+Rwanda,RWA,East,1978,
+Rwanda,RWA,East,1977,
+Rwanda,RWA,East,1976,
+Rwanda,RWA,East,1975,
+Rwanda,RWA,East,1974,
+Rwanda,RWA,East,1973,
+Rwanda,RWA,East,1972,
+Rwanda,RWA,East,1971,
+Rwanda,RWA,East,1970,
+Rwanda,RWA,East,1969,
+Rwanda,RWA,East,1968,
+Rwanda,RWA,East,1967,
+Rwanda,RWA,East,1966,
+Rwanda,RWA,East,1965,
+Rwanda,RWA,East,1964,
+Rwanda,RWA,East,1963,
+Rwanda,RWA,East,1962,
+Rwanda,RWA,East,1961,
+Rwanda,RWA,East,1960,
+São Tomé and Príncipe,STP,Central,2025,
+São Tomé and Príncipe,STP,Central,2024,77.7
+São Tomé and Príncipe,STP,Central,2023,81.3
+São Tomé and Príncipe,STP,Central,2022,78.0
+São Tomé and Príncipe,STP,Central,2021,78.5
+São Tomé and Príncipe,STP,Central,2020,76.8
+São Tomé and Príncipe,STP,Central,2019,75.1
+São Tomé and Príncipe,STP,Central,2018,71.0
+São Tomé and Príncipe,STP,Central,2017,74.3
+São Tomé and Príncipe,STP,Central,2016,69.4
+São Tomé and Príncipe,STP,Central,2015,67.3
+São Tomé and Príncipe,STP,Central,2014,68.6
+São Tomé and Príncipe,STP,Central,2013,65.0
+São Tomé and Príncipe,STP,Central,2012,57.9
+São Tomé and Príncipe,STP,Central,2011,62.6
+São Tomé and Príncipe,STP,Central,2010,61.4
+São Tomé and Príncipe,STP,Central,2009,56.9
+São Tomé and Príncipe,STP,Central,2008,59.1
+São Tomé and Príncipe,STP,Central,2007,58.0
+São Tomé and Príncipe,STP,Central,2006,56.9
+São Tomé and Príncipe,STP,Central,2005,55.8
+São Tomé and Príncipe,STP,Central,2004,54.7
+São Tomé and Príncipe,STP,Central,2003,53.6
+São Tomé and Príncipe,STP,Central,2002,52.5
+São Tomé and Príncipe,STP,Central,2001,51.5
+São Tomé and Príncipe,STP,Central,2000,52.9
+São Tomé and Príncipe,STP,Central,1999,
+São Tomé and Príncipe,STP,Central,1998,
+São Tomé and Príncipe,STP,Central,1997,
+São Tomé and Príncipe,STP,Central,1996,
+São Tomé and Príncipe,STP,Central,1995,
+São Tomé and Príncipe,STP,Central,1994,
+São Tomé and Príncipe,STP,Central,1993,
+São Tomé and Príncipe,STP,Central,1992,
+São Tomé and Príncipe,STP,Central,1991,
+São Tomé and Príncipe,STP,Central,1990,
+São Tomé and Príncipe,STP,Central,1989,
+São Tomé and Príncipe,STP,Central,1988,
+São Tomé and Príncipe,STP,Central,1987,
+São Tomé and Príncipe,STP,Central,1986,
+São Tomé and Príncipe,STP,Central,1985,
+São Tomé and Príncipe,STP,Central,1984,
+São Tomé and Príncipe,STP,Central,1983,
+São Tomé and Príncipe,STP,Central,1982,
+São Tomé and Príncipe,STP,Central,1981,
+São Tomé and Príncipe,STP,Central,1980,
+São Tomé and Príncipe,STP,Central,1979,
+São Tomé and Príncipe,STP,Central,1978,
+São Tomé and Príncipe,STP,Central,1977,
+São Tomé and Príncipe,STP,Central,1976,
+São Tomé and Príncipe,STP,Central,1975,
+São Tomé and Príncipe,STP,Central,1974,
+São Tomé and Príncipe,STP,Central,1973,
+São Tomé and Príncipe,STP,Central,1972,
+São Tomé and Príncipe,STP,Central,1971,
+São Tomé and Príncipe,STP,Central,1970,
+São Tomé and Príncipe,STP,Central,1969,
+São Tomé and Príncipe,STP,Central,1968,
+São Tomé and Príncipe,STP,Central,1967,
+São Tomé and Príncipe,STP,Central,1966,
+São Tomé and Príncipe,STP,Central,1965,
+São Tomé and Príncipe,STP,Central,1964,
+São Tomé and Príncipe,STP,Central,1963,
+São Tomé and Príncipe,STP,Central,1962,
+São Tomé and Príncipe,STP,Central,1961,
+São Tomé and Príncipe,STP,Central,1960,
+Senegal,SEN,West,2025,
+Senegal,SEN,West,2024,82.9
+Senegal,SEN,West,2023,74.2
+Senegal,SEN,West,2022,67.9
+Senegal,SEN,West,2021,68.0
+Senegal,SEN,West,2020,64.3
+Senegal,SEN,West,2019,70.4
+Senegal,SEN,West,2018,66.0
+Senegal,SEN,West,2017,61.7
+Senegal,SEN,West,2016,64.5
+Senegal,SEN,West,2015,60.5
+Senegal,SEN,West,2014,61.0
+Senegal,SEN,West,2013,57.0
+Senegal,SEN,West,2012,56.5
+Senegal,SEN,West,2011,56.5
+Senegal,SEN,West,2010,56.5
+Senegal,SEN,West,2009,53.5
+Senegal,SEN,West,2008,49.7
+Senegal,SEN,West,2007,48.1
+Senegal,SEN,West,2006,49.9
+Senegal,SEN,West,2005,47.1
+Senegal,SEN,West,2004,36.8
+Senegal,SEN,West,2003,41.9
+Senegal,SEN,West,2002,36.8
+Senegal,SEN,West,2001,38.9
+Senegal,SEN,West,2000,37.7
+Senegal,SEN,West,1999,36.2
+Senegal,SEN,West,1998,33.8382682800293
+Senegal,SEN,West,1997,32.2
+Senegal,SEN,West,1996,30.5211772918701
+Senegal,SEN,West,1995,28.8571910858154
+Senegal,SEN,West,1994,27.190486907959
+Senegal,SEN,West,1993,26.0
+Senegal,SEN,West,1992,
+Senegal,SEN,West,1991,
+Senegal,SEN,West,1990,
+Senegal,SEN,West,1989,
+Senegal,SEN,West,1988,
+Senegal,SEN,West,1987,
+Senegal,SEN,West,1986,
+Senegal,SEN,West,1985,
+Senegal,SEN,West,1984,
+Senegal,SEN,West,1983,
+Senegal,SEN,West,1982,
+Senegal,SEN,West,1981,
+Senegal,SEN,West,1980,
+Senegal,SEN,West,1979,
+Senegal,SEN,West,1978,
+Senegal,SEN,West,1977,
+Senegal,SEN,West,1976,
+Senegal,SEN,West,1975,
+Senegal,SEN,West,1974,
+Senegal,SEN,West,1973,
+Senegal,SEN,West,1972,
+Senegal,SEN,West,1971,
+Senegal,SEN,West,1970,
+Senegal,SEN,West,1969,
+Senegal,SEN,West,1968,
+Senegal,SEN,West,1967,
+Senegal,SEN,West,1966,
+Senegal,SEN,West,1965,
+Senegal,SEN,West,1964,
+Senegal,SEN,West,1963,
+Senegal,SEN,West,1962,
+Senegal,SEN,West,1961,
+Senegal,SEN,West,1960,
+Seychelles,SYC,East,2025,
+Seychelles,SYC,East,2024,100.0
+Seychelles,SYC,East,2023,100.0
+Seychelles,SYC,East,2022,100.0
+Seychelles,SYC,East,2021,100.0
+Seychelles,SYC,East,2020,100.0
+Seychelles,SYC,East,2019,100.0
+Seychelles,SYC,East,2018,100.0
+Seychelles,SYC,East,2017,100.0
+Seychelles,SYC,East,2016,100.0
+Seychelles,SYC,East,2015,100.0
+Seychelles,SYC,East,2014,100.0
+Seychelles,SYC,East,2013,98.0
+Seychelles,SYC,East,2012,98.3
+Seychelles,SYC,East,2011,98.1
+Seychelles,SYC,East,2010,97.0
+Seychelles,SYC,East,2009,96.8
+Seychelles,SYC,East,2008,96.5
+Seychelles,SYC,East,2007,96.1
+Seychelles,SYC,East,2006,99.0
+Seychelles,SYC,East,2005,95.5
+Seychelles,SYC,East,2004,95.2
+Seychelles,SYC,East,2003,94.9
+Seychelles,SYC,East,2002,96.1
+Seychelles,SYC,East,2001,94.4
+Seychelles,SYC,East,2000,94.1
+Seychelles,SYC,East,1999,93.6658096313477
+Seychelles,SYC,East,1998,93.2992935180664
+Seychelles,SYC,East,1997,92.0
+Seychelles,SYC,East,1996,92.552490234375
+Seychelles,SYC,East,1995,92.1736526489258
+Seychelles,SYC,East,1994,90.0
+Seychelles,SYC,East,1993,
+Seychelles,SYC,East,1992,
+Seychelles,SYC,East,1991,
+Seychelles,SYC,East,1990,
+Seychelles,SYC,East,1989,
+Seychelles,SYC,East,1988,
+Seychelles,SYC,East,1987,
+Seychelles,SYC,East,1986,
+Seychelles,SYC,East,1985,
+Seychelles,SYC,East,1984,
+Seychelles,SYC,East,1983,
+Seychelles,SYC,East,1982,
+Seychelles,SYC,East,1981,
+Seychelles,SYC,East,1980,
+Seychelles,SYC,East,1979,
+Seychelles,SYC,East,1978,
+Seychelles,SYC,East,1977,
+Seychelles,SYC,East,1976,
+Seychelles,SYC,East,1975,
+Seychelles,SYC,East,1974,
+Seychelles,SYC,East,1973,
+Seychelles,SYC,East,1972,
+Seychelles,SYC,East,1971,
+Seychelles,SYC,East,1970,
+Seychelles,SYC,East,1969,
+Seychelles,SYC,East,1968,
+Seychelles,SYC,East,1967,
+Seychelles,SYC,East,1966,
+Seychelles,SYC,East,1965,
+Seychelles,SYC,East,1964,
+Seychelles,SYC,East,1963,
+Seychelles,SYC,East,1962,
+Seychelles,SYC,East,1961,
+Seychelles,SYC,East,1960,
+Sierra Leone,SLE,West,2025,
+Sierra Leone,SLE,West,2024,39.2
+Sierra Leone,SLE,West,2023,35.5
+Sierra Leone,SLE,West,2022,29.4
+Sierra Leone,SLE,West,2021,27.5
+Sierra Leone,SLE,West,2020,26.3
+Sierra Leone,SLE,West,2019,22.7
+Sierra Leone,SLE,West,2018,26.1
+Sierra Leone,SLE,West,2017,23.4
+Sierra Leone,SLE,West,2016,20.3
+Sierra Leone,SLE,West,2015,19.7
+Sierra Leone,SLE,West,2014,18.8
+Sierra Leone,SLE,West,2013,13.5
+Sierra Leone,SLE,West,2012,17.2
+Sierra Leone,SLE,West,2011,14.2
+Sierra Leone,SLE,West,2010,11.5
+Sierra Leone,SLE,West,2009,14.6
+Sierra Leone,SLE,West,2008,12.1
+Sierra Leone,SLE,West,2007,13.0
+Sierra Leone,SLE,West,2006,12.2
+Sierra Leone,SLE,West,2005,11.3
+Sierra Leone,SLE,West,2004,16.8
+Sierra Leone,SLE,West,2003,9.9
+Sierra Leone,SLE,West,2002,9.2
+Sierra Leone,SLE,West,2001,8.5
+Sierra Leone,SLE,West,2000,7.7
+Sierra Leone,SLE,West,1999,
+Sierra Leone,SLE,West,1998,
+Sierra Leone,SLE,West,1997,
+Sierra Leone,SLE,West,1996,
+Sierra Leone,SLE,West,1995,
+Sierra Leone,SLE,West,1994,
+Sierra Leone,SLE,West,1993,
+Sierra Leone,SLE,West,1992,
+Sierra Leone,SLE,West,1991,
+Sierra Leone,SLE,West,1990,
+Sierra Leone,SLE,West,1989,
+Sierra Leone,SLE,West,1988,
+Sierra Leone,SLE,West,1987,
+Sierra Leone,SLE,West,1986,
+Sierra Leone,SLE,West,1985,
+Sierra Leone,SLE,West,1984,
+Sierra Leone,SLE,West,1983,
+Sierra Leone,SLE,West,1982,
+Sierra Leone,SLE,West,1981,
+Sierra Leone,SLE,West,1980,
+Sierra Leone,SLE,West,1979,
+Sierra Leone,SLE,West,1978,
+Sierra Leone,SLE,West,1977,
+Sierra Leone,SLE,West,1976,
+Sierra Leone,SLE,West,1975,
+Sierra Leone,SLE,West,1974,
+Sierra Leone,SLE,West,1973,
+Sierra Leone,SLE,West,1972,
+Sierra Leone,SLE,West,1971,
+Sierra Leone,SLE,West,1970,
+Sierra Leone,SLE,West,1969,
+Sierra Leone,SLE,West,1968,
+Sierra Leone,SLE,West,1967,
+Sierra Leone,SLE,West,1966,
+Sierra Leone,SLE,West,1965,
+Sierra Leone,SLE,West,1964,
+Sierra Leone,SLE,West,1963,
+Sierra Leone,SLE,West,1962,
+Sierra Leone,SLE,West,1961,
+Sierra Leone,SLE,West,1960,
+Somalia,SOM,East,2025,
+Somalia,SOM,East,2024,54.4
+Somalia,SOM,East,2023,50.3
+Somalia,SOM,East,2022,48.9
+Somalia,SOM,East,2021,49.3
+Somalia,SOM,East,2020,49.9
+Somalia,SOM,East,2019,49.2
+Somalia,SOM,East,2018,50.7
+Somalia,SOM,East,2017,52.1
+Somalia,SOM,East,2016,51.1
+Somalia,SOM,East,2015,51.2
+Somalia,SOM,East,2014,51.4
+Somalia,SOM,East,2013,51.5
+Somalia,SOM,East,2012,51.8
+Somalia,SOM,East,2011,52.0
+Somalia,SOM,East,2010,52.3
+Somalia,SOM,East,2009,25.5
+Somalia,SOM,East,2008,22.9
+Somalia,SOM,East,2007,20.2
+Somalia,SOM,East,2006,15.2
+Somalia,SOM,East,2005,15.0
+Somalia,SOM,East,2004,12.4
+Somalia,SOM,East,2003,9.8
+Somalia,SOM,East,2002,7.4
+Somalia,SOM,East,2001,4.7
+Somalia,SOM,East,2000,2.1
+Somalia,SOM,East,1999,
+Somalia,SOM,East,1998,
+Somalia,SOM,East,1997,
+Somalia,SOM,East,1996,
+Somalia,SOM,East,1995,
+Somalia,SOM,East,1994,
+Somalia,SOM,East,1993,
+Somalia,SOM,East,1992,
+Somalia,SOM,East,1991,
+Somalia,SOM,East,1990,
+Somalia,SOM,East,1989,
+Somalia,SOM,East,1988,
+Somalia,SOM,East,1987,
+Somalia,SOM,East,1986,
+Somalia,SOM,East,1985,
+Somalia,SOM,East,1984,
+Somalia,SOM,East,1983,
+Somalia,SOM,East,1982,
+Somalia,SOM,East,1981,
+Somalia,SOM,East,1980,
+Somalia,SOM,East,1979,
+Somalia,SOM,East,1978,
+Somalia,SOM,East,1977,
+Somalia,SOM,East,1976,
+Somalia,SOM,East,1975,
+Somalia,SOM,East,1974,
+Somalia,SOM,East,1973,
+Somalia,SOM,East,1972,
+Somalia,SOM,East,1971,
+Somalia,SOM,East,1970,
+Somalia,SOM,East,1969,
+Somalia,SOM,East,1968,
+Somalia,SOM,East,1967,
+Somalia,SOM,East,1966,
+Somalia,SOM,East,1965,
+Somalia,SOM,East,1964,
+Somalia,SOM,East,1963,
+Somalia,SOM,East,1962,
+Somalia,SOM,East,1961,
+Somalia,SOM,East,1960,
+South Africa,ZAF,Southern,2025,
+South Africa,ZAF,Southern,2024,90.2
+South Africa,ZAF,Southern,2023,87.7
+South Africa,ZAF,Southern,2022,86.5
+South Africa,ZAF,Southern,2021,89.3
+South Africa,ZAF,Southern,2020,90.0
+South Africa,ZAF,Southern,2019,85.0
+South Africa,ZAF,Southern,2018,84.7
+South Africa,ZAF,Southern,2017,84.4
+South Africa,ZAF,Southern,2016,83.9
+South Africa,ZAF,Southern,2015,85.3
+South Africa,ZAF,Southern,2014,85.9
+South Africa,ZAF,Southern,2013,85.2
+South Africa,ZAF,Southern,2012,85.2
+South Africa,ZAF,Southern,2011,83.6
+South Africa,ZAF,Southern,2010,82.8
+South Africa,ZAF,Southern,2009,82.6
+South Africa,ZAF,Southern,2008,81.9
+South Africa,ZAF,Southern,2007,82.0
+South Africa,ZAF,Southern,2006,80.7
+South Africa,ZAF,Southern,2005,80.8
+South Africa,ZAF,Southern,2004,80.6
+South Africa,ZAF,Southern,2003,78.8
+South Africa,ZAF,Southern,2002,76.7
+South Africa,ZAF,Southern,2001,70.2
+South Africa,ZAF,Southern,2000,72.4
+South Africa,ZAF,Southern,1999,71.331787109375
+South Africa,ZAF,Southern,1998,64.9
+South Africa,ZAF,Southern,1997,69.4833526611328
+South Africa,ZAF,Southern,1996,57.6
+South Africa,ZAF,Southern,1995,
+South Africa,ZAF,Southern,1994,
+South Africa,ZAF,Southern,1993,
+South Africa,ZAF,Southern,1992,
+South Africa,ZAF,Southern,1991,
+South Africa,ZAF,Southern,1990,
+South Africa,ZAF,Southern,1989,
+South Africa,ZAF,Southern,1988,
+South Africa,ZAF,Southern,1987,
+South Africa,ZAF,Southern,1986,
+South Africa,ZAF,Southern,1985,
+South Africa,ZAF,Southern,1984,
+South Africa,ZAF,Southern,1983,
+South Africa,ZAF,Southern,1982,
+South Africa,ZAF,Southern,1981,
+South Africa,ZAF,Southern,1980,
+South Africa,ZAF,Southern,1979,
+South Africa,ZAF,Southern,1978,
+South Africa,ZAF,Southern,1977,
+South Africa,ZAF,Southern,1976,
+South Africa,ZAF,Southern,1975,
+South Africa,ZAF,Southern,1974,
+South Africa,ZAF,Southern,1973,
+South Africa,ZAF,Southern,1972,
+South Africa,ZAF,Southern,1971,
+South Africa,ZAF,Southern,1970,
+South Africa,ZAF,Southern,1969,
+South Africa,ZAF,Southern,1968,
+South Africa,ZAF,Southern,1967,
+South Africa,ZAF,Southern,1966,
+South Africa,ZAF,Southern,1965,
+South Africa,ZAF,Southern,1964,
+South Africa,ZAF,Southern,1963,
+South Africa,ZAF,Southern,1962,
+South Africa,ZAF,Southern,1961,
+South Africa,ZAF,Southern,1960,
+South Sudan,SSD,East,2025,
+South Sudan,SSD,East,2024,5.4
+South Sudan,SSD,East,2023,5.4
+South Sudan,SSD,East,2022,8.4
+South Sudan,SSD,East,2021,7.7
+South Sudan,SSD,East,2020,7.3
+South Sudan,SSD,East,2019,6.8
+South Sudan,SSD,East,2018,6.3
+South Sudan,SSD,East,2017,4.2
+South Sudan,SSD,East,2016,5.3
+South Sudan,SSD,East,2015,4.8
+South Sudan,SSD,East,2014,4.3
+South Sudan,SSD,East,2013,3.8
+South Sudan,SSD,East,2012,3.3
+South Sudan,SSD,East,2011,2.8
+South Sudan,SSD,East,2010,1.5
+South Sudan,SSD,East,2009,3.0
+South Sudan,SSD,East,2008,1.3
+South Sudan,SSD,East,2007,0.8
+South Sudan,SSD,East,2006,
+South Sudan,SSD,East,2005,
+South Sudan,SSD,East,2004,
+South Sudan,SSD,East,2003,
+South Sudan,SSD,East,2002,
+South Sudan,SSD,East,2001,
+South Sudan,SSD,East,2000,
+South Sudan,SSD,East,1999,
+South Sudan,SSD,East,1998,
+South Sudan,SSD,East,1997,
+South Sudan,SSD,East,1996,
+South Sudan,SSD,East,1995,
+South Sudan,SSD,East,1994,
+South Sudan,SSD,East,1993,
+South Sudan,SSD,East,1992,
+South Sudan,SSD,East,1991,
+South Sudan,SSD,East,1990,
+South Sudan,SSD,East,1989,
+South Sudan,SSD,East,1988,
+South Sudan,SSD,East,1987,
+South Sudan,SSD,East,1986,
+South Sudan,SSD,East,1985,
+South Sudan,SSD,East,1984,
+South Sudan,SSD,East,1983,
+South Sudan,SSD,East,1982,
+South Sudan,SSD,East,1981,
+South Sudan,SSD,East,1980,
+South Sudan,SSD,East,1979,
+South Sudan,SSD,East,1978,
+South Sudan,SSD,East,1977,
+South Sudan,SSD,East,1976,
+South Sudan,SSD,East,1975,
+South Sudan,SSD,East,1974,
+South Sudan,SSD,East,1973,
+South Sudan,SSD,East,1972,
+South Sudan,SSD,East,1971,
+South Sudan,SSD,East,1970,
+South Sudan,SSD,East,1969,
+South Sudan,SSD,East,1968,
+South Sudan,SSD,East,1967,
+South Sudan,SSD,East,1966,
+South Sudan,SSD,East,1965,
+South Sudan,SSD,East,1964,
+South Sudan,SSD,East,1963,
+South Sudan,SSD,East,1962,
+South Sudan,SSD,East,1961,
+South Sudan,SSD,East,1960,
+Sudan,SDN,North,2025,
+Sudan,SDN,North,2024,66.0
+Sudan,SDN,North,2023,66.0
+Sudan,SDN,North,2022,63.2
+Sudan,SDN,North,2021,61.8
+Sudan,SDN,North,2020,59.7
+Sudan,SDN,North,2019,57.6
+Sudan,SDN,North,2018,55.3
+Sudan,SDN,North,2017,53.0
+Sudan,SDN,North,2016,50.5
+Sudan,SDN,North,2015,48.0
+Sudan,SDN,North,2014,44.9
+Sudan,SDN,North,2013,43.1
+Sudan,SDN,North,2012,40.7
+Sudan,SDN,North,2011,38.3
+Sudan,SDN,North,2010,36.0
+Sudan,SDN,North,2009,29.0
+Sudan,SDN,North,2008,20.0
+Sudan,SDN,North,2007,31.1
+Sudan,SDN,North,2006,30.8
+Sudan,SDN,North,2005,30.5
+Sudan,SDN,North,2004,30.2
+Sudan,SDN,North,2003,29.9
+Sudan,SDN,North,2002,29.7
+Sudan,SDN,North,2001,29.4
+Sudan,SDN,North,2000,23.0
+Sudan,SDN,North,1999,30.7767562866211
+Sudan,SDN,North,1998,30.3065280914307
+Sudan,SDN,North,1997,29.8314571380615
+Sudan,SDN,North,1996,29.35231590271
+Sudan,SDN,North,1995,28.8697834014893
+Sudan,SDN,North,1994,28.3845348358154
+Sudan,SDN,North,1993,27.897253036499
+Sudan,SDN,North,1992,27.4086132049561
+Sudan,SDN,North,1991,26.9192943572998
+Sudan,SDN,North,1990,32.8
+Sudan,SDN,North,1989,
+Sudan,SDN,North,1988,
+Sudan,SDN,North,1987,
+Sudan,SDN,North,1986,
+Sudan,SDN,North,1985,
+Sudan,SDN,North,1984,
+Sudan,SDN,North,1983,
+Sudan,SDN,North,1982,
+Sudan,SDN,North,1981,
+Sudan,SDN,North,1980,
+Sudan,SDN,North,1979,
+Sudan,SDN,North,1978,
+Sudan,SDN,North,1977,
+Sudan,SDN,North,1976,
+Sudan,SDN,North,1975,
+Sudan,SDN,North,1974,
+Sudan,SDN,North,1973,
+Sudan,SDN,North,1972,
+Sudan,SDN,North,1971,
+Sudan,SDN,North,1970,
+Sudan,SDN,North,1969,
+Sudan,SDN,North,1968,
+Sudan,SDN,North,1967,
+Sudan,SDN,North,1966,
+Sudan,SDN,North,1965,
+Sudan,SDN,North,1964,
+Sudan,SDN,North,1963,
+Sudan,SDN,North,1962,
+Sudan,SDN,North,1961,
+Sudan,SDN,North,1960,
+Togo,TGO,West,2025,
+Togo,TGO,West,2024,61.1
+Togo,TGO,West,2023,59.2
+Togo,TGO,West,2022,57.2
+Togo,TGO,West,2021,55.7
+Togo,TGO,West,2020,54.1
+Togo,TGO,West,2019,52.5
+Togo,TGO,West,2018,50.0
+Togo,TGO,West,2017,48.0
+Togo,TGO,West,2016,46.8
+Togo,TGO,West,2015,44.7
+Togo,TGO,West,2014,45.7
+Togo,TGO,West,2013,41.0
+Togo,TGO,West,2012,39.1
+Togo,TGO,West,2011,39.7
+Togo,TGO,West,2010,30.8
+Togo,TGO,West,2009,33.7
+Togo,TGO,West,2008,31.8
+Togo,TGO,West,2007,30.0
+Togo,TGO,West,2006,27.9
+Togo,TGO,West,2005,26.5
+Togo,TGO,West,2004,24.8
+Togo,TGO,West,2003,23.0
+Togo,TGO,West,2002,21.3
+Togo,TGO,West,2001,19.6
+Togo,TGO,West,2000,17.0
+Togo,TGO,West,1999,16.0729999542236
+Togo,TGO,West,1998,15.3
+Togo,TGO,West,1997,
+Togo,TGO,West,1996,
+Togo,TGO,West,1995,
+Togo,TGO,West,1994,
+Togo,TGO,West,1993,
+Togo,TGO,West,1992,
+Togo,TGO,West,1991,
+Togo,TGO,West,1990,
+Togo,TGO,West,1989,
+Togo,TGO,West,1988,
+Togo,TGO,West,1987,
+Togo,TGO,West,1986,
+Togo,TGO,West,1985,
+Togo,TGO,West,1984,
+Togo,TGO,West,1983,
+Togo,TGO,West,1982,
+Togo,TGO,West,1981,
+Togo,TGO,West,1980,
+Togo,TGO,West,1979,
+Togo,TGO,West,1978,
+Togo,TGO,West,1977,
+Togo,TGO,West,1976,
+Togo,TGO,West,1975,
+Togo,TGO,West,1974,
+Togo,TGO,West,1973,
+Togo,TGO,West,1972,
+Togo,TGO,West,1971,
+Togo,TGO,West,1970,
+Togo,TGO,West,1969,
+Togo,TGO,West,1968,
+Togo,TGO,West,1967,
+Togo,TGO,West,1966,
+Togo,TGO,West,1965,
+Togo,TGO,West,1964,
+Togo,TGO,West,1963,
+Togo,TGO,West,1962,
+Togo,TGO,West,1961,
+Togo,TGO,West,1960,
+Tunisia,TUN,North,2025,
+Tunisia,TUN,North,2024,100.0
+Tunisia,TUN,North,2023,100.0
+Tunisia,TUN,North,2022,100.0
+Tunisia,TUN,North,2021,99.9
+Tunisia,TUN,North,2020,99.9
+Tunisia,TUN,North,2019,100.0
+Tunisia,TUN,North,2018,99.8
+Tunisia,TUN,North,2017,100.0
+Tunisia,TUN,North,2016,100.0
+Tunisia,TUN,North,2015,99.9
+Tunisia,TUN,North,2014,99.8
+Tunisia,TUN,North,2013,99.7
+Tunisia,TUN,North,2012,99.5
+Tunisia,TUN,North,2011,99.5
+Tunisia,TUN,North,2010,99.5
+Tunisia,TUN,North,2009,99.5
+Tunisia,TUN,North,2008,99.4
+Tunisia,TUN,North,2007,99.4
+Tunisia,TUN,North,2006,99.4
+Tunisia,TUN,North,2005,99.2
+Tunisia,TUN,North,2004,99.0
+Tunisia,TUN,North,2003,98.4
+Tunisia,TUN,North,2002,97.8
+Tunisia,TUN,North,2001,97.3
+Tunisia,TUN,North,2000,94.8
+Tunisia,TUN,North,1999,94.2
+Tunisia,TUN,North,1998,93.2
+Tunisia,TUN,North,1997,92.0
+Tunisia,TUN,North,1996,90.4
+Tunisia,TUN,North,1995,88.7
+Tunisia,TUN,North,1994,86.8
+Tunisia,TUN,North,1993,
+Tunisia,TUN,North,1992,
+Tunisia,TUN,North,1991,
+Tunisia,TUN,North,1990,
+Tunisia,TUN,North,1989,
+Tunisia,TUN,North,1988,
+Tunisia,TUN,North,1987,
+Tunisia,TUN,North,1986,
+Tunisia,TUN,North,1985,
+Tunisia,TUN,North,1984,
+Tunisia,TUN,North,1983,
+Tunisia,TUN,North,1982,
+Tunisia,TUN,North,1981,
+Tunisia,TUN,North,1980,
+Tunisia,TUN,North,1979,
+Tunisia,TUN,North,1978,
+Tunisia,TUN,North,1977,
+Tunisia,TUN,North,1976,
+Uganda,UGA,East,2025,
+Uganda,UGA,East,2024,55.3
+Uganda,UGA,East,2023,51.5
+Uganda,UGA,East,2022,47.1
+Uganda,UGA,East,2021,45.2
+Uganda,UGA,East,2020,42.1
+Uganda,UGA,East,2019,41.3
+Uganda,UGA,East,2018,41.9
+Uganda,UGA,East,2017,32.4
+Uganda,UGA,East,2016,26.7
+Uganda,UGA,East,2015,18.5
+Uganda,UGA,East,2014,20.4
+Uganda,UGA,East,2013,13.9
+Uganda,UGA,East,2012,20.5
+Uganda,UGA,East,2011,14.6
+Uganda,UGA,East,2010,12.1
+Uganda,UGA,East,2009,10.0
+Uganda,UGA,East,2008,15.9
+Uganda,UGA,East,2007,14.8
+Uganda,UGA,East,2006,9.0
+Uganda,UGA,East,2005,8.9
+Uganda,UGA,East,2004,11.6
+Uganda,UGA,East,2003,10.5
+Uganda,UGA,East,2002,7.8
+Uganda,UGA,East,2001,8.6
+Uganda,UGA,East,2000,7.4
+Uganda,UGA,East,1999,6.19963407516479
+Uganda,UGA,East,1998,5.07471179962158
+Uganda,UGA,East,1997,3.94494771957397
+Uganda,UGA,East,1996,2.81110429763794
+Uganda,UGA,East,1995,6.8
+Uganda,UGA,East,1994,0.533898532390594
+Uganda,UGA,East,1993,
+Uganda,UGA,East,1992,
+Uganda,UGA,East,1991,5.6
+Uganda,UGA,East,1990,
+Uganda,UGA,East,1989,
+Uganda,UGA,East,1988,
+Uganda,UGA,East,1987,
+Uganda,UGA,East,1986,
+Uganda,UGA,East,1985,
+Uganda,UGA,East,1984,
+Uganda,UGA,East,1983,
+Uganda,UGA,East,1982,
+Uganda,UGA,East,1981,
+Uganda,UGA,East,1980,
+Uganda,UGA,East,1979,
+Uganda,UGA,East,1978,
+Uganda,UGA,East,1977,
+Uganda,UGA,East,1976,
+Uganda,UGA,East,1975,
+Uganda,UGA,East,1974,
+Uganda,UGA,East,1973,
+Uganda,UGA,East,1972,
+Uganda,UGA,East,1971,
+Uganda,UGA,East,1970,
+Uganda,UGA,East,1969,
+Uganda,UGA,East,1968,
+Uganda,UGA,East,1967,
+Uganda,UGA,East,1966,
+Uganda,UGA,East,1965,
+Uganda,UGA,East,1964,
+Uganda,UGA,East,1963,
+Uganda,UGA,East,1962,
+Uganda,UGA,East,1961,
+Uganda,UGA,East,1960,
+United Republic of Tanzania,TZA,East,2025,
+United Republic of Tanzania,TZA,East,2024,52.4
+United Republic of Tanzania,TZA,East,2023,48.3
+United Republic of Tanzania,TZA,East,2022,45.8
+United Republic of Tanzania,TZA,East,2021,42.7
+United Republic of Tanzania,TZA,East,2020,39.9
+United Republic of Tanzania,TZA,East,2019,37.7
+United Republic of Tanzania,TZA,East,2018,34.9
+United Republic of Tanzania,TZA,East,2017,32.1
+United Republic of Tanzania,TZA,East,2016,32.8
+United Republic of Tanzania,TZA,East,2015,26.2
+United Republic of Tanzania,TZA,East,2014,23.5
+United Republic of Tanzania,TZA,East,2013,16.4
+United Republic of Tanzania,TZA,East,2012,15.3
+United Republic of Tanzania,TZA,East,2011,14.2
+United Republic of Tanzania,TZA,East,2010,14.8
+United Republic of Tanzania,TZA,East,2009,11.2
+United Republic of Tanzania,TZA,East,2008,11.5
+United Republic of Tanzania,TZA,East,2007,15.9
+United Republic of Tanzania,TZA,East,2006,14.9
+United Republic of Tanzania,TZA,East,2005,13.8
+United Republic of Tanzania,TZA,East,2004,11.4
+United Republic of Tanzania,TZA,East,2003,11.1
+United Republic of Tanzania,TZA,East,2002,10.7
+United Republic of Tanzania,TZA,East,2001,9.7
+United Republic of Tanzania,TZA,East,2000,8.7
+United Republic of Tanzania,TZA,East,1999,8.0
+United Republic of Tanzania,TZA,East,1998,7.15528964996338
+United Republic of Tanzania,TZA,East,1997,6.1970682144165
+United Republic of Tanzania,TZA,East,1996,9.4
+United Republic of Tanzania,TZA,East,1995,4.26906728744507
+United Republic of Tanzania,TZA,East,1994,3.30064725875854
+United Republic of Tanzania,TZA,East,1993,2.33018779754639
+United Republic of Tanzania,TZA,East,1992,6.8
+United Republic of Tanzania,TZA,East,1991,
+United Republic of Tanzania,TZA,East,1990,
+United Republic of Tanzania,TZA,East,1989,
+United Republic of Tanzania,TZA,East,1988,
+United Republic of Tanzania,TZA,East,1987,
+United Republic of Tanzania,TZA,East,1986,
+United Republic of Tanzania,TZA,East,1985,
+United Republic of Tanzania,TZA,East,1984,
+United Republic of Tanzania,TZA,East,1983,
+United Republic of Tanzania,TZA,East,1982,
+United Republic of Tanzania,TZA,East,1981,
+United Republic of Tanzania,TZA,East,1980,
+United Republic of Tanzania,TZA,East,1979,
+United Republic of Tanzania,TZA,East,1978,
+United Republic of Tanzania,TZA,East,1977,
+United Republic of Tanzania,TZA,East,1976,
+United Republic of Tanzania,TZA,East,1975,
+United Republic of Tanzania,TZA,East,1974,
+United Republic of Tanzania,TZA,East,1973,
+United Republic of Tanzania,TZA,East,1972,
+United Republic of Tanzania,TZA,East,1971,
+United Republic of Tanzania,TZA,East,1970,
+United Republic of Tanzania,TZA,East,1969,
+United Republic of Tanzania,TZA,East,1968,
+United Republic of Tanzania,TZA,East,1967,
+United Republic of Tanzania,TZA,East,1966,
+United Republic of Tanzania,TZA,East,1965,
+United Republic of Tanzania,TZA,East,1964,
+United Republic of Tanzania,TZA,East,1963,
+United Republic of Tanzania,TZA,East,1962,
+United Republic of Tanzania,TZA,East,1961,
+United Republic of Tanzania,TZA,East,1960,
+Zambia,ZMB,East,2025,
+Zambia,ZMB,East,2024,53.6
+Zambia,ZMB,East,2023,51.1
+Zambia,ZMB,East,2022,47.8
+Zambia,ZMB,East,2021,46.7
+Zambia,ZMB,East,2020,44.6
+Zambia,ZMB,East,2019,43.0
+Zambia,ZMB,East,2018,40.2
+Zambia,ZMB,East,2017,40.3
+Zambia,ZMB,East,2016,35.4
+Zambia,ZMB,East,2015,31.1
+Zambia,ZMB,East,2014,27.9
+Zambia,ZMB,East,2013,30.1
+Zambia,ZMB,East,2012,29.2
+Zambia,ZMB,East,2011,28.3
+Zambia,ZMB,East,2010,22.0
+Zambia,ZMB,East,2009,26.6
+Zambia,ZMB,East,2008,25.7
+Zambia,ZMB,East,2007,18.5
+Zambia,ZMB,East,2006,24.1
+Zambia,ZMB,East,2005,23.3
+Zambia,ZMB,East,2004,20.3
+Zambia,ZMB,East,2003,18.5
+Zambia,ZMB,East,2002,17.4
+Zambia,ZMB,East,2001,20.2
+Zambia,ZMB,East,2000,16.7
+Zambia,ZMB,East,1999,18.5402450561523
+Zambia,ZMB,East,1998,19.0
+Zambia,ZMB,East,1997,17.1124591827393
+Zambia,ZMB,East,1996,17.3
+Zambia,ZMB,East,1995,15.6682720184326
+Zambia,ZMB,East,1994,14.9417591094971
+Zambia,ZMB,East,1993,14.213207244873
+Zambia,ZMB,East,1992,19.2
+Zambia,ZMB,East,1991,12.7527027130127
+Zambia,ZMB,East,1990,13.9
+Zambia,ZMB,East,1989,
+Zambia,ZMB,East,1988,
+Zambia,ZMB,East,1987,
+Zambia,ZMB,East,1986,
+Zambia,ZMB,East,1985,
+Zambia,ZMB,East,1984,
+Zambia,ZMB,East,1983,
+Zambia,ZMB,East,1982,
+Zambia,ZMB,East,1981,
+Zambia,ZMB,East,1980,
+Zambia,ZMB,East,1979,
+Zambia,ZMB,East,1978,
+Zambia,ZMB,East,1977,
+Zambia,ZMB,East,1976,
+Zambia,ZMB,East,1975,
+Zambia,ZMB,East,1974,
+Zambia,ZMB,East,1973,
+Zambia,ZMB,East,1972,
+Zambia,ZMB,East,1971,
+Zambia,ZMB,East,1970,
+Zambia,ZMB,East,1969,
+Zambia,ZMB,East,1968,
+Zambia,ZMB,East,1967,
+Zambia,ZMB,East,1966,
+Zambia,ZMB,East,1965,
+Zambia,ZMB,East,1964,
+Zambia,ZMB,East,1963,
+Zambia,ZMB,East,1962,
+Zambia,ZMB,East,1961,
+Zambia,ZMB,East,1960,
+Zimbabwe,ZWE,East,2025,
+Zimbabwe,ZWE,East,2024,62.0
+Zimbabwe,ZWE,East,2023,62.0
+Zimbabwe,ZWE,East,2022,50.1
+Zimbabwe,ZWE,East,2021,49.0
+Zimbabwe,ZWE,East,2020,52.7
+Zimbabwe,ZWE,East,2019,46.7
+Zimbabwe,ZWE,East,2018,45.4
+Zimbabwe,ZWE,East,2017,44.0
+Zimbabwe,ZWE,East,2016,42.5
+Zimbabwe,ZWE,East,2015,33.7
+Zimbabwe,ZWE,East,2014,32.3
+Zimbabwe,ZWE,East,2013,40.6
+Zimbabwe,ZWE,East,2012,44.0
+Zimbabwe,ZWE,East,2011,36.9
+Zimbabwe,ZWE,East,2010,38.9
+Zimbabwe,ZWE,East,2009,43.4
+Zimbabwe,ZWE,East,2008,37.7
+Zimbabwe,ZWE,East,2007,37.2
+Zimbabwe,ZWE,East,2006,37.2
+Zimbabwe,ZWE,East,2005,36.1
+Zimbabwe,ZWE,East,2004,35.6
+Zimbabwe,ZWE,East,2003,35.1
+Zimbabwe,ZWE,East,2002,34.2
+Zimbabwe,ZWE,East,2001,34.2
+Zimbabwe,ZWE,East,2000,33.7
+Zimbabwe,ZWE,East,1999,38.4
+Zimbabwe,ZWE,East,1998,33.1038475036621
+Zimbabwe,ZWE,East,1997,32.7226104736328
+Zimbabwe,ZWE,East,1996,32.3372955322266
+Zimbabwe,ZWE,East,1995,31.948579788208
+Zimbabwe,ZWE,East,1994,28.1
+Zimbabwe,ZWE,East,1993,31.163667678833
+Zimbabwe,ZWE,East,1992,28.2
+Zimbabwe,ZWE,East,1991,
+Zimbabwe,ZWE,East,1990,
+Zimbabwe,ZWE,East,1989,
+Zimbabwe,ZWE,East,1988,
+Zimbabwe,ZWE,East,1987,
+Zimbabwe,ZWE,East,1986,
+Zimbabwe,ZWE,East,1985,
+Zimbabwe,ZWE,East,1984,
+Zimbabwe,ZWE,East,1983,
+Zimbabwe,ZWE,East,1982,
+Zimbabwe,ZWE,East,1981,
+Zimbabwe,ZWE,East,1980,
+Zimbabwe,ZWE,East,1979,
+Zimbabwe,ZWE,East,1978,
+Zimbabwe,ZWE,East,1977,
+Zimbabwe,ZWE,East,1976,
+Zimbabwe,ZWE,East,1975,
+Zimbabwe,ZWE,East,1974,
+Zimbabwe,ZWE,East,1973,
+Zimbabwe,ZWE,East,1972,
+Zimbabwe,ZWE,East,1971,
+Zimbabwe,ZWE,East,1970,
+Zimbabwe,ZWE,East,1969,
+Zimbabwe,ZWE,East,1968,
+Zimbabwe,ZWE,East,1967,
+Zimbabwe,ZWE,East,1966,
+Zimbabwe,ZWE,East,1965,
+Zimbabwe,ZWE,East,1964,
+Zimbabwe,ZWE,East,1963,
+Zimbabwe,ZWE,East,1962,
+Zimbabwe,ZWE,East,1961,
+Zimbabwe,ZWE,East,1960,

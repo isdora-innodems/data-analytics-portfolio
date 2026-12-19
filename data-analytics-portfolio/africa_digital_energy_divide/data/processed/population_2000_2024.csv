@@ -1,0 +1,1351 @@
+Country,ISO3,Region,Year,Population
+Algeria,DZA,North,2000,30903893.0
+Algeria,DZA,North,2001,31331221.0
+Algeria,DZA,North,2002,31750835.0
+Algeria,DZA,North,2003,32175818.0
+Algeria,DZA,North,2004,32628286.0
+Algeria,DZA,North,2005,33109249.0
+Algeria,DZA,North,2006,33623506.0
+Algeria,DZA,North,2007,34189416.0
+Algeria,DZA,North,2008,34816961.0
+Algeria,DZA,North,2009,35490445.0
+Algeria,DZA,North,2010,36188236.0
+Algeria,DZA,North,2011,36903376.0
+Algeria,DZA,North,2012,37646166.0
+Algeria,DZA,North,2013,38414171.0
+Algeria,DZA,North,2014,39205031.0
+Algeria,DZA,North,2015,40019529.0
+Algeria,DZA,North,2016,40850721.0
+Algeria,DZA,North,2017,41689299.0
+Algeria,DZA,North,2018,42505035.0
+Algeria,DZA,North,2019,43294546.0
+Algeria,DZA,North,2020,44042091.0
+Algeria,DZA,North,2021,44761099.0
+Algeria,DZA,North,2022,45477389.0
+Algeria,DZA,North,2023,46164219.0
+Algeria,DZA,North,2024,46814308.0
+Angola,AGO,Central,2000,16194869.0
+Angola,AGO,Central,2001,16747208.0
+Angola,AGO,Central,2002,17327699.0
+Angola,AGO,Central,2003,17943712.0
+Angola,AGO,Central,2004,18600423.0
+Angola,AGO,Central,2005,19291161.0
+Angola,AGO,Central,2006,20015279.0
+Angola,AGO,Central,2007,20778561.0
+Angola,AGO,Central,2008,21578655.0
+Angola,AGO,Central,2009,22414773.0
+Angola,AGO,Central,2010,23294825.0
+Angola,AGO,Central,2011,24218352.0
+Angola,AGO,Central,2012,25177394.0
+Angola,AGO,Central,2013,26165620.0
+Angola,AGO,Central,2014,27160769.0
+Angola,AGO,Central,2015,28157798.0
+Angola,AGO,Central,2016,29183070.0
+Angola,AGO,Central,2017,30234839.0
+Angola,AGO,Central,2018,31297155.0
+Angola,AGO,Central,2019,32375632.0
+Angola,AGO,Central,2020,33451132.0
+Angola,AGO,Central,2021,34532429.0
+Angola,AGO,Central,2022,35635029.0
+Angola,AGO,Central,2023,36749906.0
+Angola,AGO,Central,2024,37885849.0
+Benin,BEN,West,2000,7221619.0
+Benin,BEN,West,2001,7445596.0
+Benin,BEN,West,2002,7675426.0
+Benin,BEN,West,2003,7913070.0
+Benin,BEN,West,2004,8159094.0
+Benin,BEN,West,2005,8426144.0
+Benin,BEN,West,2006,8693242.0
+Benin,BEN,West,2007,8953969.0
+Benin,BEN,West,2008,9228466.0
+Benin,BEN,West,2009,9509423.0
+Benin,BEN,West,2010,9797484.0
+Benin,BEN,West,2011,10093623.0
+Benin,BEN,West,2012,10397657.0
+Benin,BEN,West,2013,10708834.0
+Benin,BEN,West,2014,11030004.0
+Benin,BEN,West,2015,11360681.0
+Benin,BEN,West,2016,11697842.0
+Benin,BEN,West,2017,12039780.0
+Benin,BEN,West,2018,12383347.0
+Benin,BEN,West,2019,12726755.0
+Benin,BEN,West,2020,13070169.0
+Benin,BEN,West,2021,13413417.0
+Benin,BEN,West,2022,13759501.0
+Benin,BEN,West,2023,14111034.0
+Benin,BEN,West,2024,14462724.0
+Botswana,BWA,Southern,2000,1677382.0
+Botswana,BWA,Southern,2001,1712254.0
+Botswana,BWA,Southern,2002,1744763.0
+Botswana,BWA,Southern,2003,1775736.0
+Botswana,BWA,Southern,2004,1807146.0
+Botswana,BWA,Southern,2005,1839877.0
+Botswana,BWA,Southern,2006,1874516.0
+Botswana,BWA,Southern,2007,1911201.0
+Botswana,BWA,Southern,2008,1949970.0
+Botswana,BWA,Southern,2009,1990673.0
+Botswana,BWA,Southern,2010,2033111.0
+Botswana,BWA,Southern,2011,2073535.0
+Botswana,BWA,Southern,2012,2108617.0
+Botswana,BWA,Southern,2013,2140682.0
+Botswana,BWA,Southern,2014,2172044.0
+Botswana,BWA,Southern,2015,2203273.0
+Botswana,BWA,Southern,2016,2234776.0
+Botswana,BWA,Southern,2017,2266747.0
+Botswana,BWA,Southern,2018,2299141.0
+Botswana,BWA,Southern,2019,2332083.0
+Botswana,BWA,Southern,2020,2365894.0
+Botswana,BWA,Southern,2021,2401441.0
+Botswana,BWA,Southern,2022,2439892.0
+Botswana,BWA,Southern,2023,2480244.0
+Botswana,BWA,Southern,2024,2521139.0
+Burkina Faso,BFA,West,2000,11925546.0
+Burkina Faso,BFA,West,2001,12295001.0
+Burkina Faso,BFA,West,2002,12680897.0
+Burkina Faso,BFA,West,2003,13082532.0
+Burkina Faso,BFA,West,2004,13500533.0
+Burkina Faso,BFA,West,2005,13932123.0
+Burkina Faso,BFA,West,2006,14373707.0
+Burkina Faso,BFA,West,2007,14816307.0
+Burkina Faso,BFA,West,2008,15258093.0
+Burkina Faso,BFA,West,2009,15710066.0
+Burkina Faso,BFA,West,2010,16176498.0
+Burkina Faso,BFA,West,2011,16661908.0
+Burkina Faso,BFA,West,2012,17172287.0
+Burkina Faso,BFA,West,2013,17695409.0
+Burkina Faso,BFA,West,2014,18229461.0
+Burkina Faso,BFA,West,2015,18777487.0
+Burkina Faso,BFA,West,2016,19334856.0
+Burkina Faso,BFA,West,2017,19894407.0
+Burkina Faso,BFA,West,2018,20438288.0
+Burkina Faso,BFA,West,2019,20961952.0
+Burkina Faso,BFA,West,2020,21478690.0
+Burkina Faso,BFA,West,2021,21995243.0
+Burkina Faso,BFA,West,2022,22509038.0
+Burkina Faso,BFA,West,2023,23025776.0
+Burkina Faso,BFA,West,2024,23548781.0
+Burundi,BDI,East,2000,6470194.0
+Burundi,BDI,East,2001,6634365.0
+Burundi,BDI,East,2002,6824132.0
+Burundi,BDI,East,2003,7043154.0
+Burundi,BDI,East,2004,7310656.0
+Burundi,BDI,East,2005,7587299.0
+Burundi,BDI,East,2006,7865547.0
+Burundi,BDI,East,2007,8161874.0
+Burundi,BDI,East,2008,8505637.0
+Burundi,BDI,East,2009,8947646.0
+Burundi,BDI,East,2010,9376444.0
+Burundi,BDI,East,2011,9717978.0
+Burundi,BDI,East,2012,10071028.0
+Burundi,BDI,East,2013,10439341.0
+Burundi,BDI,East,2014,10799785.0
+Burundi,BDI,East,2015,11047580.0
+Burundi,BDI,East,2016,11239451.0
+Burundi,BDI,East,2017,11506762.0
+Burundi,BDI,East,2018,11859446.0
+Burundi,BDI,East,2019,12255336.0
+Burundi,BDI,East,2020,12617036.0
+Burundi,BDI,East,2021,12965481.0
+Burundi,BDI,East,2022,13321097.0
+Burundi,BDI,East,2023,13689450.0
+Burundi,BDI,East,2024,14047786.0
+Cabo Verde,CPV,West,2000,453317.0
+Cabo Verde,CPV,West,2001,460293.0
+Cabo Verde,CPV,West,2002,467046.0
+Cabo Verde,CPV,West,2003,473383.0
+Cabo Verde,CPV,West,2004,479370.0
+Cabo Verde,CPV,West,2005,485115.0
+Cabo Verde,CPV,West,2006,490728.0
+Cabo Verde,CPV,West,2007,496190.0
+Cabo Verde,CPV,West,2008,501355.0
+Cabo Verde,CPV,West,2009,506141.0
+Cabo Verde,CPV,West,2010,509784.0
+Cabo Verde,CPV,West,2011,511447.0
+Cabo Verde,CPV,West,2012,511955.0
+Cabo Verde,CPV,West,2013,512225.0
+Cabo Verde,CPV,West,2014,512326.0
+Cabo Verde,CPV,West,2015,512394.0
+Cabo Verde,CPV,West,2016,512554.0
+Cabo Verde,CPV,West,2017,512893.0
+Cabo Verde,CPV,West,2018,513415.0
+Cabo Verde,CPV,West,2019,514104.0
+Cabo Verde,CPV,West,2020,514679.0
+Cabo Verde,CPV,West,2021,516649.0
+Cabo Verde,CPV,West,2022,519741.0
+Cabo Verde,CPV,West,2023,522331.0
+Cabo Verde,CPV,West,2024,524877.0
+Cameroon,CMR,Central,2000,14912631.0
+Cameroon,CMR,Central,2001,15309490.0
+Cameroon,CMR,Central,2002,15725528.0
+Cameroon,CMR,Central,2003,16160340.0
+Cameroon,CMR,Central,2004,16610487.0
+Cameroon,CMR,Central,2005,17074594.0
+Cameroon,CMR,Central,2006,17550407.0
+Cameroon,CMR,Central,2007,18049896.0
+Cameroon,CMR,Central,2008,18574056.0
+Cameroon,CMR,Central,2009,19113974.0
+Cameroon,CMR,Central,2010,19668066.0
+Cameroon,CMR,Central,2011,20232304.0
+Cameroon,CMR,Central,2012,20809529.0
+Cameroon,CMR,Central,2013,21402376.0
+Cameroon,CMR,Central,2014,22059893.0
+Cameroon,CMR,Central,2015,22763414.0
+Cameroon,CMR,Central,2016,23454161.0
+Cameroon,CMR,Central,2017,24128601.0
+Cameroon,CMR,Central,2018,24806383.0
+Cameroon,CMR,Central,2019,25506095.0
+Cameroon,CMR,Central,2020,26210558.0
+Cameroon,CMR,Central,2021,26915758.0
+Cameroon,CMR,Central,2022,27632771.0
+Cameroon,CMR,Central,2023,28372687.0
+Cameroon,CMR,Central,2024,29123744.0
+Central African Republic,CAF,Central,2000,3833416.0
+Central African Republic,CAF,Central,2001,3919487.0
+Central African Republic,CAF,Central,2002,4006077.0
+Central African Republic,CAF,Central,2003,4103086.0
+Central African Republic,CAF,Central,2004,4192826.0
+Central African Republic,CAF,Central,2005,4288810.0
+Central African Republic,CAF,Central,2006,4377579.0
+Central African Republic,CAF,Central,2007,4462770.0
+Central African Republic,CAF,Central,2008,4558984.0
+Central African Republic,CAF,Central,2009,4529047.0
+Central African Republic,CAF,Central,2010,4492995.0
+Central African Republic,CAF,Central,2011,4565021.0
+Central African Republic,CAF,Central,2012,4610848.0
+Central African Republic,CAF,Central,2013,4642419.0
+Central African Republic,CAF,Central,2014,4623182.0
+Central African Republic,CAF,Central,2015,4629320.0
+Central African Republic,CAF,Central,2016,4713663.0
+Central African Republic,CAF,Central,2017,4793511.0
+Central African Republic,CAF,Central,2018,4878657.0
+Central African Republic,CAF,Central,2019,4944703.0
+Central African Republic,CAF,Central,2020,5026628.0
+Central African Republic,CAF,Central,2021,5112100.0
+Central African Republic,CAF,Central,2022,5098039.0
+Central African Republic,CAF,Central,2023,5152421.0
+Central African Republic,CAF,Central,2024,5330690.0
+Chad,TCD,Central,2000,8512093.0
+Chad,TCD,Central,2001,8804124.0
+Chad,TCD,Central,2002,9116192.0
+Chad,TCD,Central,2003,9487833.0
+Chad,TCD,Central,2004,9920036.0
+Chad,TCD,Central,2005,10328092.0
+Chad,TCD,Central,2006,10706424.0
+Chad,TCD,Central,2007,11081660.0
+Chad,TCD,Central,2008,11476296.0
+Chad,TCD,Central,2009,11893754.0
+Chad,TCD,Central,2010,12312575.0
+Chad,TCD,Central,2011,12754997.0
+Chad,TCD,Central,2012,13210998.0
+Chad,TCD,Central,2013,13691079.0
+Chad,TCD,Central,2014,14188678.0
+Chad,TCD,Central,2015,14647621.0
+Chad,TCD,Central,2016,15114655.0
+Chad,TCD,Central,2017,15622759.0
+Chad,TCD,Central,2018,16156531.0
+Chad,TCD,Central,2019,16685223.0
+Chad,TCD,Central,2020,17224679.0
+Chad,TCD,Central,2021,17828273.0
+Chad,TCD,Central,2022,18455316.0
+Chad,TCD,Central,2023,19319064.0
+Chad,TCD,Central,2024,20299123.0
+Comoros,COM,East,2000,536080.0
+Comoros,COM,East,2001,547220.0
+Comoros,COM,East,2002,558923.0
+Comoros,COM,East,2003,569798.0
+Comoros,COM,East,2004,580704.0
+Comoros,COM,East,2005,592677.0
+Comoros,COM,East,2006,604753.0
+Comoros,COM,East,2007,616927.0
+Comoros,COM,East,2008,629307.0
+Comoros,COM,East,2009,641947.0
+Comoros,COM,East,2010,654836.0
+Comoros,COM,East,2011,668056.0
+Comoros,COM,East,2012,681630.0
+Comoros,COM,East,2013,696192.0
+Comoros,COM,East,2014,711503.0
+Comoros,COM,East,2015,726682.0
+Comoros,COM,East,2016,741741.0
+Comoros,COM,East,2017,756669.0
+Comoros,COM,East,2018,771590.0
+Comoros,COM,East,2019,786578.0
+Comoros,COM,East,2020,802163.0
+Comoros,COM,East,2021,818174.0
+Comoros,COM,East,2022,834188.0
+Comoros,COM,East,2023,850387.0
+Comoros,COM,East,2024,866628.0
+"Congo, Dem. Rep.",COD,Central,2000,50507442.0
+"Congo, Dem. Rep.",COD,Central,2001,52132646.0
+"Congo, Dem. Rep.",COD,Central,2002,53750524.0
+"Congo, Dem. Rep.",COD,Central,2003,55343867.0
+"Congo, Dem. Rep.",COD,Central,2004,56997741.0
+"Congo, Dem. Rep.",COD,Central,2005,58775724.0
+"Congo, Dem. Rep.",COD,Central,2006,60615908.0
+"Congo, Dem. Rep.",COD,Central,2007,62477752.0
+"Congo, Dem. Rep.",COD,Central,2008,64390664.0
+"Congo, Dem. Rep.",COD,Central,2009,66412044.0
+"Congo, Dem. Rep.",COD,Central,2010,68563038.0
+"Congo, Dem. Rep.",COD,Central,2011,70849311.0
+"Congo, Dem. Rep.",COD,Central,2012,73254618.0
+"Congo, Dem. Rep.",COD,Central,2013,75789395.0
+"Congo, Dem. Rep.",COD,Central,2014,78403242.0
+"Congo, Dem. Rep.",COD,Central,2015,81035531.0
+"Congo, Dem. Rep.",COD,Central,2016,83956415.0
+"Congo, Dem. Rep.",COD,Central,2017,87083398.0
+"Congo, Dem. Rep.",COD,Central,2018,90047644.0
+"Congo, Dem. Rep.",COD,Central,2019,92947442.0
+"Congo, Dem. Rep.",COD,Central,2020,95989998.0
+"Congo, Dem. Rep.",COD,Central,2021,99148932.0
+"Congo, Dem. Rep.",COD,Central,2022,102396968.0
+"Congo, Dem. Rep.",COD,Central,2023,105789731.0
+"Congo, Dem. Rep.",COD,Central,2024,109276265.0
+"Congo, Rep.",COG,Central,2000,3151345.0
+"Congo, Rep.",COG,Central,2001,3272537.0
+"Congo, Rep.",COG,Central,2002,3350771.0
+"Congo, Rep.",COG,Central,2003,3445753.0
+"Congo, Rep.",COG,Central,2004,3565554.0
+"Congo, Rep.",COG,Central,2005,3696393.0
+"Congo, Rep.",COG,Central,2006,3837409.0
+"Congo, Rep.",COG,Central,2007,3980430.0
+"Congo, Rep.",COG,Central,2008,4113517.0
+"Congo, Rep.",COG,Central,2009,4281219.0
+"Congo, Rep.",COG,Central,2010,4462290.0
+"Congo, Rep.",COG,Central,2011,4609724.0
+"Congo, Rep.",COG,Central,2012,4740450.0
+"Congo, Rep.",COG,Central,2013,4857099.0
+"Congo, Rep.",COG,Central,2014,4975880.0
+"Congo, Rep.",COG,Central,2015,5097581.0
+"Congo, Rep.",COG,Central,2016,5222536.0
+"Congo, Rep.",COG,Central,2017,5351011.0
+"Congo, Rep.",COG,Central,2018,5483118.0
+"Congo, Rep.",COG,Central,2019,5616661.0
+"Congo, Rep.",COG,Central,2020,5752791.0
+"Congo, Rep.",COG,Central,2021,5892183.0
+"Congo, Rep.",COG,Central,2022,6035104.0
+"Congo, Rep.",COG,Central,2023,6182885.0
+"Congo, Rep.",COG,Central,2024,6332961.0
+Cote d'Ivoire,CIV,West,2000,17699004.0
+Cote d'Ivoire,CIV,West,2001,18178913.0
+Cote d'Ivoire,CIV,West,2002,18654771.0
+Cote d'Ivoire,CIV,West,2003,19125542.0
+Cote d'Ivoire,CIV,West,2004,19595000.0
+Cote d'Ivoire,CIV,West,2005,20068458.0
+Cote d'Ivoire,CIV,West,2006,20546802.0
+Cote d'Ivoire,CIV,West,2007,21030558.0
+Cote d'Ivoire,CIV,West,2008,21514439.0
+Cote d'Ivoire,CIV,West,2009,21997940.0
+Cote d'Ivoire,CIV,West,2010,22488065.0
+Cote d'Ivoire,CIV,West,2011,22982000.0
+Cote d'Ivoire,CIV,West,2012,23467078.0
+Cote d'Ivoire,CIV,West,2013,23939775.0
+Cote d'Ivoire,CIV,West,2014,24527395.0
+Cote d'Ivoire,CIV,West,2015,25246342.0
+Cote d'Ivoire,CIV,West,2016,25989405.0
+Cote d'Ivoire,CIV,West,2017,26733372.0
+Cote d'Ivoire,CIV,West,2018,27464173.0
+Cote d'Ivoire,CIV,West,2019,28193009.0
+Cote d'Ivoire,CIV,West,2020,28915449.0
+Cote d'Ivoire,CIV,West,2021,29639736.0
+Cote d'Ivoire,CIV,West,2022,30395002.0
+Cote d'Ivoire,CIV,West,2023,31165654.0
+Cote d'Ivoire,CIV,West,2024,31934230.0
+Djibouti,DJI,East,2000,747318.0
+Djibouti,DJI,East,2001,771313.0
+Djibouti,DJI,East,2002,795574.0
+Djibouti,DJI,East,2003,813519.0
+Djibouti,DJI,East,2004,826124.0
+Djibouti,DJI,East,2005,839167.0
+Djibouti,DJI,East,2006,855764.0
+Djibouti,DJI,East,2007,874528.0
+Djibouti,DJI,East,2008,892734.0
+Djibouti,DJI,East,2009,911527.0
+Djibouti,DJI,East,2010,930251.0
+Djibouti,DJI,East,2011,948558.0
+Djibouti,DJI,East,2012,966747.0
+Djibouti,DJI,East,2013,984824.0
+Djibouti,DJI,East,2014,1002717.0
+Djibouti,DJI,East,2015,1020313.0
+Djibouti,DJI,East,2016,1037653.0
+Djibouti,DJI,East,2017,1054841.0
+Djibouti,DJI,East,2018,1071882.0
+Djibouti,DJI,East,2019,1088709.0
+Djibouti,DJI,East,2020,1105188.0
+Djibouti,DJI,East,2021,1121248.0
+Djibouti,DJI,East,2022,1137096.0
+Djibouti,DJI,East,2023,1152944.0
+Djibouti,DJI,East,2024,1168722.0
+"Egypt, Arab Rep.",EGY,North,2000,73083284.0
+"Egypt, Arab Rep.",EGY,North,2001,74652029.0
+"Egypt, Arab Rep.",EGY,North,2002,76239137.0
+"Egypt, Arab Rep.",EGY,North,2003,77853548.0
+"Egypt, Arab Rep.",EGY,North,2004,79477443.0
+"Egypt, Arab Rep.",EGY,North,2005,81101004.0
+"Egypt, Arab Rep.",EGY,North,2006,82700403.0
+"Egypt, Arab Rep.",EGY,North,2007,84276225.0
+"Egypt, Arab Rep.",EGY,North,2008,85864789.0
+"Egypt, Arab Rep.",EGY,North,2009,87501636.0
+"Egypt, Arab Rep.",EGY,North,2010,89196072.0
+"Egypt, Arab Rep.",EGY,North,2011,91093059.0
+"Egypt, Arab Rep.",EGY,North,2012,93161001.0
+"Egypt, Arab Rep.",EGY,North,2013,95333553.0
+"Egypt, Arab Rep.",EGY,North,2014,97528654.0
+"Egypt, Arab Rep.",EGY,North,2015,99597342.0
+"Egypt, Arab Rep.",EGY,North,2016,101644589.0
+"Egypt, Arab Rep.",EGY,North,2017,103696057.0
+"Egypt, Arab Rep.",EGY,North,2018,105682094.0
+"Egypt, Arab Rep.",EGY,North,2019,107553158.0
+"Egypt, Arab Rep.",EGY,North,2020,109315124.0
+"Egypt, Arab Rep.",EGY,North,2021,110957008.0
+"Egypt, Arab Rep.",EGY,North,2022,112618250.0
+"Egypt, Arab Rep.",EGY,North,2023,114535772.0
+"Egypt, Arab Rep.",EGY,North,2024,116538258.0
+Equatorial Guinea,GNQ,Central,2000,703279.0
+Equatorial Guinea,GNQ,Central,2001,749836.0
+Equatorial Guinea,GNQ,Central,2002,797957.0
+Equatorial Guinea,GNQ,Central,2003,847862.0
+Equatorial Guinea,GNQ,Central,2004,899917.0
+Equatorial Guinea,GNQ,Central,2005,947367.0
+Equatorial Guinea,GNQ,Central,2006,990343.0
+Equatorial Guinea,GNQ,Central,2007,1036044.0
+Equatorial Guinea,GNQ,Central,2008,1084530.0
+Equatorial Guinea,GNQ,Central,2009,1135673.0
+Equatorial Guinea,GNQ,Central,2010,1189085.0
+Equatorial Guinea,GNQ,Central,2011,1241835.0
+Equatorial Guinea,GNQ,Central,2012,1293483.0
+Equatorial Guinea,GNQ,Central,2013,1346218.0
+Equatorial Guinea,GNQ,Central,2014,1399828.0
+Equatorial Guinea,GNQ,Central,2015,1453923.0
+Equatorial Guinea,GNQ,Central,2016,1508186.0
+Equatorial Guinea,GNQ,Central,2017,1562396.0
+Equatorial Guinea,GNQ,Central,2018,1616422.0
+Equatorial Guinea,GNQ,Central,2019,1670177.0
+Equatorial Guinea,GNQ,Central,2020,1716468.0
+Equatorial Guinea,GNQ,Central,2021,1758786.0
+Equatorial Guinea,GNQ,Central,2022,1803545.0
+Equatorial Guinea,GNQ,Central,2023,1847549.0
+Equatorial Guinea,GNQ,Central,2024,1892516.0
+Eritrea,ERI,East,2000,2247031.0
+Eritrea,ERI,East,2001,2312079.0
+Eritrea,ERI,East,2002,2392978.0
+Eritrea,ERI,East,2003,2493903.0
+Eritrea,ERI,East,2004,2598284.0
+Eritrea,ERI,East,2005,2661215.0
+Eritrea,ERI,East,2006,2703502.0
+Eritrea,ERI,East,2007,2743222.0
+Eritrea,ERI,East,2008,2816327.0
+Eritrea,ERI,East,2009,2887885.0
+Eritrea,ERI,East,2010,2945186.0
+Eritrea,ERI,East,2011,2998485.0
+Eritrea,ERI,East,2012,3036988.0
+Eritrea,ERI,East,2013,3074360.0
+Eritrea,ERI,East,2014,3095173.0
+Eritrea,ERI,East,2015,3105546.0
+Eritrea,ERI,East,2016,3124698.0
+Eritrea,ERI,East,2017,3150347.0
+Eritrea,ERI,East,2018,3192760.0
+Eritrea,ERI,East,2019,3240194.0
+Eritrea,ERI,East,2020,3291271.0
+Eritrea,ERI,East,2021,3350183.0
+Eritrea,ERI,East,2022,3409447.0
+Eritrea,ERI,East,2023,3470390.0
+Eritrea,ERI,East,2024,3535603.0
+Eswatini,SWZ,Southern,2000,1041414.0
+Eswatini,SWZ,Southern,2001,1051064.0
+Eswatini,SWZ,Southern,2002,1059441.0
+Eswatini,SWZ,Southern,2003,1066700.0
+Eswatini,SWZ,Southern,2004,1073159.0
+Eswatini,SWZ,Southern,2005,1079022.0
+Eswatini,SWZ,Southern,2006,1084436.0
+Eswatini,SWZ,Southern,2007,1090705.0
+Eswatini,SWZ,Southern,2008,1098091.0
+Eswatini,SWZ,Southern,2009,1105153.0
+Eswatini,SWZ,Southern,2010,1111650.0
+Eswatini,SWZ,Southern,2011,1117833.0
+Eswatini,SWZ,Southern,2012,1123863.0
+Eswatini,SWZ,Southern,2013,1129990.0
+Eswatini,SWZ,Southern,2014,1136299.0
+Eswatini,SWZ,Southern,2015,1142813.0
+Eswatini,SWZ,Southern,2016,1149507.0
+Eswatini,SWZ,Southern,2017,1158195.0
+Eswatini,SWZ,Southern,2018,1168929.0
+Eswatini,SWZ,Southern,2019,1179874.0
+Eswatini,SWZ,Southern,2020,1192729.0
+Eswatini,SWZ,Southern,2021,1206593.0
+Eswatini,SWZ,Southern,2022,1218917.0
+Eswatini,SWZ,Southern,2023,1230506.0
+Eswatini,SWZ,Southern,2024,1242822.0
+Ethiopia,ETH,East,2000,67411494.0
+Ethiopia,ETH,East,2001,69487762.0
+Ethiopia,ETH,East,2002,71635517.0
+Ethiopia,ETH,East,2003,73832663.0
+Ethiopia,ETH,East,2004,76077206.0
+Ethiopia,ETH,East,2005,78367470.0
+Ethiopia,ETH,East,2006,80703490.0
+Ethiopia,ETH,East,2007,83103217.0
+Ethiopia,ETH,East,2008,85543668.0
+Ethiopia,ETH,East,2009,88007636.0
+Ethiopia,ETH,East,2010,90538514.0
+Ethiopia,ETH,East,2011,93149970.0
+Ethiopia,ETH,East,2012,95798767.0
+Ethiopia,ETH,East,2013,98438751.0
+Ethiopia,ETH,East,2014,101115610.0
+Ethiopia,ETH,East,2015,103867135.0
+Ethiopia,ETH,East,2016,106718162.0
+Ethiopia,ETH,East,2017,109666481.0
+Ethiopia,ETH,East,2018,112664152.0
+Ethiopia,ETH,East,2019,115737383.0
+Ethiopia,ETH,East,2020,118917671.0
+Ethiopia,ETH,East,2021,122138588.0
+Ethiopia,ETH,East,2022,125384287.0
+Ethiopia,ETH,East,2023,128691692.0
+Ethiopia,ETH,East,2024,132059767.0
+Gabon,GAB,Central,2000,1275572.0
+Gabon,GAB,Central,2001,1309589.0
+Gabon,GAB,Central,2002,1345135.0
+Gabon,GAB,Central,2003,1382350.0
+Gabon,GAB,Central,2004,1421609.0
+Gabon,GAB,Central,2005,1463495.0
+Gabon,GAB,Central,2006,1508337.0
+Gabon,GAB,Central,2007,1556237.0
+Gabon,GAB,Central,2008,1607175.0
+Gabon,GAB,Central,2009,1661556.0
+Gabon,GAB,Central,2010,1719879.0
+Gabon,GAB,Central,2011,1781985.0
+Gabon,GAB,Central,2012,1846889.0
+Gabon,GAB,Central,2013,1913059.0
+Gabon,GAB,Central,2014,1978399.0
+Gabon,GAB,Central,2015,2040989.0
+Gabon,GAB,Central,2016,2100306.0
+Gabon,GAB,Central,2017,2156900.0
+Gabon,GAB,Central,2018,2212318.0
+Gabon,GAB,Central,2019,2267706.0
+Gabon,GAB,Central,2020,2322539.0
+Gabon,GAB,Central,2021,2376722.0
+Gabon,GAB,Central,2022,2430747.0
+Gabon,GAB,Central,2023,2484789.0
+Gabon,GAB,Central,2024,2538952.0
+"Gambia, The",GMB,West,2000,1455084.0
+"Gambia, The",GMB,West,2001,1495011.0
+"Gambia, The",GMB,West,2002,1535691.0
+"Gambia, The",GMB,West,2003,1577611.0
+"Gambia, The",GMB,West,2004,1621312.0
+"Gambia, The",GMB,West,2005,1667037.0
+"Gambia, The",GMB,West,2006,1715275.0
+"Gambia, The",GMB,West,2007,1765774.0
+"Gambia, The",GMB,West,2008,1817852.0
+"Gambia, The",GMB,West,2009,1871422.0
+"Gambia, The",GMB,West,2010,1926630.0
+"Gambia, The",GMB,West,2011,1983784.0
+"Gambia, The",GMB,West,2012,2043094.0
+"Gambia, The",GMB,West,2013,2103820.0
+"Gambia, The",GMB,West,2014,2164528.0
+"Gambia, The",GMB,West,2015,2224529.0
+"Gambia, The",GMB,West,2016,2283769.0
+"Gambia, The",GMB,West,2017,2342189.0
+"Gambia, The",GMB,West,2018,2399632.0
+"Gambia, The",GMB,West,2019,2456844.0
+"Gambia, The",GMB,West,2020,2515733.0
+"Gambia, The",GMB,West,2021,2576010.0
+"Gambia, The",GMB,West,2022,2636470.0
+"Gambia, The",GMB,West,2023,2697845.0
+"Gambia, The",GMB,West,2024,2759988.0
+Ghana,GHA,West,2000,19637087.0
+Ghana,GHA,West,2001,20167069.0
+Ghana,GHA,West,2002,20729388.0
+Ghana,GHA,West,2003,21296705.0
+Ghana,GHA,West,2004,21868298.0
+Ghana,GHA,West,2005,22449438.0
+Ghana,GHA,West,2006,23040702.0
+Ghana,GHA,West,2007,23642279.0
+Ghana,GHA,West,2008,24249946.0
+Ghana,GHA,West,2009,24862664.0
+Ghana,GHA,West,2010,25474995.0
+Ghana,GHA,West,2011,26095088.0
+Ghana,GHA,West,2012,26734268.0
+Ghana,GHA,West,2013,27386193.0
+Ghana,GHA,West,2014,28041592.0
+Ghana,GHA,West,2015,28696068.0
+Ghana,GHA,West,2016,29356742.0
+Ghana,GHA,West,2017,30008354.0
+Ghana,GHA,West,2018,30637585.0
+Ghana,GHA,West,2019,31258945.0
+Ghana,GHA,West,2020,31887809.0
+Ghana,GHA,West,2021,32518665.0
+Ghana,GHA,West,2022,33149152.0
+Ghana,GHA,West,2023,33787914.0
+Ghana,GHA,West,2024,34427414.0
+Guinea,GIN,West,2000,8428832.0
+Guinea,GIN,West,2001,8539960.0
+Guinea,GIN,West,2002,8674066.0
+Guinea,GIN,West,2003,8870781.0
+Guinea,GIN,West,2004,9062726.0
+Guinea,GIN,West,2005,9245844.0
+Guinea,GIN,West,2006,9441171.0
+Guinea,GIN,West,2007,9662281.0
+Guinea,GIN,West,2008,9898870.0
+Guinea,GIN,West,2009,10143534.0
+Guinea,GIN,West,2010,10396086.0
+Guinea,GIN,West,2011,10656810.0
+Guinea,GIN,West,2012,10921581.0
+Guinea,GIN,West,2013,11191873.0
+Guinea,GIN,West,2014,11472924.0
+Guinea,GIN,West,2015,11767070.0
+Guinea,GIN,West,2016,12073030.0
+Guinea,GIN,West,2017,12385659.0
+Guinea,GIN,West,2018,12704774.0
+Guinea,GIN,West,2019,13034346.0
+Guinea,GIN,West,2020,13371183.0
+Guinea,GIN,West,2021,13710513.0
+Guinea,GIN,West,2022,14055137.0
+Guinea,GIN,West,2023,14405468.0
+Guinea,GIN,West,2024,14754785.0
+Guinea-Bissau,GNB,West,2000,1234741.0
+Guinea-Bissau,GNB,West,2001,1261273.0
+Guinea-Bissau,GNB,West,2002,1289307.0
+Guinea-Bissau,GNB,West,2003,1318806.0
+Guinea-Bissau,GNB,West,2004,1349563.0
+Guinea-Bissau,GNB,West,2005,1381585.0
+Guinea-Bissau,GNB,West,2006,1415303.0
+Guinea-Bissau,GNB,West,2007,1450986.0
+Guinea-Bissau,GNB,West,2008,1488054.0
+Guinea-Bissau,GNB,West,2009,1526377.0
+Guinea-Bissau,GNB,West,2010,1566347.0
+Guinea-Bissau,GNB,West,2011,1608076.0
+Guinea-Bissau,GNB,West,2012,1651417.0
+Guinea-Bissau,GNB,West,2013,1695973.0
+Guinea-Bissau,GNB,West,2014,1741122.0
+Guinea-Bissau,GNB,West,2015,1786457.0
+Guinea-Bissau,GNB,West,2016,1831893.0
+Guinea-Bissau,GNB,West,2017,1877072.0
+Guinea-Bissau,GNB,West,2018,1922168.0
+Guinea-Bissau,GNB,West,2019,1967696.0
+Guinea-Bissau,GNB,West,2020,2013255.0
+Guinea-Bissau,GNB,West,2021,2058841.0
+Guinea-Bissau,GNB,West,2022,2105529.0
+Guinea-Bissau,GNB,West,2023,2153339.0
+Guinea-Bissau,GNB,West,2024,2201352.0
+Kenya,KEN,East,2000,30642890.0
+Kenya,KEN,East,2001,31619170.0
+Kenya,KEN,East,2002,32629808.0
+Kenya,KEN,East,2003,33652223.0
+Kenya,KEN,East,2004,34713455.0
+Kenya,KEN,East,2005,35796484.0
+Kenya,KEN,East,2006,36904008.0
+Kenya,KEN,East,2007,38036349.0
+Kenya,KEN,East,2008,39206351.0
+Kenya,KEN,East,2009,40408891.0
+Kenya,KEN,East,2010,41598567.0
+Kenya,KEN,East,2011,42758461.0
+Kenya,KEN,East,2012,43888303.0
+Kenya,KEN,East,2013,44986791.0
+Kenya,KEN,East,2014,46051440.0
+Kenya,KEN,East,2015,47088526.0
+Kenya,KEN,East,2016,48139687.0
+Kenya,KEN,East,2017,49197766.0
+Kenya,KEN,East,2018,50207107.0
+Kenya,KEN,East,2019,51202827.0
+Kenya,KEN,East,2020,52217334.0
+Kenya,KEN,East,2021,53219166.0
+Kenya,KEN,East,2022,54252461.0
+Kenya,KEN,East,2023,55339003.0
+Kenya,KEN,East,2024,56432944.0
+Lesotho,LSO,Southern,2000,2003913.0
+Lesotho,LSO,Southern,2001,2000853.0
+Lesotho,LSO,Southern,2002,1994679.0
+Lesotho,LSO,Southern,2003,1985059.0
+Lesotho,LSO,Southern,2004,1971129.0
+Lesotho,LSO,Southern,2005,1953076.0
+Lesotho,LSO,Southern,2006,1945063.0
+Lesotho,LSO,Southern,2007,1953268.0
+Lesotho,LSO,Southern,2008,1966541.0
+Lesotho,LSO,Southern,2009,1980883.0
+Lesotho,LSO,Southern,2010,1996251.0
+Lesotho,LSO,Southern,2011,2014009.0
+Lesotho,LSO,Southern,2012,2034354.0
+Lesotho,LSO,Southern,2013,2056504.0
+Lesotho,LSO,Southern,2014,2080089.0
+Lesotho,LSO,Southern,2015,2104611.0
+Lesotho,LSO,Southern,2016,2130422.0
+Lesotho,LSO,Southern,2017,2157110.0
+Lesotho,LSO,Southern,2018,2183603.0
+Lesotho,LSO,Southern,2019,2209405.0
+Lesotho,LSO,Southern,2020,2235727.0
+Lesotho,LSO,Southern,2021,2261542.0
+Lesotho,LSO,Southern,2022,2286110.0
+Lesotho,LSO,Southern,2023,2311472.0
+Lesotho,LSO,Southern,2024,2337423.0
+Liberia,LBR,West,2000,2928117.0
+Liberia,LBR,West,2001,3015338.0
+Liberia,LBR,West,2002,3094782.0
+Liberia,LBR,West,2003,3119532.0
+Liberia,LBR,West,2004,3156892.0
+Liberia,LBR,West,2005,3301015.0
+Liberia,LBR,West,2006,3490787.0
+Liberia,LBR,West,2007,3669050.0
+Liberia,LBR,West,2008,3821003.0
+Liberia,LBR,West,2009,3943028.0
+Liberia,LBR,West,2010,4058890.0
+Liberia,LBR,West,2011,4221178.0
+Liberia,LBR,West,2012,4373043.0
+Liberia,LBR,West,2013,4470239.0
+Liberia,LBR,West,2014,4564293.0
+Liberia,LBR,West,2015,4659431.0
+Liberia,LBR,West,2016,4755608.0
+Liberia,LBR,West,2017,4848925.0
+Liberia,LBR,West,2018,4944726.0
+Liberia,LBR,West,2019,5043721.0
+Liberia,LBR,West,2020,5149463.0
+Liberia,LBR,West,2021,5259323.0
+Liberia,LBR,West,2022,5373294.0
+Liberia,LBR,West,2023,5493031.0
+Liberia,LBR,West,2024,5612817.0
+Libya,LBY,North,2000,5305021.0
+Libya,LBY,North,2001,5403639.0
+Libya,LBY,North,2002,5508410.0
+Libya,LBY,North,2003,5619398.0
+Libya,LBY,North,2004,5736693.0
+Libya,LBY,North,2005,5858798.0
+Libya,LBY,North,2006,5980211.0
+Libya,LBY,North,2007,6104380.0
+Libya,LBY,North,2008,6235430.0
+Libya,LBY,North,2009,6366686.0
+Libya,LBY,North,2010,6497839.0
+Libya,LBY,North,2011,6343203.0
+Libya,LBY,North,2012,6179328.0
+Libya,LBY,North,2013,6304628.0
+Libya,LBY,North,2014,6427252.0
+Libya,LBY,North,2015,6531819.0
+Libya,LBY,North,2016,6632126.0
+Libya,LBY,North,2017,6738770.0
+Libya,LBY,North,2018,6849055.0
+Libya,LBY,North,2019,6951033.0
+Libya,LBY,North,2020,7045399.0
+Libya,LBY,North,2021,7135175.0
+Libya,LBY,North,2022,7223805.0
+Libya,LBY,North,2023,7305659.0
+Libya,LBY,North,2024,7381023.0
+Madagascar,MDG,East,2000,16516338.0
+Madagascar,MDG,East,2001,17032939.0
+Madagascar,MDG,East,2002,17549913.0
+Madagascar,MDG,East,2003,18071854.0
+Madagascar,MDG,East,2004,18606608.0
+Madagascar,MDG,East,2005,19159707.0
+Madagascar,MDG,East,2006,19730909.0
+Madagascar,MDG,East,2007,20318583.0
+Madagascar,MDG,East,2008,20923840.0
+Madagascar,MDG,East,2009,21547280.0
+Madagascar,MDG,East,2010,22183340.0
+Madagascar,MDG,East,2011,22822300.0
+Madagascar,MDG,East,2012,23462438.0
+Madagascar,MDG,East,2013,24109290.0
+Madagascar,MDG,East,2014,24764348.0
+Madagascar,MDG,East,2015,25426702.0
+Madagascar,MDG,East,2016,26099952.0
+Madagascar,MDG,East,2017,26788375.0
+Madagascar,MDG,East,2018,27494926.0
+Madagascar,MDG,East,2019,28219554.0
+Madagascar,MDG,East,2020,28953556.0
+Madagascar,MDG,East,2021,29691083.0
+Madagascar,MDG,East,2022,30437261.0
+Madagascar,MDG,East,2023,31195932.0
+Madagascar,MDG,East,2024,31964956.0
+Malawi,MWI,East,2000,11315942.0
+Malawi,MWI,East,2001,11593058.0
+Malawi,MWI,East,2002,11880440.0
+Malawi,MWI,East,2003,12181574.0
+Malawi,MWI,East,2004,12500737.0
+Malawi,MWI,East,2005,12840031.0
+Malawi,MWI,East,2006,13198701.0
+Malawi,MWI,East,2007,13576343.0
+Malawi,MWI,East,2008,13976417.0
+Malawi,MWI,East,2009,14395788.0
+Malawi,MWI,East,2010,14826463.0
+Malawi,MWI,East,2011,15265022.0
+Malawi,MWI,East,2012,15709577.0
+Malawi,MWI,East,2013,16161816.0
+Malawi,MWI,East,2014,16621538.0
+Malawi,MWI,East,2015,17085587.0
+Malawi,MWI,East,2016,17557739.0
+Malawi,MWI,East,2017,18039715.0
+Malawi,MWI,East,2018,18528081.0
+Malawi,MWI,East,2019,19025752.0
+Malawi,MWI,East,2020,19533888.0
+Malawi,MWI,East,2021,20047258.0
+Malawi,MWI,East,2022,20568728.0
+Malawi,MWI,East,2023,21104482.0
+Malawi,MWI,East,2024,21655286.0
+Mali,MLI,West,2000,11559290.0
+Mali,MLI,West,2001,11912158.0
+Mali,MLI,West,2002,12288050.0
+Mali,MLI,West,2003,12684955.0
+Mali,MLI,West,2004,13102409.0
+Mali,MLI,West,2005,13538647.0
+Mali,MLI,West,2006,13990139.0
+Mali,MLI,West,2007,14457775.0
+Mali,MLI,West,2008,14940782.0
+Mali,MLI,West,2009,15435539.0
+Mali,MLI,West,2010,15945198.0
+Mali,MLI,West,2011,16469049.0
+Mali,MLI,West,2012,16957033.0
+Mali,MLI,West,2013,17459615.0
+Mali,MLI,West,2014,18020267.0
+Mali,MLI,West,2015,18593022.0
+Mali,MLI,West,2016,19191289.0
+Mali,MLI,West,2017,19813011.0
+Mali,MLI,West,2018,20442030.0
+Mali,MLI,West,2019,21068405.0
+Mali,MLI,West,2020,21713836.0
+Mali,MLI,West,2021,22388630.0
+Mali,MLI,West,2022,23072640.0
+Mali,MLI,West,2023,23769127.0
+Mali,MLI,West,2024,24478595.0
+Mauritania,MRT,West,2000,2613441.0
+Mauritania,MRT,West,2001,2678760.0
+Mauritania,MRT,West,2002,2738655.0
+Mauritania,MRT,West,2003,2802046.0
+Mauritania,MRT,West,2004,2868664.0
+Mauritania,MRT,West,2005,2939059.0
+Mauritania,MRT,West,2006,3013660.0
+Mauritania,MRT,West,2007,3093059.0
+Mauritania,MRT,West,2008,3183269.0
+Mauritania,MRT,West,2009,3284448.0
+Mauritania,MRT,West,2010,3390965.0
+Mauritania,MRT,West,2011,3502811.0
+Mauritania,MRT,West,2012,3619034.0
+Mauritania,MRT,West,2013,3734318.0
+Mauritania,MRT,West,2014,3848514.0
+Mauritania,MRT,West,2015,3965959.0
+Mauritania,MRT,West,2016,4086657.0
+Mauritania,MRT,West,2017,4210600.0
+Mauritania,MRT,West,2018,4337685.0
+Mauritania,MRT,West,2019,4467708.0
+Mauritania,MRT,West,2020,4600131.0
+Mauritania,MRT,West,2021,4734874.0
+Mauritania,MRT,West,2022,4875637.0
+Mauritania,MRT,West,2023,5022441.0
+Mauritania,MRT,West,2024,5169395.0
+Mauritius,MUS,East,2000,1186873.0
+Mauritius,MUS,East,2001,1196287.0
+Mauritius,MUS,East,2002,1204621.0
+Mauritius,MUS,East,2003,1213370.0
+Mauritius,MUS,East,2004,1221003.0
+Mauritius,MUS,East,2005,1228254.0
+Mauritius,MUS,East,2006,1233996.0
+Mauritius,MUS,East,2007,1239630.0
+Mauritius,MUS,East,2008,1244121.0
+Mauritius,MUS,East,2009,1247429.0
+Mauritius,MUS,East,2010,1250400.0
+Mauritius,MUS,East,2011,1252404.0
+Mauritius,MUS,East,2012,1255882.0
+Mauritius,MUS,East,2013,1258927.0
+Mauritius,MUS,East,2014,1261208.0
+Mauritius,MUS,East,2015,1262879.0
+Mauritius,MUS,East,2016,1263747.0
+Mauritius,MUS,East,2017,1264887.0
+Mauritius,MUS,East,2018,1265577.0
+Mauritius,MUS,East,2019,1265985.0
+Mauritius,MUS,East,2020,1266014.0
+Mauritius,MUS,East,2021,1266334.0
+Mauritius,MUS,East,2022,1262523.0
+Mauritius,MUS,East,2023,1248647.0
+Mauritius,MUS,East,2024,1245779.0
+Morocco,MAR,North,2000,28423435.0
+Morocco,MAR,North,2001,28814643.0
+Morocco,MAR,North,2002,29198142.0
+Morocco,MAR,North,2003,29571415.0
+Morocco,MAR,North,2004,29953018.0
+Morocco,MAR,North,2005,30358144.0
+Morocco,MAR,North,2006,30771178.0
+Morocco,MAR,North,2007,31186468.0
+Morocco,MAR,North,2008,31606767.0
+Morocco,MAR,North,2009,32030778.0
+Morocco,MAR,North,2010,32467016.0
+Morocco,MAR,North,2011,32912588.0
+Morocco,MAR,North,2012,33355241.0
+Morocco,MAR,North,2013,33787571.0
+Morocco,MAR,North,2014,34204780.0
+Morocco,MAR,North,2015,34607588.0
+Morocco,MAR,North,2016,35023457.0
+Morocco,MAR,North,2017,35446392.0
+Morocco,MAR,North,2018,35839760.0
+Morocco,MAR,North,2019,36210898.0
+Morocco,MAR,North,2020,36584208.0
+Morocco,MAR,North,2021,36954442.0
+Morocco,MAR,North,2022,37329064.0
+Morocco,MAR,North,2023,37712505.0
+Morocco,MAR,North,2024,38081173.0
+Mozambique,MOZ,East,2000,18129653.0
+Mozambique,MOZ,East,2001,18537729.0
+Mozambique,MOZ,East,2002,18958338.0
+Mozambique,MOZ,East,2003,19392475.0
+Mozambique,MOZ,East,2004,19840313.0
+Mozambique,MOZ,East,2005,20304569.0
+Mozambique,MOZ,East,2006,20787087.0
+Mozambique,MOZ,East,2007,21287635.0
+Mozambique,MOZ,East,2008,21819036.0
+Mozambique,MOZ,East,2009,22391745.0
+Mozambique,MOZ,East,2010,22999235.0
+Mozambique,MOZ,East,2011,23649039.0
+Mozambique,MOZ,East,2012,24337846.0
+Mozambique,MOZ,East,2013,25051611.0
+Mozambique,MOZ,East,2014,25788475.0
+Mozambique,MOZ,East,2015,26547572.0
+Mozambique,MOZ,East,2016,27337105.0
+Mozambique,MOZ,East,2017,28166393.0
+Mozambique,MOZ,East,2018,29018644.0
+Mozambique,MOZ,East,2019,29884380.0
+Mozambique,MOZ,East,2020,30783688.0
+Mozambique,MOZ,East,2021,31707800.0
+Mozambique,MOZ,East,2022,32656246.0
+Mozambique,MOZ,East,2023,33635160.0
+Mozambique,MOZ,East,2024,34631766.0
+Namibia,NAM,Southern,2000,1818647.0
+Namibia,NAM,Southern,2001,1857048.0
+Namibia,NAM,Southern,2002,1889970.0
+Namibia,NAM,Southern,2003,1917464.0
+Namibia,NAM,Southern,2004,1942082.0
+Namibia,NAM,Southern,2005,1966582.0
+Namibia,NAM,Southern,2006,1991888.0
+Namibia,NAM,Southern,2007,2018600.0
+Namibia,NAM,Southern,2008,2047056.0
+Namibia,NAM,Southern,2009,2077394.0
+Namibia,NAM,Southern,2010,2109811.0
+Namibia,NAM,Southern,2011,2146325.0
+Namibia,NAM,Southern,2012,2194654.0
+Namibia,NAM,Southern,2013,2252508.0
+Namibia,NAM,Southern,2014,2312139.0
+Namibia,NAM,Southern,2015,2374300.0
+Namibia,NAM,Southern,2016,2439213.0
+Namibia,NAM,Southern,2017,2506853.0
+Namibia,NAM,Southern,2018,2577327.0
+Namibia,NAM,Southern,2019,2650494.0
+Namibia,NAM,Southern,2020,2728762.0
+Namibia,NAM,Southern,2021,2810548.0
+Namibia,NAM,Southern,2022,2889662.0
+Namibia,NAM,Southern,2023,2963095.0
+Namibia,NAM,Southern,2024,3030131.0
+Niger,NER,West,2000,11509630.0
+Niger,NER,West,2001,11920647.0
+Niger,NER,West,2002,12349144.0
+Niger,NER,West,2003,12796984.0
+Niger,NER,West,2004,13265836.0
+Niger,NER,West,2005,13756192.0
+Niger,NER,West,2006,14268581.0
+Niger,NER,West,2007,14803610.0
+Niger,NER,West,2008,15361915.0
+Niger,NER,West,2009,15943675.0
+Niger,NER,West,2010,16548835.0
+Niger,NER,West,2011,17176283.0
+Niger,NER,West,2012,17836769.0
+Niger,NER,West,2013,18519898.0
+Niger,NER,West,2014,19215909.0
+Niger,NER,West,2015,19939498.0
+Niger,NER,West,2016,20685753.0
+Niger,NER,West,2017,21435446.0
+Niger,NER,West,2018,22188069.0
+Niger,NER,West,2019,22947757.0
+Niger,NER,West,2020,23717613.0
+Niger,NER,West,2021,24502140.0
+Niger,NER,West,2022,25311973.0
+Niger,NER,West,2023,26159867.0
+Niger,NER,West,2024,27032412.0
+Nigeria,NGA,West,2000,126382494.0
+Nigeria,NGA,West,2001,129862595.0
+Nigeria,NGA,West,2002,133471989.0
+Nigeria,NGA,West,2003,137202644.0
+Nigeria,NGA,West,2004,141057045.0
+Nigeria,NGA,West,2005,145017253.0
+Nigeria,NGA,West,2006,149077334.0
+Nigeria,NGA,West,2007,153267261.0
+Nigeria,NGA,West,2008,157595014.0
+Nigeria,NGA,West,2009,162049464.0
+Nigeria,NGA,West,2010,166642886.0
+Nigeria,NGA,West,2011,171379598.0
+Nigeria,NGA,West,2012,176200625.0
+Nigeria,NGA,West,2013,181049443.0
+Nigeria,NGA,West,2014,185896915.0
+Nigeria,NGA,West,2015,190671878.0
+Nigeria,NGA,West,2016,195443700.0
+Nigeria,NGA,West,2017,200254579.0
+Nigeria,NGA,West,2018,204938755.0
+Nigeria,NGA,West,2019,209485641.0
+Nigeria,NGA,West,2020,213996181.0
+Nigeria,NGA,West,2021,218529286.0
+Nigeria,NGA,West,2022,223150896.0
+Nigeria,NGA,West,2023,227882945.0
+Nigeria,NGA,West,2024,232679478.0
+Rwanda,RWA,East,2000,8213931.0
+Rwanda,RWA,East,2001,8287094.0
+Rwanda,RWA,East,2002,8400180.0
+Rwanda,RWA,East,2003,8586875.0
+Rwanda,RWA,East,2004,8816844.0
+Rwanda,RWA,East,2005,9054528.0
+Rwanda,RWA,East,2006,9299246.0
+Rwanda,RWA,East,2007,9549933.0
+Rwanda,RWA,East,2008,9804269.0
+Rwanda,RWA,East,2009,10060432.0
+Rwanda,RWA,East,2010,10317553.0
+Rwanda,RWA,East,2011,10573733.0
+Rwanda,RWA,East,2012,10829901.0
+Rwanda,RWA,East,2013,11093340.0
+Rwanda,RWA,East,2014,11364757.0
+Rwanda,RWA,East,2015,11640022.0
+Rwanda,RWA,East,2016,11919183.0
+Rwanda,RWA,East,2017,12202060.0
+Rwanda,RWA,East,2018,12487996.0
+Rwanda,RWA,East,2019,12776103.0
+Rwanda,RWA,East,2020,13065837.0
+Rwanda,RWA,East,2021,13355260.0
+Rwanda,RWA,East,2022,13651030.0
+Rwanda,RWA,East,2023,13954471.0
+Rwanda,RWA,East,2024,14256567.0
+Sao Tome and Principe,STP,Central,2000,144018.0
+Sao Tome and Principe,STP,Central,2001,146375.0
+Sao Tome and Principe,STP,Central,2002,149922.0
+Sao Tome and Principe,STP,Central,2003,153814.0
+Sao Tome and Principe,STP,Central,2004,157705.0
+Sao Tome and Principe,STP,Central,2005,161639.0
+Sao Tome and Principe,STP,Central,2006,165638.0
+Sao Tome and Principe,STP,Central,2007,169700.0
+Sao Tome and Principe,STP,Central,2008,173793.0
+Sao Tome and Principe,STP,Central,2009,177853.0
+Sao Tome and Principe,STP,Central,2010,181802.0
+Sao Tome and Principe,STP,Central,2011,185649.0
+Sao Tome and Principe,STP,Central,2012,189439.0
+Sao Tome and Principe,STP,Central,2013,193148.0
+Sao Tome and Principe,STP,Central,2014,196767.0
+Sao Tome and Principe,STP,Central,2015,200291.0
+Sao Tome and Principe,STP,Central,2016,203689.0
+Sao Tome and Principe,STP,Central,2017,206970.0
+Sao Tome and Principe,STP,Central,2018,210187.0
+Sao Tome and Principe,STP,Central,2019,213392.0
+Sao Tome and Principe,STP,Central,2020,217435.0
+Sao Tome and Principe,STP,Central,2021,221961.0
+Sao Tome and Principe,STP,Central,2022,226305.0
+Sao Tome and Principe,STP,Central,2023,230871.0
+Sao Tome and Principe,STP,Central,2024,235536.0
+Senegal,SEN,West,2000,9968260.0
+Senegal,SEN,West,2001,10212942.0
+Senegal,SEN,West,2002,10466214.0
+Senegal,SEN,West,2003,10721176.0
+Senegal,SEN,West,2004,10975704.0
+Senegal,SEN,West,2005,11235472.0
+Senegal,SEN,West,2006,11500094.0
+Senegal,SEN,West,2007,11770344.0
+Senegal,SEN,West,2008,12048959.0
+Senegal,SEN,West,2009,12337389.0
+Senegal,SEN,West,2010,12635413.0
+Senegal,SEN,West,2011,12958897.0
+Senegal,SEN,West,2012,13310495.0
+Senegal,SEN,West,2013,13710849.0
+Senegal,SEN,West,2014,14152102.0
+Senegal,SEN,West,2015,14593331.0
+Senegal,SEN,West,2016,15034521.0
+Senegal,SEN,West,2017,15475002.0
+Senegal,SEN,West,2018,15914498.0
+Senegal,SEN,West,2019,16352922.0
+Senegal,SEN,West,2020,16789219.0
+Senegal,SEN,West,2021,17220867.0
+Senegal,SEN,West,2022,17651103.0
+Senegal,SEN,West,2023,18077573.0
+Senegal,SEN,West,2024,18501984.0
+Seychelles,SYC,East,2000,81131.0
+Seychelles,SYC,East,2001,81202.0
+Seychelles,SYC,East,2002,83723.0
+Seychelles,SYC,East,2003,82781.0
+Seychelles,SYC,East,2004,82475.0
+Seychelles,SYC,East,2005,82858.0
+Seychelles,SYC,East,2006,84600.0
+Seychelles,SYC,East,2007,85033.0
+Seychelles,SYC,East,2008,86956.0
+Seychelles,SYC,East,2009,87298.0
+Seychelles,SYC,East,2010,89770.0
+Seychelles,SYC,East,2011,87441.0
+Seychelles,SYC,East,2012,88303.0
+Seychelles,SYC,East,2013,89949.0
+Seychelles,SYC,East,2014,91359.0
+Seychelles,SYC,East,2015,93419.0
+Seychelles,SYC,East,2016,94677.0
+Seychelles,SYC,East,2017,95843.0
+Seychelles,SYC,East,2018,96762.0
+Seychelles,SYC,East,2019,97625.0
+Seychelles,SYC,East,2020,98462.0
+Seychelles,SYC,East,2021,99258.0
+Seychelles,SYC,East,2022,119878.0
+Seychelles,SYC,East,2023,119773.0
+Seychelles,SYC,East,2024,121354.0
+Sierra Leone,SLE,West,2000,4423611.0
+Sierra Leone,SLE,West,2001,4692716.0
+Sierra Leone,SLE,West,2002,4971435.0
+Sierra Leone,SLE,West,2003,5177687.0
+Sierra Leone,SLE,West,2004,5355717.0
+Sierra Leone,SLE,West,2005,5501712.0
+Sierra Leone,SLE,West,2006,5624466.0
+Sierra Leone,SLE,West,2007,5749352.0
+Sierra Leone,SLE,West,2008,5894722.0
+Sierra Leone,SLE,West,2009,6055646.0
+Sierra Leone,SLE,West,2010,6222714.0
+Sierra Leone,SLE,West,2011,6387251.0
+Sierra Leone,SLE,West,2012,6551080.0
+Sierra Leone,SLE,West,2013,6714051.0
+Sierra Leone,SLE,West,2014,6876385.0
+Sierra Leone,SLE,West,2015,7037655.0
+Sierra Leone,SLE,West,2016,7205328.0
+Sierra Leone,SLE,West,2017,7379299.0
+Sierra Leone,SLE,West,2018,7554563.0
+Sierra Leone,SLE,West,2019,7731991.0
+Sierra Leone,SLE,West,2020,7912558.0
+Sierra Leone,SLE,West,2021,8094602.0
+Sierra Leone,SLE,West,2022,8276807.0
+Sierra Leone,SLE,West,2023,8460512.0
+Sierra Leone,SLE,West,2024,8642022.0
+"Somalia, Fed. Rep.",SOM,East,2000,8838713.0
+"Somalia, Fed. Rep.",SOM,East,2001,9198493.0
+"Somalia, Fed. Rep.",SOM,East,2002,9550063.0
+"Somalia, Fed. Rep.",SOM,East,2003,9909157.0
+"Somalia, Fed. Rep.",SOM,East,2004,10280998.0
+"Somalia, Fed. Rep.",SOM,East,2005,10644228.0
+"Somalia, Fed. Rep.",SOM,East,2006,10975502.0
+"Somalia, Fed. Rep.",SOM,East,2007,11322582.0
+"Somalia, Fed. Rep.",SOM,East,2008,11663084.0
+"Somalia, Fed. Rep.",SOM,East,2009,11961201.0
+"Somalia, Fed. Rep.",SOM,East,2010,12261756.0
+"Somalia, Fed. Rep.",SOM,East,2011,12348830.0
+"Somalia, Fed. Rep.",SOM,East,2012,12461160.0
+"Somalia, Fed. Rep.",SOM,East,2013,12869594.0
+"Somalia, Fed. Rep.",SOM,East,2014,13339491.0
+"Somalia, Fed. Rep.",SOM,East,2015,13806963.0
+"Somalia, Fed. Rep.",SOM,East,2016,14348740.0
+"Somalia, Fed. Rep.",SOM,East,2017,14916629.0
+"Somalia, Fed. Rep.",SOM,East,2018,15452487.0
+"Somalia, Fed. Rep.",SOM,East,2019,16030971.0
+"Somalia, Fed. Rep.",SOM,East,2020,16651191.0
+"Somalia, Fed. Rep.",SOM,East,2021,17271431.0
+"Somalia, Fed. Rep.",SOM,East,2022,17801897.0
+"Somalia, Fed. Rep.",SOM,East,2023,18358615.0
+"Somalia, Fed. Rep.",SOM,East,2024,19009151.0
+South Africa,ZAF,Southern,2000,47159719.0
+South Africa,ZAF,Southern,2001,47566800.0
+South Africa,ZAF,Southern,2002,48019415.0
+South Africa,ZAF,Southern,2003,48500348.0
+South Africa,ZAF,Southern,2004,48991421.0
+South Africa,ZAF,Southern,2005,49490033.0
+South Africa,ZAF,Southern,2006,49998277.0
+South Africa,ZAF,Southern,2007,50528584.0
+South Africa,ZAF,Southern,2008,51114599.0
+South Africa,ZAF,Southern,2009,51728516.0
+South Africa,ZAF,Southern,2010,52344051.0
+South Africa,ZAF,Southern,2011,52995205.0
+South Africa,ZAF,Southern,2012,53782567.0
+South Africa,ZAF,Southern,2013,54678791.0
+South Africa,ZAF,Southern,2014,55594838.0
+South Africa,ZAF,Southern,2015,56723537.0
+South Africa,ZAF,Southern,2016,57259551.0
+South Africa,ZAF,Southern,2017,57635162.0
+South Africa,ZAF,Southern,2018,58613001.0
+South Africa,ZAF,Southern,2019,59587885.0
+South Africa,ZAF,Southern,2020,60562381.0
+South Africa,ZAF,Southern,2021,61502603.0
+South Africa,ZAF,Southern,2022,62378410.0
+South Africa,ZAF,Southern,2023,63212384.0
+South Africa,ZAF,Southern,2024,64007187.0
+South Sudan,SSD,East,2000,6032267.0
+South Sudan,SSD,East,2001,6308391.0
+South Sudan,SSD,East,2002,6596806.0
+South Sudan,SSD,East,2003,6903127.0
+South Sudan,SSD,East,2004,7233041.0
+South Sudan,SSD,East,2005,7590143.0
+South Sudan,SSD,East,2006,7976526.0
+South Sudan,SSD,East,2007,8388788.0
+South Sudan,SSD,East,2008,8817647.0
+South Sudan,SSD,East,2009,9243556.0
+South Sudan,SSD,East,2010,9745953.0
+South Sudan,SSD,East,2011,10288109.0
+South Sudan,SSD,East,2012,10756240.0
+South Sudan,SSD,East,2013,11166275.0
+South Sudan,SSD,East,2014,11235073.0
+South Sudan,SSD,East,2015,11107561.0
+South Sudan,SSD,East,2016,10830102.0
+South Sudan,SSD,East,2017,10259154.0
+South Sudan,SSD,East,2018,10122977.0
+South Sudan,SSD,East,2019,10423384.0
+South Sudan,SSD,East,2020,10698467.0
+South Sudan,SSD,East,2021,10865780.0
+South Sudan,SSD,East,2022,11021177.0
+South Sudan,SSD,East,2023,11483374.0
+South Sudan,SSD,East,2024,11943408.0
+Sudan,SDN,North,2000,27816745.0
+Sudan,SDN,North,2001,28516770.0
+Sudan,SDN,North,2002,29228727.0
+Sudan,SDN,North,2003,29896035.0
+Sudan,SDN,North,2004,30556637.0
+Sudan,SDN,North,2005,31262444.0
+Sudan,SDN,North,2006,31992435.0
+Sudan,SDN,North,2007,32764135.0
+Sudan,SDN,North,2008,33623980.0
+Sudan,SDN,North,2009,34569113.0
+Sudan,SDN,North,2010,35414399.0
+Sudan,SDN,North,2011,36140806.0
+Sudan,SDN,North,2012,36923178.0
+Sudan,SDN,North,2013,37785849.0
+Sudan,SDN,North,2014,38823318.0
+Sudan,SDN,North,2015,40024431.0
+Sudan,SDN,North,2016,41259892.0
+Sudan,SDN,North,2017,42714306.0
+Sudan,SDN,North,2018,44230596.0
+Sudan,SDN,North,2019,45548175.0
+Sudan,SDN,North,2020,46789231.0
+Sudan,SDN,North,2021,48066924.0
+Sudan,SDN,North,2022,49383346.0
+Sudan,SDN,North,2023,50042791.0
+Sudan,SDN,North,2024,50448963.0
+Tanzania,TZA,East,2000,34260139.0
+Tanzania,TZA,East,2001,35198299.0
+Tanzania,TZA,East,2002,36121304.0
+Tanzania,TZA,East,2003,37089555.0
+Tanzania,TZA,East,2004,38109668.0
+Tanzania,TZA,East,2005,39182076.0
+Tanzania,TZA,East,2006,40294902.0
+Tanzania,TZA,East,2007,41435512.0
+Tanzania,TZA,East,2008,42570728.0
+Tanzania,TZA,East,2009,43633982.0
+Tanzania,TZA,East,2010,44758488.0
+Tanzania,TZA,East,2011,46029367.0
+Tanzania,TZA,East,2012,47374260.0
+Tanzania,TZA,East,2013,48824128.0
+Tanzania,TZA,East,2014,50351512.0
+Tanzania,TZA,East,2015,52020962.0
+Tanzania,TZA,East,2016,53824013.0
+Tanzania,TZA,East,2017,55652890.0
+Tanzania,TZA,East,2018,57437145.0
+Tanzania,TZA,East,2019,59174891.0
+Tanzania,TZA,East,2020,60972798.0
+Tanzania,TZA,East,2021,62830412.0
+Tanzania,TZA,East,2022,64711821.0
+Tanzania,TZA,East,2023,66617606.0
+Tanzania,TZA,East,2024,68560157.0
+Togo,TGO,West,2000,4783722.0
+Togo,TGO,West,2001,4904144.0
+Togo,TGO,West,2002,5027130.0
+Togo,TGO,West,2003,5154112.0
+Togo,TGO,West,2004,5281320.0
+Togo,TGO,West,2005,5413154.0
+Togo,TGO,West,2006,5569664.0
+Togo,TGO,West,2007,5748443.0
+Togo,TGO,West,2008,5936138.0
+Togo,TGO,West,2009,6130946.0
+Togo,TGO,West,2010,6325788.0
+Togo,TGO,West,2011,6500582.0
+Togo,TGO,West,2012,6653718.0
+Togo,TGO,West,2013,6798848.0
+Togo,TGO,West,2014,6937644.0
+Togo,TGO,West,2015,7071502.0
+Togo,TGO,West,2016,7200884.0
+Togo,TGO,West,2017,7324386.0
+Togo,TGO,West,2018,7458206.0
+Togo,TGO,West,2019,7619925.0
+Togo,TGO,West,2020,7788054.0
+Togo,TGO,West,2021,7936176.0
+Togo,TGO,West,2022,8068616.0
+Togo,TGO,West,2023,8223850.0
+Togo,TGO,West,2024,8406558.0
+Tunisia,TUN,North,2000,9764935.0
+Tunisia,TUN,North,2001,9869677.0
+Tunisia,TUN,North,2002,9971515.0
+Tunisia,TUN,North,2003,10071632.0
+Tunisia,TUN,North,2004,10166163.0
+Tunisia,TUN,North,2005,10255472.0
+Tunisia,TUN,North,2006,10346410.0
+Tunisia,TUN,North,2007,10441702.0
+Tunisia,TUN,North,2008,10542635.0
+Tunisia,TUN,North,2009,10650681.0
+Tunisia,TUN,North,2010,10765980.0
+Tunisia,TUN,North,2011,10886035.0
+Tunisia,TUN,North,2012,11009647.0
+Tunisia,TUN,North,2013,11141361.0
+Tunisia,TUN,North,2014,11274288.0
+Tunisia,TUN,North,2015,11402264.0
+Tunisia,TUN,North,2016,11528674.0
+Tunisia,TUN,North,2017,11650498.0
+Tunisia,TUN,North,2018,11765514.0
+Tunisia,TUN,North,2019,11875081.0
+Tunisia,TUN,North,2020,11974057.0
+Tunisia,TUN,North,2021,12048622.0
+Tunisia,TUN,North,2022,12119334.0
+Tunisia,TUN,North,2023,12200431.0
+Tunisia,TUN,North,2024,12277109.0
+Uganda,UGA,East,2000,24000150.0
+Uganda,UGA,East,2001,24745676.0
+Uganda,UGA,East,2002,25532870.0
+Uganda,UGA,East,2003,26352124.0
+Uganda,UGA,East,2004,27154515.0
+Uganda,UGA,East,2005,27963289.0
+Uganda,UGA,East,2006,28794003.0
+Uganda,UGA,East,2007,29653430.0
+Uganda,UGA,East,2008,30539553.0
+Uganda,UGA,East,2009,31451151.0
+Uganda,UGA,East,2010,32390802.0
+Uganda,UGA,East,2011,33354543.0
+Uganda,UGA,East,2012,34337438.0
+Uganda,UGA,East,2013,35337042.0
+Uganda,UGA,East,2014,36395539.0
+Uganda,UGA,East,2015,37531446.0
+Uganda,UGA,East,2016,38799152.0
+Uganda,UGA,East,2017,40177388.0
+Uganda,UGA,East,2018,41565831.0
+Uganda,UGA,East,2019,42999637.0
+Uganda,UGA,East,2020,44457152.0
+Uganda,UGA,East,2021,45910930.0
+Uganda,UGA,East,2022,47312719.0
+Uganda,UGA,East,2023,48656601.0
+Uganda,UGA,East,2024,50015092.0
+Zambia,ZMB,East,2000,10017631.0
+Zambia,ZMB,East,2001,10325185.0
+Zambia,ZMB,East,2002,10647949.0
+Zambia,ZMB,East,2003,10983595.0
+Zambia,ZMB,East,2004,11338198.0
+Zambia,ZMB,East,2005,11718819.0
+Zambia,ZMB,East,2006,12129553.0
+Zambia,ZMB,East,2007,12565085.0
+Zambia,ZMB,East,2008,13021324.0
+Zambia,ZMB,East,2009,13490389.0
+Zambia,ZMB,East,2010,13965594.0
+Zambia,ZMB,East,2011,14437796.0
+Zambia,ZMB,East,2012,14913629.0
+Zambia,ZMB,East,2013,15398997.0
+Zambia,ZMB,East,2014,15895315.0
+Zambia,ZMB,East,2015,16399089.0
+Zambia,ZMB,East,2016,16914423.0
+Zambia,ZMB,East,2017,17441320.0
+Zambia,ZMB,East,2018,17973569.0
+Zambia,ZMB,East,2019,18513839.0
+Zambia,ZMB,East,2020,19059395.0
+Zambia,ZMB,East,2021,19603607.0
+Zambia,ZMB,East,2022,20152938.0
+Zambia,ZMB,East,2023,20723965.0
+Zambia,ZMB,East,2024,21314956.0
+Zimbabwe,ZWE,East,2000,11892055.0
+Zimbabwe,ZWE,East,2001,11971901.0
+Zimbabwe,ZWE,East,2002,12087653.0
+Zimbabwe,ZWE,East,2003,12232323.0
+Zimbabwe,ZWE,East,2004,12365896.0
+Zimbabwe,ZWE,East,2005,12483432.0
+Zimbabwe,ZWE,East,2006,12636445.0
+Zimbabwe,ZWE,East,2007,12804058.0
+Zimbabwe,ZWE,East,2008,12959149.0
+Zimbabwe,ZWE,East,2009,13142790.0
+Zimbabwe,ZWE,East,2010,13356548.0
+Zimbabwe,ZWE,East,2011,13595424.0
+Zimbabwe,ZWE,East,2012,13817887.0
+Zimbabwe,ZWE,East,2013,14013808.0
+Zimbabwe,ZWE,East,2014,14207359.0
+Zimbabwe,ZWE,East,2015,14399013.0
+Zimbabwe,ZWE,East,2016,14600294.0
+Zimbabwe,ZWE,East,2017,14812482.0
+Zimbabwe,ZWE,East,2018,15034452.0
+Zimbabwe,ZWE,East,2019,15271368.0
+Zimbabwe,ZWE,East,2020,15526888.0
+Zimbabwe,ZWE,East,2021,15797210.0
+Zimbabwe,ZWE,East,2022,16069056.0
+Zimbabwe,ZWE,East,2023,16340822.0
+Zimbabwe,ZWE,East,2024,16634373.0
