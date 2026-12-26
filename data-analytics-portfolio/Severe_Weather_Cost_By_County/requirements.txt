@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+geopandas
+pyarrow
+requests
+openpyxl
+jupyter
+ipykernel
