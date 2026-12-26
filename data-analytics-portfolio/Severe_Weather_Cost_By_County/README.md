@@ -6,7 +6,7 @@ An interactive data analytics project exploring the economic and human impacts o
 **Tools:** Python, Pandas, NumPy, GeoPandas, Plotly, Streamlit, Jupyter Notebook  
 **Study period:** 2000–2025
 
-[View the Live Dashboard](ADD_LIVE_DASHBOARD_URL) · [GitHub Repository](ADD_PROJECT_REPOSITORY_URL)
+[View the Live Dashboard](https://data-analytics-portfolio-pgedp4kcapxjsonhhm7kc6.streamlit.app/) · [GitHub Repository](https://github.com/isdora-innodems/data-analytics-portfolio/tree/main/data-analytics-portfolio/Severe_Weather_Cost_By_County)
 
 ---
 
